@@ -4,14 +4,11 @@
       "Bash(python3 -m obs:*)",
       "Bash(python3 -m pytest:*)",
       "Read(./**)",
-      "Write(./work/**)",
-      "Write(./out/**)",
       "Edit(./work/**)",
       "Edit(./out/**)",
       "Task"
     ],
     "deny": [
-      "Write(./corpus/**)",
       "Edit(./corpus/**)"
     ]
   },
