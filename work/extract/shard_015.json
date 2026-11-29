@@ -1,0 +1,1350 @@
+{
+ "shard": "shard_015",
+ "shard_hash": "ebb7194d9dda",
+ "messages": [
+  {
+   "id": "giron-d/sent/277.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/278.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/279.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/28.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/280.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/281.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/282.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/283.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/284.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/285.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/286.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/287.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/288.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/289.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/29.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/290.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/291.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate candidate interview",
+     "signal": "handoff",
+     "quote": "Chris is an internal candidate. What do you think?",
+     "actors": [
+      "David Baumbach",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/292.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "flip deals to clearing book",
+     "signal": "handoff",
+     "quote": "Please flip these if applicable.",
+     "actors": [
+      "Darron Giron",
+      "Stacey Vallejo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/293.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "map portcalc region codes to book codes",
+     "signal": "occurrence",
+     "quote": "Org Region Code Tagg Book Code",
+     "actors": [
+      "Darron Giron",
+      "Russ Severson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/294.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate deal unwind approval policy",
+     "signal": "handoff",
+     "quote": "impact. Going forward, no long-term physical deals will be unwound without",
+     "actors": [
+      "Jeffrey Gossett",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/295.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/296.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/297.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/298.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/299.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "Please contact Mark and provide him with the documentation he needs.",
+     "actors": [
+      "Darron Giron",
+      "Mark Austin",
+      "Carole Frank"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/3.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/30.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/300.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "handoff",
+     "quote": "This is a Central deal. I work on the West Desk. I am forwarding it to the",
+     "actors": [
+      "Darron Giron",
+      "Genaro Mendoza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/301.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change deal rate in Sitara",
+     "signal": "occurrence",
+     "quote": "As usual, could you please change rate on S# 27239 for 12/00 production to",
+     "actors": [
+      "Tricia Truong",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/302.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/303.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/304.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/305.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/306.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "complete employee development plan",
+     "signal": "stall",
+     "quote": "I know this is late. I appologize. I need some help with the development",
+     "actors": [
+      "Darron Giron",
+      "Francisco deJesus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/308.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/309.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "calc and officialize book for credit",
+     "signal": "handoff",
+     "quote": "If so, did you calc and officialize the book one last time to",
+     "actors": [
+      "Nancy Hernandez",
+      "Darron Giron",
+      "Patrick Ryder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/31.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/310.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/311.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "collect signed performance review copy",
+     "signal": "occurrence",
+     "quote": "Could you please let me have a signed original copy of your review. Thanks.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/312.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate system procedure change to team",
+     "signal": "handoff",
+     "quote": "Make sure your group is looking out for this.",
+     "actors": [
+      "William Kasemervisz",
+      "Darron Giron"
+     ]
+    },
+    {
+     "activity": "verify position load post ids",
+     "signal": "manual_step",
+     "quote": "2. Since not everyone will do #1 - they should watch their position loads to",
+     "actors": [
+      "William Kasemervisz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/313.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change deal rate in Sitara",
+     "signal": "stall",
+     "quote": "This is just a friendly reminder.....",
+     "actors": [
+      "Tricia Truong",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/314.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/315.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate candidate interview",
+     "signal": "handoff",
+     "quote": "I just spoke with Toni. She should call you soon.",
+     "actors": [
+      "Darron Giron",
+      "Toni Graham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/316.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/317.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "Could you please read this request and get back to Mark with the info ASAP?",
+     "actors": [
+      "Darron Giron",
+      "Chris Walker",
+      "Jason Wolfe",
+      "Jennifer Bagwell"
+     ]
+    },
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "stall",
+     "quote": "Is there someone else that can direct us to? I would like to get this",
+     "actors": [
+      "Mark Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/318.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/319.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "complete performance evaluations",
+     "signal": "occurrence",
+     "quote": "Thanks. I think I can get them both done tomorrow.",
+     "actors": [
+      "Darron Giron",
+      "Hector McLoughlin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/32.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "grant deal origination credit",
+     "signal": "handoff",
+     "quote": "Take a look at this for me. Thanks.",
+     "actors": [
+      "Darron Giron",
+      "Ryan O'Rourke",
+      "Trey Hardy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/320.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review internal candidate resume",
+     "signal": "occurrence",
+     "quote": "Please review this internal candidate for your Risk positions. His",
+     "actors": [
+      "Toni Graham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/321.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/322.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "I forwarded this to Carole to take care of Northwest as she was running it",
+     "actors": [
+      "Jason Wolfe",
+      "Carole Frank"
+     ]
+    },
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "occurrence",
+     "quote": "I also sent off the Mgmt-West P&L",
+     "actors": [
+      "Jason Wolfe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/323.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/324.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "AA is all over me today. Please get this for Mark. Thanks.",
+     "actors": [
+      "Darron Giron",
+      "Chris Walker",
+      "Mark Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/325.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "I asked people in my group to respond to you.",
+     "actors": [
+      "Darron Giron",
+      "Mark Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/326.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "Could you please read this request and get back to Mark with the info ASAP?",
+     "actors": [
+      "Darron Giron",
+      "Chris Walker",
+      "Jason Wolfe",
+      "Jennifer Bagwell"
+     ]
+    },
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "stall",
+     "quote": "Is there someone else that can direct us to? I would like to get this",
+     "actors": [
+      "Mark Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/327.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "stall",
+     "quote": "I'm in Chicago right now and will return on Thursday. Let me know if you can",
+     "actors": [
+      "Darron Giron",
+      "Mark Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/328.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/329.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "answer deal ticket question",
+     "signal": "occurrence",
+     "quote": "This is a physical deal. Leg 4 is unwinding Leg 1.",
+     "actors": [
+      "Darron Giron",
+      "Derek Bailey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/33.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/330.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "schedule candidate interviews",
+     "signal": "occurrence",
+     "quote": "The following people will interview the candidates:",
+     "actors": [
+      "Darron Giron",
+      "Toni Graham"
+     ]
+    },
+    {
+     "activity": "schedule candidate interviews",
+     "signal": "handoff",
+     "quote": "You can contact Irena Hogan for scheduling.",
+     "actors": [
+      "Darron Giron",
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/331.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request analyst transfer into group",
+     "signal": "handoff",
+     "quote": "We would like to bring Bradley D. Jones into the Risk Management group.",
+     "actors": [
+      "Darron Giron",
+      "Andrea Richards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/332.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide auditor support documentation",
+     "signal": "handoff",
+     "quote": "please provide the applicable deal ticket and forwards details for these two",
+     "actors": [
+      "Mark Austin",
+      "Darron Giron",
+      "Chris Walker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/333.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/334.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide deal ticket number to requester",
+     "signal": "occurrence",
+     "quote": "The Sitara deal for the West Region is 555798",
+     "actors": [
+      "Darron Giron",
+      "John Griffith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/335.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/336.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/337.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "set up desk book in system",
+     "signal": "handoff",
+     "quote": "I need to have FT-DENVER set up in TDS.",
+     "actors": [
+      "Darron Giron",
+      "Bill Fortney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/338.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "nominate attendee for training or event",
+     "signal": "handoff",
+     "quote": "I nominate the two of you.",
+     "actors": [
+      "Darron Giron",
+      "Jeffrey Gossett",
+      "David Baumbach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/339.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update origination schedule for deals",
+     "signal": "manual_step",
+     "quote": "put all deals for Lagrasta's group into the origination file.",
+     "actors": [
+      "Jeffrey Gossett",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/34.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "collect process improvement suggestions",
+     "signal": "occurrence",
+     "quote": "Here is a list by group of suggested improvements for OA. I will arrange a",
+     "actors": [
+      "Jeffrey Gossett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/340.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request analyst transfer into group",
+     "signal": "handoff",
+     "quote": "We would like to bring Sladana Anna Kulic into the Risk Management group.",
+     "actors": [
+      "Darron Giron",
+      "Andrea Richards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/341.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/342.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/343.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update origination schedule for deals",
+     "signal": "handoff",
+     "quote": "essential that all information is accurate on the origination schedule.",
+     "actors": [
+      "Jeffrey Gossett",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/344.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/345.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report financial liquidations for index positions",
+     "signal": "occurrence",
+     "quote": "Attached is the file containing details for the Financial Liquidations",
+     "actors": [
+      "Anne Bike",
+      "Jim Little"
+     ]
+    },
+    {
+     "activity": "report financial liquidations for index positions",
+     "signal": "stall",
+     "quote": "We are still unable to provide support out",
+     "actors": [
+      "Anne Bike"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/346.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile pricing discrepancy with counterparty",
+     "signal": "occurrence",
+     "quote": "We have had price discrepancies and they would like to go over the",
+     "actors": [
+      "Genaro Mendoza",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/347.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report unlinked hedge to system team",
+     "signal": "handoff",
+     "quote": "Can you please advise your groups to contact either EOL or Jay Krish or Dat",
+     "actors": [
+      "Dawn Kenne",
+      "Darron Giron",
+      "Anne Bike"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/348.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/349.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate candidate interview",
+     "signal": "handoff",
+     "quote": "The Job ID is 106820. I would like to get her in for an interview early next",
+     "actors": [
+      "Darron Giron",
+      "Molly Magee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/35.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/350.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review analyst candidate resumes",
+     "signal": "handoff",
+     "quote": "Darron, attached are the resumes for Tobin Carlson, Hector Alviar, and Steven",
+     "actors": [
+      "Andrea Richards",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/351.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "occurrence",
+     "quote": "Please rebook NW2862.8,.9 to Bank of America, National Association",
+     "actors": [
+      "Derek Bailey",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/352.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/353.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate analyst rotation staffing",
+     "signal": "occurrence",
+     "quote": "I want Pat back in this group.",
+     "actors": [
+      "David Baumbach",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/354.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate analyst rotation staffing",
+     "signal": "occurrence",
+     "quote": "Believe me, I understand why you want him in your group.",
+     "actors": [
+      "Darron Giron",
+      "David Baumbach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/355.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/356.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide analyst placement details",
+     "signal": "occurrence",
+     "quote": "The locations are all the same because I'm not sure exactly where they will",
+     "actors": [
+      "Darron Giron",
+      "Andrea Richards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/357.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "I was told that these should be The Peoples Gas Light & Coke Company.",
+     "actors": [
+      "Lesli Campbell",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/358.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request analyst candidate list",
+     "signal": "handoff",
+     "quote": "Is it possible to get a list of first year analysts who graduated in December",
+     "actors": [
+      "Darron Giron",
+      "Andrea Richards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/359.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/36.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/360.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "flip deals to clearing book",
+     "signal": "handoff",
+     "quote": "flip them to the FT-US/CAND-ERMS book right away.",
+     "actors": [
+      "Stacey Vallejo"
+     ]
+    },
+    {
+     "activity": "identify deals needing book flip",
+     "signal": "occurrence",
+     "quote": "Goss said you may have a calc set up to identify these deals.",
+     "actors": [
+      "William Kelly",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/361.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "explain daily P&L top-level adjustment",
+     "signal": "occurrence",
+     "quote": "The $1.7M is in Jim's book.",
+     "actors": [
+      "Darron Giron",
+      "Richard Tomaski"
+     ]
+    },
+    {
+     "activity": "send daily P&L report",
+     "signal": "occurrence",
+     "quote": "I'll send the prior day P&L's tonight.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/362.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "NG5405.1 instead of NG5401.1",
+     "actors": [
+      "Darron Giron",
+      "Mary Ruffer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/363.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "prepare candidate interview questions",
+     "signal": "occurrence",
+     "quote": "What does being short/long a position mean?",
+     "actors": [
+      "Darron Giron",
+      "William Kelly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/364.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "forward desk summary instructions to book admins",
+     "signal": "handoff",
+     "quote": "could you please forward this to your intra-month book admins.",
+     "actors": [
+      "Kam Keiser",
+      "Darron Giron"
+     ]
+    },
+    {
+     "activity": "correct desk level summary entries",
+     "signal": "rework",
+     "quote": "The OA group has had many problems in the past with our desk level summaries",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/365.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/366.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/367.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "It is good for me.",
+     "actors": [
+      "Darron Giron",
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/368.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "complete employee development plan",
+     "signal": "occurrence",
+     "quote": "My employee in question fell out in \"Needs Improvement\" because of the lack",
+     "actors": [
+      "Darron Giron",
+      "Francisco deJesus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/369.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "explain daily P&L top-level adjustment",
+     "signal": "occurrence",
+     "quote": "I didn't top level that amount tonight. The Central desk has the other side",
+     "actors": [
+      "Darron Giron",
+      "James Simpson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/37.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/370.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/371.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/372.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system enhancement for deal bridge",
+     "signal": "handoff",
+     "quote": "we will be able to get the Sitara number entered in the Link field in Tagg?",
+     "actors": [
+      "Darron Giron",
+      "Sheri Thomas",
+      "Torrey Moorer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/373.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily P&L report",
+     "signal": "occurrence",
+     "quote": "Your UA4 is 12,000 MMBtu and $103,800.",
+     "actors": [
+      "Darron Giron",
+      "James Simpson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/374.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily physical forward detail",
+     "signal": "rework",
+     "quote": "It would help if I attached the file.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/375.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily P&L report",
+     "signal": "occurrence",
+     "quote": "Your UA4 is 12,000 MMBtu and $103,800.",
+     "actors": [
+      "Darron Giron",
+      "James Simpson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/376.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/377.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate remote calc procedure",
+     "signal": "handoff",
+     "quote": "We can now calc at home/on the laptops.",
+     "actors": [
+      "David Baumbach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/378.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change deal rate in Sitara",
+     "signal": "occurrence",
+     "quote": "Could you please change rate on the above Sitara to $4.15544 for Nov. 00",
+     "actors": [
+      "Tricia Truong",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/379.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/38.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/380.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "monitor deal bridge after release",
+     "signal": "occurrence",
+     "quote": "Tara and I will be here early in the morning to monitor the bridge and make",
+     "actors": [
+      "Dawn Kenne",
+      "Tara Sweitzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/381.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "mark physical deals in system",
+     "signal": "handoff",
+     "quote": "Please make sure that all physical deals with a finacial component are marked",
+     "actors": [
+      "Jeffrey Gossett",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/382.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "load curve spreadsheets into system",
+     "signal": "rework",
+     "quote": "I also noticed that INTRA-NORTHEAST-PHY was officialised 4 times - 2 times in",
+     "actors": [
+      "Ganapathy Ramesh",
+      "Burton McIntyre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/383.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "validate deals in new system bridge",
+     "signal": "occurrence",
+     "quote": "The deals look good in both Tagg and Sitara, but the link field in Tagg has",
+     "actors": [
+      "Darron Giron",
+      "Dawn Kenne"
+     ]
+    },
+    {
+     "activity": "link deal ticket numbers across systems",
+     "signal": "stall",
+     "quote": "not been populated with the Sitara number.",
+     "actors": [
+      "Darron Giron",
+      "Dawn Kenne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/384.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate new book names to team",
+     "signal": "handoff",
+     "quote": "extremely important that any deal booked to the East is communicated quickly",
+     "actors": [
+      "William Kelly",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/385.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/386.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/387.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/388.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/389.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/39.",
+   "business": true,
+   "observations": []
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Write(./corpus/**)",
+      "Edit(./corpus/**)",
+      "Write(./obs/**)",
+      "Edit(./obs/**)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}

@@ -1,0 +1,778 @@
+{
+ "shard": "shard_010",
+ "shard_hash": "5cbe0d9f4142",
+ "messages": [
+  {
+   "id": "giron-d/inbox/148.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/149.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/15.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit expense report",
+     "signal": "occurrence",
+     "quote": "please have all outstanding employee expenses in your possession filed through Enron's XMS system as soon as possible.",
+     "actors": [
+      "Georgeanne Hodges"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/150.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "compile list of curves to load",
+     "signal": "handoff",
+     "quote": "Zhiyong needs to get a list of all curves we will be loading for Netco. by tomorrow.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    },
+    {
+     "activity": "compile list of curves to load",
+     "signal": "handoff",
+     "quote": "When you all are done identifying those curves could you please get me a list of the curves by risk type?",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/151.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/152.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/153.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "Requests for RiskTrac have been sent.",
+     "actors": [
+      "John Valdes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/154.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review and update curve location mappings",
+     "signal": "manual_step",
+     "quote": "Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    },
+    {
+     "activity": "review and update curve location mappings",
+     "signal": "manual_step",
+     "quote": "I highlighted the rows to be changed in yellow.",
+     "actors": [
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/155.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review and update curve location mappings",
+     "signal": "manual_step",
+     "quote": "Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/156.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "share curve list file location",
+     "signal": "handoff",
+     "quote": "The curve lists are saved in O:\\erms\\erms_adm\\netco\\central\\current central/ontario curves.xls",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/157.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/158.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/159.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "Please add Financial and Control group to these book requests if they are missing.",
+     "actors": [
+      "Phillip Love",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/16.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/160.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "attached is a new matrix for each desk. This should replace the previous matrix you are using.",
+     "actors": [
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/161.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "These are book requests for the Netco books for all regions.",
+     "actors": [
+      "Kam Keiser",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/162.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/163.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/164.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "build trading book access matrix",
+     "signal": "handoff",
+     "quote": "I saved the file for us to send to Susan Trevino for all the book access requests.",
+     "actors": [
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/165.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/166.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/167.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/168.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/169.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/17.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/170.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/171.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/172.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/173.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/174.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/175.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/176.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/177.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/178.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/179.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/18.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/180.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/181.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "occurrence",
+     "quote": "Your EnronOnline user ID and password is noted below.",
+     "actors": [
+      "Sunil Abraham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/182.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send billing spreadsheet to billing staff",
+     "signal": "handoff",
+     "quote": "The attached spreadsheet indicates proper billing for Citizens for June for the Griffith deal.",
+     "actors": [
+      "Chris Foster",
+      "Darla Saucier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/183.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/184.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/185.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/186.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reset system account password",
+     "signal": "occurrence",
+     "quote": "The password for your account:P00502976 has been reset to:14062321",
+     "actors": [
+      "SAP security"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/187.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/188.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "collect team profiles for website",
+     "signal": "handoff",
+     "quote": "I'd really appreciate that you take a few minutes of your time and write one or two paragraphs with your professional development (with some personal touch) by Friday this week.",
+     "actors": [
+      "Jose Molina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/189.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/19.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "answer questions on deal valuation file",
+     "signal": "handoff",
+     "quote": "Do you have quantities at price or is it all calculations?",
+     "actors": [
+      "Laura Luce"
+     ]
+    },
+    {
+     "activity": "send deal cash flow summary file",
+     "signal": "handoff",
+     "quote": "One summarizes the monthly cash flow into two columns (Peoples Deal and PERC Deal).",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/190.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "notify users of application change",
+     "signal": "handoff",
+     "quote": "Please inform all ERMS RUNM users in your respective groups.",
+     "actors": [
+      "Karima Husain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/191.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/192.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/193.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/194.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/195.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send customer load profile data",
+     "signal": "handoff",
+     "quote": "attached is the AGC load profile data that we visited about on the phone today.",
+     "actors": [
+      "Jerrell Clark",
+      "Bryant Frihart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/196.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/197.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/198.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/199.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/2.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "PLEASE RSVP (BY REPLYING TO THIS E-MAIL) - IF YOU HAVEN'T DONE SO ALREADY",
+     "actors": [
+      "Neil Davies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/20.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate system test simulation",
+     "signal": "occurrence",
+     "quote": "we are planning an online trading simulation for Thursday, February 7 from 0900 to 1100 (CST).",
+     "actors": [
+      "David Forster"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/200.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/201.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/202.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/203.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/204.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/205.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/206.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/207.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/208.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/209.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/21.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send restated profit and loss report",
+     "signal": "rework",
+     "quote": "We have restated our p&l for 1/31/02. The file is called 013102final2.xls.",
+     "actors": [
+      "Lynn Pikofsky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/210.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "test application change before cutover",
+     "signal": "occurrence",
+     "quote": "We urge all the users to please test the application by typing the following:",
+     "actors": [
+      "Karima Husain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/211.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "occurrence",
+     "quote": "Please find attached the estimated nomination for gas flow beginning",
+     "actors": [
+      "Brent Hayhurst"
+     ]
+    },
+    {
+     "activity": "change nomination volume",
+     "signal": "occurrence",
+     "quote": "This includes an additional swing purchase of 2,155 MMBtu for the South",
+     "actors": [
+      "Brent Hayhurst"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/212.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/213.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate performance review ranking",
+     "signal": "rework",
+     "quote": "I communicated her review but not the ranking.",
+     "actors": [
+      "Darron Giron",
+      "Karen Buckley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/214.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/215.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/216.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/217.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/218.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "handoff",
+     "quote": "it would be most helpful to meet with the relevant individuals in Gas Trading",
+     "actors": [
+      "Iris Mack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/219.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update market lists from generation data",
+     "signal": "handoff",
+     "quote": "Please review this information and pull your relevant date.",
+     "actors": [
+      "Laura Luce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/22.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/220.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "handoff",
+     "quote": "I will be setting a meeting with Iris to walk us through closed transactions YTD and specific structures.",
+     "actors": [
+      "Laura Luce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/221.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/222.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/223.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/224.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/225.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/226.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/227.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/228.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/229.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "occurrence",
+     "quote": "Your user account has been activated in the Learning Management System.",
+     "actors": [
+      "ISC registrar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/23.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "compile list of products and book mappings",
+     "signal": "stall",
+     "quote": "Dawn has given us until noon Wednesday to get them the final list of EOL products and book mappings.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    },
+    {
+     "activity": "review and update curve location mappings",
+     "signal": "handoff",
+     "quote": "can you guys check with your traders and see if they need any changes made to the files, and let them change any links?",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/230.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/231.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/232.",
+   "business": false,
+   "observations": []
+  }
+ ]
+}

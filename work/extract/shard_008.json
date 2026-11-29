@@ -1,0 +1,1683 @@
+{
+ "shard": "shard_008",
+ "shard_hash": "1ca94e1158ff",
+ "messages": [
+  {
+   "id": "farmer-d/logistics/817.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "handoff",
+     "quote": "The above referenced meters need to be placed on a K. Please note the",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/818.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update deal tickets and swing parameters",
+     "signal": "occurrence",
+     "quote": "I am implementing the following changes to Humble Gas Pipeline and King Ranch Gas",
+     "actors": [
+      "Mandy MacKinnon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/82.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update meter setup in pipeline system",
+     "signal": "occurrence",
+     "quote": "Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT.",
+     "actors": [
+      "Marlene Hilliard",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/820.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit monthly supply availability volumes",
+     "signal": "handoff",
+     "quote": "Attached are some revised volumes for March, 2000.",
+     "actors": [
+      "Cynthia Cantrell",
+      "Ami Chokshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/821.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report daily actual flow volumes",
+     "signal": "occurrence",
+     "quote": "I have updated the flow volumes for HL&P",
+     "actors": [
+      "Kimberly Vaughn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/822.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "occurrence",
+     "quote": "The following deals have end dates of 2/28/00 and likely should be 2/29/00.",
+     "actors": [
+      "Bryan Hull",
+      "Carlos Rodriguez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/823.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "set up storage and transport pathing",
+     "signal": "rework",
+     "quote": "Cilco needs to be pathed the following way on a withdrawl day or month",
+     "actors": [
+      "Howard Camp",
+      "Rita Wynne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/824.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "I would like for these sessions to be separate, only because my group is",
+     "actors": [
+      "Rita Wynne",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/825.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request equipment purchase approval",
+     "signal": "handoff",
+     "quote": "In order to ensure that all computer-related equipment is being properly",
+     "actors": [
+      "Lisa Cousino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/826.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "stall",
+     "quote": "Have you heard anything on this yet? I need to pay it by Thursday.",
+     "actors": [
+      "Megan Parker",
+      "Sherlyn Schumack",
+      "Kimberly Vaughn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/827.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/829.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide monthly business calendar",
+     "signal": "handoff",
+     "quote": "please provide me with your monthly calendars showing your vital business days",
+     "actors": [
+      "Yvette Connevey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/83.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create intercompany deals for monthly booking",
+     "signal": "stall",
+     "quote": "March forward was never completed.",
+     "actors": [
+      "Megan Parker",
+      "Julie Meyers"
+     ]
+    },
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "Zero out the prices on the HPLC sales to Texas General Land Office, leave volume only.",
+     "actors": [
+      "Megan Parker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/830.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "For March 1 to 10, Enron Methanol will take zero volumes (they will be down",
+     "actors": [
+      "Lee Papayoti",
+      "Eric Bass"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/831.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "handoff",
+     "quote": "We do pay Spinnaker I-.08.",
+     "actors": [
+      "Ami Chokshi",
+      "O'Neal Winfree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/834.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "occurrence",
+     "quote": "Enron Methanol nominates the following requirements for the Methanol Plant",
+     "actors": [
+      "Michael Mitcham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/835.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/836.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review monthly charges on cost report",
+     "signal": "occurrence",
+     "quote": "Please check your January 2000 RC report and make sure you were properly charged for",
+     "actors": [
+      "Lisa Cousino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/837.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile pipeline invoice rates to deal tickets",
+     "signal": "occurrence",
+     "quote": "I researched the statements you sent me and found deal ticket #109925 in",
+     "actors": [
+      "Lauri Allen",
+      "Kellie Bilski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/838.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Could you extend the deal or get me the number for the new deal if there is one?",
+     "actors": [
+      "Fred Boas",
+      "Stella Morris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/839.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile pipeline invoice rates to deal tickets",
+     "signal": "handoff",
+     "quote": "Do you guys agree with the rate?",
+     "actors": [
+      "Lauri Allen",
+      "Elsa Villarreal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/84.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit hours survey",
+     "signal": "stall",
+     "quote": "Will you please let know which commercial team you supported and the percentage",
+     "actors": [
+      "Roxanne Saldana",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/840.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct counterparty pipeline assignment",
+     "signal": "handoff",
+     "quote": "The CES transactions that are current on this pipe should be",
+     "actors": [
+      "Mandy MacKinnon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/841.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Please mark your calendar for the upcoming",
+     "actors": [
+      "Yvette Connevey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/842.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Please hold Thursday, March 9th 11:30 - 5:00 pm as Tentative for the Follow",
+     "actors": [
+      "Yvette Connevey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/844.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report top customers list",
+     "signal": "rework",
+     "quote": "I need the the twenty biggest customers on the purchase side.",
+     "actors": [
+      "Jody Crook",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/845.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/846.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/847.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "notify product control of deal changes",
+     "signal": "occurrence",
+     "quote": "We (Product Control) should be notified immediately if someone is requesting to",
+     "actors": [
+      "Sheri Thomas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/849.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "cross train desk duties",
+     "signal": "handoff",
+     "quote": "In an attempt to continue cross training on our desk, Jackie and Susan will",
+     "actors": [
+      "Pat Clynes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/85.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "Killam Oil called when they did not receive their payment for May 2001.",
+     "actors": [
+      "Megan Parker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/850.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "handoff",
+     "quote": "This is the estimated Josey Ranch nomination for the month of March",
+     "actors": [
+      "Bob Withers",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/851.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update meter estimate file",
+     "signal": "handoff",
+     "quote": "Please have Steve remove the meters in the following list from the estimate",
+     "actors": [
+      "Gary Hanks",
+      "David Stadnick"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/852.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send monthly industrial report",
+     "signal": "manual_step",
+     "quote": "I need you to update this for March.",
+     "actors": [
+      "Daren Farmer",
+      "Robert Lloyd",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/853.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update meter setup in pipeline system",
+     "signal": "occurrence",
+     "quote": "The two new pooling points are as follows",
+     "actors": [
+      "Robert Lloyd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/854.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit hours survey",
+     "signal": "handoff",
+     "quote": "Please provide a completed \"Hours\" survey for each position within your group.",
+     "actors": [
+      "Shari Mao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/855.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update counterparty names in system",
+     "signal": "occurrence",
+     "quote": "The counterparty name will be overlaid with the new name on Tuesday (2/29)",
+     "actors": [
+      "Marilyn Colbert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/856.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit activity driver survey",
+     "signal": "handoff",
+     "quote": "Please select your RCs, and fill in the driver quantity for the requested driver for",
+     "actors": [
+      "Shari Mao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/857.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "add meters to deal ticket",
+     "signal": "handoff",
+     "quote": "Please add the following to the one month ticket with Columbus Energy for March",
+     "actors": [
+      "Melissa Graves",
+      "Tom Acton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/859.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "deal ticket #143709 was never",
+     "actors": [
+      "Susan Trevino",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/86.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "path and actualize volumes in system",
+     "signal": "occurrence",
+     "quote": "I have pathed the volumes in Unify.",
+     "actors": [
+      "Daren Farmer",
+      "Antoinette Beale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/860.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report daily actual flow volumes",
+     "signal": "occurrence",
+     "quote": "Attached are the February preliminary numbers",
+     "actors": [
+      "Kimberly Vaughn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/861.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "stall",
+     "quote": "Have you had a chance to look at this yet?",
+     "actors": [
+      "Kimberly Vaughn",
+      "Sherlyn Schumack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/862.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update monthly cost allocation percentages",
+     "signal": "handoff",
+     "quote": "Please review the attached January Allocation %'s and update accordingly for February.",
+     "actors": [
+      "Jennifer Blay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/863.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review monthly charges on cost report",
+     "signal": "rework",
+     "quote": "some reclasses need to be made because you no longer",
+     "actors": [
+      "Lisa Cousino",
+      "Brian Heinrich"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/864.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review monthly charges on cost report",
+     "signal": "occurrence",
+     "quote": "I wanted to let everyone know that there will not be a charge in 2000 for any Energy Operations employee",
+     "actors": [
+      "Lisa Cousino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/866.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "They would like to drop the volume again to 4400.",
+     "actors": [
+      "Tom Acton",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/867.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct transport rates on usage tickets",
+     "signal": "handoff",
+     "quote": "yes let's check the rates on the transport usage tickets.",
+     "actors": [
+      "Mary Smith",
+      "Heidi Withers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/868.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile intercompany accrual volume variances",
+     "signal": "occurrence",
+     "quote": "Below is a list of Sitara deals that had volume variances or where one side",
+     "actors": [
+      "Gregg Lenart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/869.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "rework",
+     "quote": "I have identified the additional HPLC wellhead purchases and have made",
+     "actors": [
+      "Mandy MacKinnon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/87.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "You have received this email because you are listed as a data approver.",
+     "actors": [
+      "ARSystem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/870.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "Please give her access to a recorded line.",
+     "actors": [
+      "Barbara Lewis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/872.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Can you please extend sitara deal #156657 for 3/1/00, if the deal will",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/873.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Daren, can these deals be extended or are there new deals to replace the ones",
+     "actors": [
+      "Stella Morris",
+      "Anita Luong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/874.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct pipeline rates on monthly statements",
+     "signal": "handoff",
+     "quote": "I have a lot of PMA's",
+     "actors": [
+      "Heidi Withers",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/875.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "I never saw where you opened your e-mail.",
+     "actors": [
+      "Stella Morris",
+      "Fred Boas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/876.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "handoff",
+     "quote": "Do I cut deal 157279 by 10000 to make up to Lower Colorado?",
+     "actors": [
+      "Thu Nguyen",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/877.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "stall",
+     "quote": "Have you a chance to look into this?",
+     "actors": [
+      "Thu Nguyen",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/878.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "stall",
+     "quote": "The new deal, 158220, is missing 10,000 for day 1.",
+     "actors": [
+      "Thu Nguyen",
+      "Tina Valadez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/879.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Please apprise if you can extend the ticket for this small amount for 3/1/2000",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/88.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/880.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "handoff",
+     "quote": "As we spoke of this morning.",
+     "actors": [
+      "Ricky Archer",
+      "Robert Lloyd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/881.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Could one of you please extend deal # 151203 for meter 1595?",
+     "actors": [
+      "Aimee Lannou",
+      "Karen Lindley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/883.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "approve pricing curve mapping change",
+     "signal": "handoff",
+     "quote": "Would you have an objection to mapping the East Texas Gas System to the",
+     "actors": [
+      "David Baumbach",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/884.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off customer pressure issue notes",
+     "signal": "handoff",
+     "quote": "The below memo was rec'd on today from my contact at Lyondell (John Allen)",
+     "actors": [
+      "Jackie Young"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/885.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update meter setup in pipeline system",
+     "signal": "stall",
+     "quote": "I phoned Jackie Morgan to request that the aforementioned meter be added for",
+     "actors": [
+      "Jackie Young",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/886.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request accounting arrangement for meter volumes",
+     "signal": "handoff",
+     "quote": "I need an accounting arrangement set up",
+     "actors": [
+      "Susan Trevino",
+      "Sherlyn Schumack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/887.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit salary survey questionnaire",
+     "signal": "handoff",
+     "quote": "Please fill out and have submitted back to Kim by Friday at 3:00 pm.",
+     "actors": [
+      "Yvette Connevey",
+      "Kim Melodick"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/888.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily profit and loss report",
+     "signal": "occurrence",
+     "quote": "we attached both a consolidated p&l and an updated prudency schedule.",
+     "actors": [
+      "Bryan Hull"
+     ]
+    },
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "Darren noticed the incorrect volumes on these tickets and had logistics zero them",
+     "actors": [
+      "Bryan Hull",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/889.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off customer pressure issue notes",
+     "signal": "handoff",
+     "quote": "This is another FYI from my contact @ Lyondell (98-1063).",
+     "actors": [
+      "Jackie Young"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/89.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "handoff",
+     "quote": "You may want to give Antoinette a call",
+     "actors": [
+      "George Smith",
+      "Antoinette Beale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/890.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off customer pressure issue notes",
+     "signal": "handoff",
+     "quote": "This is message #2.",
+     "actors": [
+      "Jackie Young"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/892.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "approve customer trip proposal",
+     "signal": "handoff",
+     "quote": "Please review as soon as you have time and get back to me with any questions",
+     "actors": [
+      "Heather Choate",
+      "Pat Clynes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/895.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Costilla has sent in a new request , take a look and let me know.",
+     "actors": [
+      "Tom Acton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/896.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Can you please check into whether or not the below deals for the above meters",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/897.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "verify contract validity on deal",
+     "signal": "handoff",
+     "quote": "Is the contract with Cokinos on deal 151669 valid for Feb and Mar 20000?",
+     "actors": [
+      "Daren Farmer",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/898.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Could you please extend deal #169625 for meter 1520 for",
+     "actors": [
+      "Aimee Lannou",
+      "Anita Luong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/899.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "I'm going to place 98-9676 on Strangers Gas until you",
+     "actors": [
+      "Jackie Young",
+      "Robert Lloyd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/9.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create deal and balance storage volumes",
+     "signal": "occurrence",
+     "quote": "The deals have been pathed and I have just actualized and balanced them.",
+     "actors": [
+      "Stephen Swisher",
+      "Rita Wynne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/90.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct deal pricing with counterparty",
+     "signal": "occurrence",
+     "quote": "Elizabeth Hernandez fixed this deal for me.",
+     "actors": [
+      "Megan Parker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/900.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update counterparty names in system",
+     "signal": "occurrence",
+     "quote": "This is the initial merger/name change notice for March 2000.",
+     "actors": [
+      "Marilyn Colbert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/902.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Do you want to arrange a buyback for this activity.",
+     "actors": [
+      "Robert Lloyd",
+      "Gary Lamphier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/903.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve pipeline imbalance",
+     "signal": "occurrence",
+     "quote": "Gary agreed to let the deficiency volumes hit the buyback that is set",
+     "actors": [
+      "Robert Lloyd",
+      "Howard Camp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/904.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct deal pricing with counterparty",
+     "signal": "handoff",
+     "quote": "Can you tell me the trader's name at Amoco that the",
+     "actors": [
+      "Julie Meyers",
+      "Megan Parker",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/905.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Please zero out the volumes until further notice.",
+     "actors": [
+      "Gary Lamphier",
+      "Robert Lloyd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/906.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/907.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "handoff",
+     "quote": "(See attached file: egmnom-Mar.xls)",
+     "actors": [
+      "Ami Chokshi",
+      "Royal Edmondson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/908.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "occurrence",
+     "quote": "Per our phone conversation.",
+     "actors": [
+      "Ricky Archer",
+      "Robert Lloyd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/91.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct deal pricing with counterparty",
+     "signal": "handoff",
+     "quote": "Should this pricing be tiered?",
+     "actors": [
+      "Megan Parker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/910.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve pipeline imbalance",
+     "signal": "handoff",
+     "quote": "you have been selected to be a part of a team to address",
+     "actors": [
+      "Rita Wynne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/913.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Here's REVISED March 2000 (effective 3/18/00 ) setup for Josey:",
+     "actors": [
+      "Bob Withers",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/914.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review monthly charges on cost report",
+     "signal": "handoff",
+     "quote": "If he was not here for this time period please verify that you are not being charged",
+     "actors": [
+      "Lisa Csikos",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/915.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Please make note of the room change, Monday's Devon pricing (January) meeting",
+     "actors": [
+      "Mary Ellenberger",
+      "Ami Chokshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/916.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve pipeline imbalance",
+     "signal": "handoff",
+     "quote": "We need to get together this afternoon at 2:00 PM in room 3745 to discuss how",
+     "actors": [
+      "Howard Camp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/917.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve pipeline imbalance",
+     "signal": "stall",
+     "quote": "unaccounted for March 2000 on Texas was a little over",
+     "actors": [
+      "Rita Wynne",
+      "Howard Camp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/919.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "I need a service list contract set up for ENA for the MidTex line for Feb. 00",
+     "actors": [
+      "Aimee Lannou",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/92.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "plan backup site staffing",
+     "signal": "handoff",
+     "quote": "please give me the number of desks you will need on the 30th floor.",
+     "actors": [
+      "Robert Superty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/920.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report daily actual flow volumes",
+     "signal": "occurrence",
+     "quote": "It started with 12,036 on the first and has slowly droped to 10,483 on the",
+     "actors": [
+      "Tom Acton",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/921.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Here's REVISED March 2000 (effective 3/21/00 9:00am cycle) setup for Josey:",
+     "actors": [
+      "Kevin McLarney",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/922.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct deal pricing with counterparty",
+     "signal": "handoff",
+     "quote": "Can you tell me what the correct price is?",
+     "actors": [
+      "Megan Parker",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/923.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit hours survey",
+     "signal": "stall",
+     "quote": "This lack of information prevents your expenses",
+     "actors": [
+      "Shari Mao",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/924.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile storage volume variance",
+     "signal": "handoff",
+     "quote": "The Cilco volumes are different than the confirmed volumes to Cilco.",
+     "actors": [
+      "Kenny Soignet",
+      "Lisa Kinsey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/925.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "override zero volumes feeding deal tickets",
+     "signal": "stall",
+     "quote": "Someone needs to be overriding the 0 volumes so that Sitara is receiving",
+     "actors": [
+      "Lauri Allen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/927.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "I need a desk to desk deal set up at meter 378 for February 2000.",
+     "actors": [
+      "Fred Boas",
+      "Aimee Lannou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/928.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "override zero volumes feeding deal tickets",
+     "signal": "manual_step",
+     "quote": "In the mean time we are overriding the volumes in POPS with the estimated volumes.",
+     "actors": [
+      "Charlotte Hawkins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/929.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "rework",
+     "quote": "This transaction has not been scheduled correctly.",
+     "actors": [
+      "Lauri Allen",
+      "Jackie Young",
+      "Carlos Rodriguez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/93.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "add meters to deal ticket",
+     "signal": "handoff",
+     "quote": "We need to add TGPL meter 52-1087 to deal 895951.",
+     "actors": [
+      "Megan Parker",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/930.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report transport contract numbers",
+     "signal": "handoff",
+     "quote": "The Oasis contract #s are: 028 27099 201",
+     "actors": [
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/931.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request labor distribution report",
+     "signal": "handoff",
+     "quote": "Who do I talk to about getting Daren Farmer a Labor Distribution report.",
+     "actors": [
+      "Yvette Connevey",
+      "Brian Heinrich"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/932.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review monthly charges on cost report",
+     "signal": "occurrence",
+     "quote": "Starting with March, all Labor Distribution reports will come through me, and",
+     "actors": [
+      "Brian Heinrich",
+      "Yvette Connevey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/933.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "kill duplicate deal in system",
+     "signal": "handoff",
+     "quote": "There are two Storage deals that are using the same contract number.",
+     "actors": [
+      "Karie Hastings",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/934.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile storage volume variance",
+     "signal": "occurrence",
+     "quote": "Yes, they are taken care of.",
+     "actors": [
+      "George Grant",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/935.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "override zero volumes feeding deal tickets",
+     "signal": "stall",
+     "quote": "their programmers are working on a fix to the problem as we speak.",
+     "actors": [
+      "Tom Acton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/936.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "override zero volumes feeding deal tickets",
+     "signal": "handoff",
+     "quote": "so systematically, no information equals zero.",
+     "actors": [
+      "Michael Eiben",
+      "Gary Anderson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/937.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "occurrence",
+     "quote": "This particular meter looks okay today, so should not be impacting UA4.",
+     "actors": [
+      "Lauri Allen",
+      "Bryan Hull"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/94.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "add meters to deal ticket",
+     "signal": "handoff",
+     "quote": "We need to add TGPL meter 52-1087 to deal 895951.",
+     "actors": [
+      "Megan Parker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/940.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off on-call notes",
+     "signal": "handoff",
+     "quote": "In my absence please call Jackie Young @ 3-9497.",
+     "actors": [
+      "Robert Lloyd",
+      "Jackie Young"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1331 @@
+{
+ "shard": "shard_009",
+ "shard_hash": "475f487f1bbd",
+ "messages": [
+  {
+   "id": "farmer-d/logistics/941.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off coverage during absence",
+     "signal": "handoff",
+     "quote": "In my absence please call Jackie Young @ 3-9497.",
+     "actors": [
+      "Robert E Lloyd",
+      "Jackie Young"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/942.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "The problem with the January payment is that the deal is set up incorrectly",
+     "actors": [
+      "Sherlyn Schumack",
+      "Stephanie Gomes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/943.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/944.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "can you set up a delivery deal for meter 8740 for Jan 00 and Dec.",
+     "actors": [
+      "Aimee Lannou",
+      "Daren Farmer"
+     ]
+    },
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "occurrence",
+     "quote": "Days 12-14 did not flow enough to cover the noms for Western.",
+     "actors": [
+      "Aimee Lannou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/945.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/946.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "occurrence",
+     "quote": "Thu - it will be reallocated in about five minutes.",
+     "actors": [
+      "Aimee Lannou",
+      "Thu Nguyen"
+     ]
+    },
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "handoff",
+     "quote": "The only other remedy is to book the variance on the partnership imbalance.",
+     "actors": [
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/947.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "allocate production volumes to deals",
+     "signal": "rework",
+     "quote": "This is one of the deals which you told me to zero out.",
+     "actors": [
+      "Thu Nguyen",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/948.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "I combined the tickets for the Southern Union plants at Port Arthur and",
+     "actors": [
+      "Bryan Hull"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/949.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "allocate production volumes to deals",
+     "signal": "occurrence",
+     "quote": "There are only two deals on PGEV pipeline:",
+     "actors": [
+      "Thu Nguyen",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/95.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "I have not heard back from Mike Olsen on this.",
+     "actors": [
+      "Megan Parker",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/950.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "occurrence",
+     "quote": "Daren, I will still have interconnect variance at this deal.",
+     "actors": [
+      "Thu Nguyen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/951.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "allocate production volumes to deals",
+     "signal": "stall",
+     "quote": "I must be missing something.",
+     "actors": [
+      "Thu Nguyen",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/952.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "I just wanted to confirm my vacation days",
+     "actors": [
+      "Stacey Neuweiler",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/953.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "Could you let me know if this is valid or not?",
+     "actors": [
+      "Charlotte Hawkins",
+      "Daren Farmer",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/954.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "handoff",
+     "quote": "Please submit your scheduled April Vacation to me by the end of Monday",
+     "actors": [
+      "Yvette Connevey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/955.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "(See attached file: egmnom-Mar.xls)",
+     "actors": [
+      "Ami Chokshi",
+      "Royal Edmondson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/956.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send monthly budget report",
+     "signal": "occurrence",
+     "quote": "Final February budget numbers attached.",
+     "actors": [
+      "Yvette Connevey",
+      "Jennifer Blay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/957.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request invoice billing correction",
+     "signal": "handoff",
+     "quote": "We would like to have the Texas deals billed directly to HPL.",
+     "actors": [
+      "Megan Parker",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/958.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request pipeline contract name correction",
+     "signal": "rework",
+     "quote": "I would like to change the pipeline to reflect the correct pipeline name",
+     "actors": [
+      "Marlene Hilliard",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/959.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/96.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty price discrepancy on deal",
+     "signal": "stall",
+     "quote": "I sent this issue to Danny back in January and he said the IF price was correct, but The Houston Exploration is sticking to their price.",
+     "actors": [
+      "Megan Parker",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/960.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/961.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/962.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/963.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty invoice dispute",
+     "signal": "handoff",
+     "quote": "Pat Dresner (accountant) at Midcon Texas says she does not show these deals",
+     "actors": [
+      "Tina Valadez",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/965.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "kill duplicate deal in system",
+     "signal": "handoff",
+     "quote": "Can you cut off deal 47472 going forward?",
+     "actors": [
+      "Karie Hastings",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/966.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit analyst hiring needs",
+     "signal": "handoff",
+     "quote": "Please read the attached and provide Shelley the requested information if you",
+     "actors": [
+      "Brenda Herod"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/967.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "fyi - you will need to enter this into Sitara",
+     "actors": [
+      "Lee Papayoti",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/968.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Please let me know when you have time to meet with Megan and I on this new",
+     "actors": [
+      "Katherine Herrera",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/969.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report meters affected by pipeline outage",
+     "signal": "occurrence",
+     "quote": "We will not be able to feed these from HPL during the outage.",
+     "actors": [
+      "Gary Hanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/97.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "path deal volumes in system",
+     "signal": "stall",
+     "quote": "Daren - can you please let me know the status on this for 02/2000?",
+     "actors": [
+      "Gloria Barkowsky",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/970.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit monthly gas nomination",
+     "signal": "occurrence",
+     "quote": "Enron Methanol nominates the following natural gas requirements for the",
+     "actors": [
+      "Michael Mitcham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/971.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/972.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile meter volume variance",
+     "signal": "stall",
+     "quote": "Kyle and Greg this issue is still unresolved as well as a 6,000 variance on",
+     "actors": [
+      "Sherlyn Schumack",
+      "Kyle Lilly",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/973.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate office move",
+     "signal": "occurrence",
+     "quote": "The following listing reflects your new Enron office locations.",
+     "actors": [
+      "Barbara Lewis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/976.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "clear month-end close errors",
+     "signal": "occurrence",
+     "quote": "Unify to Sitara bridge back 1:45p.m. Friday, March 31st (all errors must be",
+     "actors": [
+      "Melissa Ratnala"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/977.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "schedule transport deliveries across systems",
+     "signal": "rework",
+     "quote": "This transaction has not been scheduled correctly.",
+     "actors": [
+      "Lauri Allen"
+     ]
+    },
+    {
+     "activity": "schedule transport deliveries across systems",
+     "signal": "handoff",
+     "quote": "Jackie- if you would work with Carlos he should be able to walk you through",
+     "actors": [
+      "Lauri Allen",
+      "Jackie Young",
+      "Carlos Rodriguez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/978.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit daily gas nomination",
+     "signal": "occurrence",
+     "quote": "Again, thank you all for your help in the first nominations",
+     "actors": [
+      "Trey Christensen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/979.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "Could you pls. have the rate for the following point adjusted?",
+     "actors": [
+      "Katherine Herrera",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/98.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "there is no sales draft in Unify for this sale.",
+     "actors": [
+      "Tess Ray",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/980.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "handoff",
+     "quote": "deal tickets should be created and entered into sitara based on the",
+     "actors": [
+      "Vance Taylor",
+      "Tom Acton"
+     ]
+    },
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "occurrence",
+     "quote": "Fyi I 'm putting these tickets in now.",
+     "actors": [
+      "Tom Acton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/981.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/982.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/983.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "We need HPLC to nominate for 1/99 forward at meter no. 6884.",
+     "actors": [
+      "Mary Smith",
+      "George Weissman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/984.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change nomination volume",
+     "signal": "handoff",
+     "quote": "Here's REVISED March 2000 (effective 3/30/00) setup for Josey: (using 1.075",
+     "actors": [
+      "Bob Withers",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/985.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "separating the Carthage meter to a new ticket.",
+     "actors": [
+      "Julie Meyers"
+     ]
+    },
+    {
+     "activity": "path deal volumes in system",
+     "signal": "handoff",
+     "quote": "I will need Feb pathed ASAP so Volume Mgmt can get the volumes",
+     "actors": [
+      "Julie Meyers",
+      "Stacey Neuweiler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/986.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "exchange after-hours contact information",
+     "signal": "handoff",
+     "quote": "next few days email back with the correct contact information",
+     "actors": [
+      "Trey Christensen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/987.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "manual_step",
+     "quote": "trades will error out and will have to be entered manually.",
+     "actors": [
+      "Scott Mills"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/989.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty invoice dispute",
+     "signal": "stall",
+     "quote": "Do you have any information on these deals?",
+     "actors": [
+      "Kristen Hanson",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/99.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty price discrepancy on deal",
+     "signal": "stall",
+     "quote": "I have not received a response from you regarding the pricing discrepancies on these deals.",
+     "actors": [
+      "Elizabeth Hernandez",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/990.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report expected production volumes",
+     "signal": "handoff",
+     "quote": "Can you please e-mail me your expected volumes for the above referenced",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/991.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "farmer-d/logistics/992.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty invoice dispute",
+     "signal": "occurrence",
+     "quote": "These deals were confirmed with Evelyn Monroe at Midcon and they were all on",
+     "actors": [
+      "Susan Trevino",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/993.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit monthly gas nomination",
+     "signal": "occurrence",
+     "quote": "This is the estimated Josey Ranch nomination for the month of April",
+     "actors": [
+      "Bob Withers",
+      "Susan Trevino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/995.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "occurrence",
+     "quote": "Can you see if it is feasible to activate these two days in Sitara so that I",
+     "actors": [
+      "Jackie Young",
+      "Daren Farmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/997.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit monthly activity time survey",
+     "signal": "handoff",
+     "quote": "Please return these surveys by end of day Wednesday, April 5th.",
+     "actors": [
+      "Shari Mao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/998.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit monthly activity time survey",
+     "signal": "handoff",
+     "quote": "Please fill out the attached activity driver survey with March numbers for your RC by end of day Wednesday, April 5th.",
+     "actors": [
+      "Shari Mao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer-d/logistics/999.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve counterparty price discrepancy on deal",
+     "signal": "stall",
+     "quote": "Is this still outstanding? Craig is back in the office now.",
+     "actors": [
+      "Daren Farmer",
+      "Julie Meyers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/1.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/10.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "I am attaching the application that you can use to grant access to the books in your regions.",
+     "actors": [
+      "Russ Severson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/100.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile exposure report to deal list",
+     "signal": "rework",
+     "quote": "It also includes some deals with the Chicago office that should not be included in the deal value.",
+     "actors": [
+      "Darron Giron",
+      "Deirdre McCaffrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/101.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/102.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "All employees in these categories should attend",
+     "actors": [
+      "Tammie Schoppe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/103.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "The attached deal list are the deals behind those contracts, for those deals that are currently not included in the bankruptcy books.",
+     "actors": [
+      "Cyndie Balfour-Flanagan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/104.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review valuation summary with accounting",
+     "signal": "rework",
+     "quote": "This looks way too high - can we get together in the morning.",
+     "actors": [
+      "Deirdre McCaffrey",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/105.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Here are more deals that need to be moved into the bankruptcy books.",
+     "actors": [
+      "Stacey Richardson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/106.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/107.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/108.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Here is the list of Counterparties that have been requested:",
+     "actors": [
+      "Patrick Mulvany",
+      "Jeffrey Gossett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/109.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/11.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "publish curve files in curve manager",
+     "signal": "manual_step",
+     "quote": "Make sure on the TDS Curve Manager not to hit the button on the publish sheet.",
+     "actors": [
+      "Russ Severson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/110.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/111.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/112.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics.",
+     "actors": [
+      "Russ Severson",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/113.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/114.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "stall",
+     "quote": "I still need a list of people who need Netco Sitara access for the East and Central Regions.",
+     "actors": [
+      "Russ Severson",
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/115.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Based on that list, here are some deals that need to be moved into the bankruptcy books.",
+     "actors": [
+      "Stacey Richardson",
+      "Cyndie Balfour-Flanagan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/116.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Please start forwarding these requests to myself and Darron Giron.",
+     "actors": [
+      "Phillip Love",
+      "Stacey Richardson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/117.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move terminated deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "please find a listing of auto-terminating deals that need to be moved into the bankruptcy books.",
+     "actors": [
+      "Stacey Richardson",
+      "Scott Palmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/118.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/119.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/12.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move curve files to new directory",
+     "signal": "handoff",
+     "quote": "Can you move your files to this drive today?",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/120.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/121.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/122.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/123.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "liquidate affiliate book and settle intercompany balances",
+     "signal": "occurrence",
+     "quote": "I will complete this transaction and book it tomorrow.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/124.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "liquidate affiliate book and settle intercompany balances",
+     "signal": "occurrence",
+     "quote": "Upon conversation with Jeff Hodge the intercompany AR/AP with ENA can be offset.",
+     "actors": [
+      "Greg Whiting",
+      "Jeff Hodge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/125.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/126.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/127.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "liquidate affiliate book and settle intercompany balances",
+     "signal": "occurrence",
+     "quote": "Here is my recommendation for the liquidation of EMW.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/128.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "distribute risk spreadsheet tool to team",
+     "signal": "handoff",
+     "quote": "A healthy, functional Weapon X has been saved out in the O\\Dropbox\\Kam folder.",
+     "actors": [
+      "Ryan O'Rourke"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/129.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/13.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/130.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/131.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "configure trader book assignments",
+     "signal": "occurrence",
+     "quote": "the traders will be using their physical books to log onto EOL with the exception of the financial desk",
+     "actors": [
+      "Dawn Kenne",
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/132.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "configure trader book assignments",
+     "signal": "handoff",
+     "quote": "We need to assign EOL products to traders.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/133.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/134.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/135.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/136.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/137.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve general ledger write-off differences",
+     "signal": "handoff",
+     "quote": "Attached is a spreadsheet with the potential write offs in 12/01 general ledger.",
+     "actors": [
+      "Richard Tomaski",
+      "Lisa Koerselman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/138.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "resolve general ledger write-off differences",
+     "signal": "handoff",
+     "quote": "Can you guys help try to resolve these differences?",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/139.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/14.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "migrate data to new environment",
+     "signal": "handoff",
+     "quote": "All compliant data and email should be copied to the UBSWE environment no later than Midnight",
+     "actors": [
+      "UBSW Infrastructure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/140.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send curve files status",
+     "signal": "handoff",
+     "quote": "Attached are the Central Curve files and their status (old/new).",
+     "actors": [
+      "Ashley Worthing",
+      "Russ Severson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/141.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/142.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/143.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/144.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "save P&L files to shared directory",
+     "signal": "handoff",
+     "quote": "Thomas is setting up a new NGP&L file and would like us to save a copy of each P&L",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/145.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/146.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move curve files to new directory",
+     "signal": "handoff",
+     "quote": "Are there any other files/directories that the estate people in risk will need",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/147.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "configure trader book assignments",
+     "signal": "handoff",
+     "quote": "Do you guys know which books each of your people will be doing?",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  }
+ ]
+}

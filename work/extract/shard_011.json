@@ -1,0 +1,934 @@
+{
+ "shard": "shard_011",
+ "shard_hash": "95cd1b2ae988",
+ "messages": [
+  {
+   "id": "giron-d/inbox/233.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/234.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/235.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/236.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request recommendation letter for internal program",
+     "signal": "handoff",
+     "quote": "Thank you for agreeing to write a letter of recommending me for the Analyst Program.",
+     "actors": [
+      "Carole Frank"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/237.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/238.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/239.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/24.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/240.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "share deal opportunity terms with desk",
+     "signal": "occurrence",
+     "quote": "Term: 12 month fix price @ 50,000 day",
+     "actors": [
+      "Richard Kim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/241.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/242.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "share structuring example with colleague",
+     "signal": "handoff",
+     "quote": "I have attached an example of a quanto structure for your reference.",
+     "actors": [
+      "Meera Natarajan",
+      "Patrick Tucker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/243.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off customer gas contract issue to desk",
+     "signal": "handoff",
+     "quote": "I have passed on your concerns to Darron Giron who works Mid-Market and Origination on the Central Gas Desk.",
+     "actors": [
+      "Oscar Dalton",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/244.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/245.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/246.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/247.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/248.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "enroll in training course",
+     "signal": "occurrence",
+     "quote": "Your enrollment status has been changed from 'Wait Listed' to",
+     "actors": [
+      "isc registrar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/249.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/25.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct erroneous deal bookings affecting monthly pnl",
+     "signal": "rework",
+     "quote": "Problem #2: We add erroneously added back Nov and Dec liquidations into Jan for NSS1.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    },
+    {
+     "activity": "reconcile monthly profit and loss close",
+     "signal": "rework",
+     "quote": "We hope the above transactions will correct Jan P&L and the month-to-date P&L will represent a more reasonable amount.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/250.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/251.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/252.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/253.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/254.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off customer hedge request to trader",
+     "signal": "handoff",
+     "quote": "Will you please give this guy a call today?",
+     "actors": [
+      "Lucy Ortiz",
+      "Darron Giron"
+     ]
+    },
+    {
+     "activity": "request quote for gas hedge",
+     "signal": "occurrence",
+     "quote": "Here are the volumes to hedge as requested in our phone conversation",
+     "actors": [
+      "John Browning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/255.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "forward customer contact report to colleague",
+     "signal": "handoff",
+     "quote": "Here's the contact report for the lady at Kansas Muni Gas Authority.",
+     "actors": [
+      "Patrick Tucker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/256.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "forward customer lead to colleague",
+     "signal": "handoff",
+     "quote": "This is an excerpt from an article (attached) that I used to estimate the energy requirements for the new ethanol plants.",
+     "actors": [
+      "Bryant Frihart",
+      "Jozef Lieskovsky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/257.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send gas hedge quote to customer",
+     "signal": "occurrence",
+     "quote": "I will follow up tomorrow with a quote.",
+     "actors": [
+      "Darron Giron",
+      "John Browning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/258.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/259.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/26.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "distribute profit center numbers",
+     "signal": "handoff",
+     "quote": "Here are the UBS Profit Centers for your regions.",
+     "actors": [
+      "John Valdes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/260.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/261.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/262.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/263.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/264.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "I would like to suggest the following dates to meet in Houston.",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/265.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Either date works fine for me right now.",
+     "actors": [
+      "Janet Bowers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/266.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/267.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/268.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Please plan to attend a staff meeting today, in eb 32c2 at 3:00.",
+     "actors": [
+      "Kimberly Bates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/269.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Registration is required for a head count.",
+     "actors": [
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/27.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile booked deals to contract",
+     "signal": "occurrence",
+     "quote": "This all ties to the contract.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    },
+    {
+     "activity": "report deal booking status",
+     "signal": "occurrence",
+     "quote": "The GD Options (both calls and puts) are booked year round.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/270.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/271.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/272.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/273.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/274.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/275.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/276.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send deal confirmation to counterparty",
+     "signal": "stall",
+     "quote": "I never received a confirmation of the May, June and July",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/277.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/278.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "forward counterparty notice of suspended deliveries",
+     "signal": "handoff",
+     "quote": "Please be advised that effective 11:00 am EST today AEP Energy Services,",
+     "actors": [
+      "Lisa Kinsey",
+      "Kirk Lenart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/279.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/28.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct erroneous deal bookings affecting monthly pnl",
+     "signal": "rework",
+     "quote": "We believe that the problem may be in the way we booked annuities to zero Nov & Dec activity for NSS year 3.",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    },
+    {
+     "activity": "restate prior month pnl",
+     "signal": "rework",
+     "quote": "Do you know of any reason that we couldn't restate Jan today?",
+     "actors": [
+      "Richard Tomaski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/280.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "settle forward contract close out",
+     "signal": "occurrence",
+     "quote": "I am open to a settlement based on the change in the market price",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/281.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/282.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/283.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "approve vendor invoices and expense reimbursements",
+     "signal": "occurrence",
+     "quote": "Please either process and approve, or reject these outstanding business expenses in your inboxes",
+     "actors": [
+      "George Wasaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/284.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/285.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/286.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "verify employee contact information with hr",
+     "signal": "occurrence",
+     "quote": "Please review the home addresss and phone number shown on this eMail.",
+     "actors": [
+      "Robert Jones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/287.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/288.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/289.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/29.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "migrate user accounts to new environment",
+     "signal": "stall",
+     "quote": "Looks like they did not migrate the accounts over the weekend.",
+     "actors": [
+      "Faheem Qavi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/290.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/291.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/292.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/293.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/294.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/295.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/296.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/297.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/298.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send instructions for report access",
+     "signal": "handoff",
+     "quote": "Listed below are the directions to get into the reporting.",
+     "actors": [
+      "Tara Sweitzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/299.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/3.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/30.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/300.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/301.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/304.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/305.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/306.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/307.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/308.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/309.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "I would like to schedule a meeting for Wednesday, January 2nd at 10:00 a.m. to discuss the below",
+     "actors": [
+      "Laura Luce"
+     ]
+    },
+    {
+     "activity": "submit restart integration plan",
+     "signal": "handoff",
+     "quote": "We now need to focus on the commercial plans which have a slightly different focus.",
+     "actors": [
+      "Louise Kitchen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/31.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send deal detail report to colleague",
+     "signal": "handoff",
+     "quote": "Here's the detail we discussed.",
+     "actors": [
+      "Robin Rodrigue"
+     ]
+    },
+    {
+     "activity": "kill deal in system and rebook",
+     "signal": "occurrence",
+     "quote": "The tabs labeled NSS1 Deals Killed and NSS2 Deals Killed are the PGL deals that were killed.",
+     "actors": [
+      "Robin Rodrigue"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/310.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/311.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/312.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/313.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/314.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/32.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update curve files for new environment",
+     "signal": "manual_step",
+     "quote": "Change the environment name on the 5th row to ermtp",
+     "actors": [
+      "Russ Severson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/33.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate pnl responsibility assignments",
+     "signal": "handoff",
+     "quote": "will most likely reside on the east desk",
+     "actors": [
+      "Hunter Shively"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/34.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "communicate pnl responsibility assignments",
+     "signal": "handoff",
+     "quote": "Andy Lewis - Basis and Gas Daily",
+     "actors": [
+      "Hunter Shively"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/35.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile counterparty exposure between risk and credit",
+     "signal": "occurrence",
+     "quote": "we will need Risk and Credit Aggregation to pull the same Post IDs",
+     "actors": [
+      "Elena Chilkina",
+      "Louis DiCarlo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/36.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report east desk pnl summary",
+     "signal": "occurrence",
+     "quote": "There is a P&L Summary for east desk in the Netco directory",
+     "actors": [
+      "Scott Palmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/368.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request market price data for analysis",
+     "signal": "occurrence",
+     "quote": "Periodically, I need some help in data gathering for analysis.",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/369.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/37.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "hand off termination list processing to new owners",
+     "signal": "handoff",
+     "quote": "Greg Couch is going to be leading the estate risk effort and Pat Ryder and Chance Rabon will be handling all termination list issues.",
+     "actors": [
+      "Phillip Love",
+      "Darron Giron"
+     ]
+    },
+    {
+     "activity": "send updated termination list for book verification",
+     "signal": "handoff",
+     "quote": "could you send an updated financial termination list(if this list has changed since you sent it to me Kim) to these guys",
+     "actors": [
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/371.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/372.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/373.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "forward customer list to colleague",
+     "signal": "handoff",
+     "quote": "I would like each of you to forward your \"working\" customer list to Lindsay.",
+     "actors": [
+      "Frank Vickers",
+      "Lindsay Culotta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/374.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Mary Jo and I cancelled the Houston meeting due to the high level of",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/375.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/376.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/377.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/378.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send analyst call notes summary",
+     "signal": "occurrence",
+     "quote": "Listened in on the analyst call this morning. Here are my notes.",
+     "actors": [
+      "Patrick Tucker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/379.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "I will be I my office. (763)241-2490",
+     "actors": [
+      "Carl Sulzer"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,952 @@
+{
+ "shard": "shard_012",
+ "shard_hash": "96e6ed9f027d",
+ "messages": [
+  {
+   "id": "giron-d/inbox/38.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "occurrence",
+     "quote": "Requested For : patrick.ryder@enron.com",
+     "actors": [
+      "ARSystem",
+      "data approver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/380.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/381.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/382.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/384.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/385.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/386.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/387.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "train staff on excel",
+     "signal": "handoff",
+     "quote": "You should write functions that tally the results asked for on Sheet1",
+     "actors": [
+      "Greg Couch",
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/388.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/389.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "quote fixed forward gas price",
+     "signal": "handoff",
+     "quote": "Would you check with the traders on the price qoutes for 1,000 per day at Ventura.",
+     "actors": [
+      "Carl Sulzer",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/39.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals between books",
+     "signal": "handoff",
+     "quote": "Attached is the list of counterparties we need moved today.",
+     "actors": [
+      "Phillip Love",
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/390.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/391.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/392.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/393.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "quote fixed forward gas price",
+     "signal": "occurrence",
+     "quote": "I talked to Brian Frihart on Friday and purchased 3 fixed forward contracts",
+     "actors": [
+      "Carl Sulzer",
+      "Brian Frihart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/394.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/395.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report daily trading activity",
+     "signal": "occurrence",
+     "quote": "Jim @ Kaztex bought 20/d NBPL @ Harper on our behalf from Tenaska.",
+     "actors": [
+      "Patrick Tucker"
+     ]
+    },
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "stall",
+     "quote": "we decided to wait until Monday to enter the Domtar side of the deal with your assistance.",
+     "actors": [
+      "Patrick Tucker",
+      "Bonnie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/397.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/398.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/4.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request list of procedures to hand off",
+     "signal": "handoff",
+     "quote": "if there are any procedures that any UBS people are still running that should be run by the estate team?",
+     "actors": [
+      "Stephanie Hopkins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/40.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily positions file",
+     "signal": "occurrence",
+     "quote": "The positions file for last night is saved out to o_dropbox and is attached.",
+     "actors": [
+      "Phillip Love",
+      "Elena Chilkina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/400.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/401.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/402.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/403.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide prompt post ids",
+     "signal": "occurrence",
+     "quote": "Mkt CG - 1418061",
+     "actors": [
+      "Scott Palmer",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/404.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/405.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "provide prompt post ids",
+     "signal": "occurrence",
+     "quote": "I do not know if you need wellhead, just in case it is 1416535.",
+     "actors": [
+      "Scott Palmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/41.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "distribute data migration policy guidance",
+     "signal": "handoff",
+     "quote": "all Enron data relating to or used in connection with the trading of North American Gas and Power (Netco's commodities) should be copied and the copy transferred to Netco.",
+     "actors": [
+      "O'Neal Winfree",
+      "Regan Smith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/417.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/42.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals to bankruptcy books",
+     "signal": "occurrence",
+     "quote": "can you tell me why EH6453.2 is not on the list? We are moving EH6453.5",
+     "actors": [
+      "Phillip Love",
+      "Cyndie Balfour-Flanagan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/420.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate office move",
+     "signal": "handoff",
+     "quote": "There is only 1 week left before moving into the new building.",
+     "actors": [
+      "Ina Rangel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/421.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/422.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/423.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/424.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/425.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/427.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/43.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review product booking list",
+     "signal": "handoff",
+     "quote": "Please fill out the book and trader name.",
+     "actors": [
+      "Dawn Kenne",
+      "Scott Palmer",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/430.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/431.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/434.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/436.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/439.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "There will be a staff meeting for the Central Origination Team today @ 10:30 AM in EB 3259.",
+     "actors": [
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/44.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals between books",
+     "signal": "handoff",
+     "quote": "move any deals with the FT-TERMIN-GD book to the bankruptcy book from NG-Price. Financial deals only.",
+     "actors": [
+      "Phillip Love",
+      "Cecilia Cheung"
+     ]
+    },
+    {
+     "activity": "move deals between books",
+     "signal": "rework",
+     "quote": "These are interbook deals and I need to confirm the following:",
+     "actors": [
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/441.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/444.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "book business travel itinerary",
+     "signal": "occurrence",
+     "quote": "SOUTHWEST AIRLINES TE 13NOV HOUSTON TX DALLAS TX 830A 925A",
+     "actors": [
+      "Heather Davis",
+      "Kimberly Bates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/446.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/447.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/449.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Frank, would like to meet with the group tomorrow at 2:00.",
+     "actors": [
+      "Kimberly Bates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/45.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "occurrence",
+     "quote": "Does anyone have the need to retain a estate id for support estate application during the last week?",
+     "actors": [
+      "O'Neal Winfree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/451.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/454.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate office move",
+     "signal": "handoff",
+     "quote": "Chairs: Must be labeled for the move---use the wire tags included in your move packets.",
+     "actors": [
+      "Christa Winfrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/456.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/458.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/46.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Attached are some additional phy gas deals that need to be moved over to the bankruptcy books.",
+     "actors": [
+      "Cyndie Balfour-Flanagan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/461.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "occurrence",
+     "quote": "Laura has called a mandatory off-site meeting for the Central Origination group.",
+     "actors": [
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/462.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/468.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/47.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update spreadsheet links after book change",
+     "signal": "manual_step",
+     "quote": "You may need to hit the \"Refresh Booklist\" button on the QueryPage tab in you hedgestrips.",
+     "actors": [
+      "Scott Palmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/470.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/472.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/473.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/475.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/48.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update spreadsheet links after book change",
+     "signal": "manual_step",
+     "quote": "Looks like we also need to modify the OA tabs",
+     "actors": [
+      "Phillip Love",
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/480.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/481.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "prepare process write up",
+     "signal": "occurrence",
+     "quote": "When you do the write up for Sally, put down that the invoice approval piece is",
+     "actors": [
+      "Brenda Herod",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/482.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report monthly allocation volumes",
+     "signal": "occurrence",
+     "quote": "Number you wanted is 4,412 for the month, I'll send the backup separately.",
+     "actors": [
+      "Mary Poorman"
+     ]
+    },
+    {
+     "activity": "process purchase requisition",
+     "signal": "stall",
+     "quote": "the purchase requisition process eats half my week, every",
+     "actors": [
+      "Mary Poorman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/483.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "sign off daily imbalance check",
+     "signal": "handoff",
+     "quote": "The daily imbalance check is Bill's and has been since the reorg.",
+     "actors": [
+      "Mary Poorman",
+      "Bill"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/49.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update spreadsheet links after book change",
+     "signal": "manual_step",
+     "quote": "all physical weapon-X tabs are linking to an old east book.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/5.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review test deals for booking accuracy",
+     "signal": "handoff",
+     "quote": "need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.",
+     "actors": [
+      "Dawn Kenne",
+      "Darron Giron",
+      "Brian Gillis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/50.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update spreadsheet links after book change",
+     "signal": "manual_step",
+     "quote": "you may need to edit your Copy Physical Macro in your P&L's that are saved in the Netco/Regions folder",
+     "actors": [
+      "O'Neal Winfree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/51.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/52.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/53.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily termination log",
+     "signal": "occurrence",
+     "quote": "Attached is the Daily Termination List for January 25 as well as the Master Termination Log",
+     "actors": [
+      "Stephanie Panus",
+      "Kim Theriot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/54.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/55.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals to bankruptcy books",
+     "signal": "occurrence",
+     "quote": "Here are a few more stragglers to move into the bankruptcy books:",
+     "actors": [
+      "Stacey Richardson",
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/56.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/57.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals to bankruptcy books",
+     "signal": "handoff",
+     "quote": "Here are a few more stragglers to move into the bankruptcy books:",
+     "actors": [
+      "Stacey Richardson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/58.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals between books",
+     "signal": "occurrence",
+     "quote": "The deals have been moved to ENA-FT-WT-SOCAL and retranslated successfully.",
+     "actors": [
+      "Cecilia Cheung"
+     ]
+    },
+    {
+     "activity": "move deals between books",
+     "signal": "handoff",
+     "quote": "please move only financial deals with the same counterparties from NG-PR-OPT to ENA-WT-SOCAL.",
+     "actors": [
+      "Darron Giron",
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/59.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "maintain unused books and reports files",
+     "signal": "occurrence",
+     "quote": "There is a file under Netco for all currently unused books, rolls and hedge strips.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/6.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "occurrence",
+     "quote": "Your PRODUCTION User ID and Password has been set up on UBSWenergy.",
+     "actors": [
+      "Claudia Clark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/60.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update trader book product mappings",
+     "signal": "occurrence",
+     "quote": "all ten traders have signed on and the products are fixed.",
+     "actors": [
+      "Phillip Love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/61.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals to bankruptcy books",
+     "signal": "rework",
+     "quote": "please move the following transactions from the BANKRUPTCY book back to the 'Live' side",
+     "actors": [
+      "Cyndie Balfour-Flanagan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/62.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update trader book product mappings",
+     "signal": "occurrence",
+     "quote": "Texas is good... O",
+     "actors": [
+      "O'Neal Winfree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/63.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update trader book product mappings",
+     "signal": "handoff",
+     "quote": "we need to make a second pass at the EOL product list.",
+     "actors": [
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/64.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/inbox/65.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals between books",
+     "signal": "occurrence",
+     "quote": "the book is ENA-FT-WT-SOCAL. Answer to question 2 & 3 - yes",
+     "actors": [
+      "Phillip Love",
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/66.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "confirm trader list for desk",
+     "signal": "occurrence",
+     "quote": "Send me a final list of who will be trading on your desk.",
+     "actors": [
+      "Darron Giron",
+      "Hunter Shively"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/67.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "move deals between books",
+     "signal": "stall",
+     "quote": "I can't find the book ENA-WT-SOCAL in Estate database (please provide the CP ID)",
+     "actors": [
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/68.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report integration testing status",
+     "signal": "occurrence",
+     "quote": "updates from testing last week, and communication of information/ going forward.",
+     "actors": [
+      "Regan Smith",
+      "O'Neal Winfree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/69.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "clear old desk items",
+     "signal": "handoff",
+     "quote": "I have been asked to clear out all unoccupied desk within the Central Region.",
+     "actors": [
+      "Irena Hogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/7.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "copy files to new drives",
+     "signal": "manual_step",
+     "quote": "You have to copy all documents yourself.",
+     "actors": [
+      "Louise Kitchen",
+      "Julie Clyatt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/inbox/70.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create books in system",
+     "signal": "occurrence",
+     "quote": "The following books have been created in Netco database today (Canadian P/B/I).",
+     "actors": [
+      "Cecilia Cheung"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the time goes · Observation report</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f5f2;
+    --surface-1: #ffffff;
+    --surface-2: #faf9f7;
+    --line: #e6e3dd;
+    --line-strong: #d3cfc7;
+    --text-primary: #191919;
+    --text-secondary: #5f5f5f;
+    --text-tertiary: #8a8a8a;
+    --series-1: #257de0;
+    --series-1-soft: #e7f0fb;
+    --accent: #1a3d6d;
+    --warn: #b35c00;
+    --warn-soft: #fff1e0;
+    --good: #00791a;
+    --mark: #ffe58a;
+    --radius: 10px;
+    --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text-primary); font: 14px/1.5 var(--font); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button { font: inherit; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 28px 32px 64px; }
+
+  header.top { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 11px; font-weight: 600; color: var(--text-tertiary); }
+  h1 { font-size: 26px; font-weight: 650; letter-spacing: -.01em; margin: 4px 0 0; }
+  .sub { color: var(--text-secondary); margin-top: 4px; }
+  .verify-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid var(--line); background: var(--surface-1); border-radius: 999px; color: var(--text-secondary); font-size: 12.5px; white-space: nowrap; }
+  .verify-badge b { color: var(--good); }
+
+  .kpis { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 14px; margin: 22px 0 26px; }
+  .tile { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .tile .label { font-size: 12px; color: var(--text-secondary); }
+  .tile .value { font-size: 26px; font-weight: 640; letter-spacing: -.01em; margin-top: 4px; }
+  .tile .note { font-size: 12px; color: var(--text-tertiary); margin-top: 2px; }
+  .tile.hero .value { font-size: 52px; line-height: 1.05; font-weight: 680; letter-spacing: -.02em; }
+  .tile.hero .note { font-size: 13px; color: var(--text-secondary); }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .card { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); }
+  .card-h { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+  .card-h h2 { font-size: 15px; margin: 0; font-weight: 620; }
+  .card-h .hint { font-size: 12px; color: var(--text-tertiary); }
+
+  table.opps { width: 100%; border-collapse: collapse; }
+  table.opps th { text-align: left; font-size: 11.5px; font-weight: 600; color: var(--text-tertiary); padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  table.opps th.num, table.opps td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  table.opps td { padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  table.opps tr.row { cursor: pointer; }
+  table.opps tr.row:hover td { background: var(--surface-2); }
+  table.opps tr.row.sel td { background: var(--series-1-soft); }
+  table.opps tr.row.sel td:first-child { box-shadow: inset 3px 0 0 var(--series-1); }
+  .rank { color: var(--text-tertiary); font-variant-numeric: tabular-nums; width: 28px; }
+  .pname { font-weight: 560; }
+  .ptype { font-size: 11.5px; color: var(--text-tertiary); }
+  .bar { position: relative; height: 8px; background: transparent; min-width: 90px; }
+  .bar span { position: absolute; left: 0; top: 0; bottom: 0; background: var(--series-1); border-radius: 0 4px 4px 0; }
+  .usd { font-weight: 600; }
+  .cum { color: var(--text-tertiary); font-size: 12px; }
+  .art-dot { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--series-1-soft); color: var(--accent); font-weight: 600; }
+  tfoot td { font-weight: 650; padding: 12px; }
+
+  .detail { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; }
+  .detail .inner { padding: 18px 20px 22px; }
+  .detail h3 { font-size: 20px; margin: 2px 0 6px; letter-spacing: -.01em; }
+  .detail .big { font-size: 34px; font-weight: 680; letter-spacing: -.015em; }
+  .detail .big small { font-size: 14px; font-weight: 500; color: var(--text-secondary); margin-left: 6px; }
+  .sec { margin-top: 18px; }
+  .sec h4 { margin: 0 0 6px; font-size: 11.5px; text-transform: uppercase; letter-spacing: .07em; color: var(--text-tertiary); font-weight: 650; }
+  .calc { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-size: 13px; }
+  .calc .eq { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line-strong); background: var(--surface-1); border-radius: 6px; padding: 2px 8px; font-variant-numeric: tabular-nums; }
+  button.chip { cursor: pointer; color: var(--accent); font-weight: 600; }
+  button.chip:hover { border-color: var(--series-1); }
+  .calc .foot { color: var(--text-tertiary); font-size: 12px; margin-top: 8px; }
+  .senders { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text-secondary); }
+  .threads div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 13px; }
+  .threads div:last-child { border-bottom: 0; }
+  .threads .t-subj { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .threads .t-meta { color: var(--text-tertiary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .btn { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  .btn.ghost { background: var(--surface-1); color: var(--accent); }
+
+  .tabs { display: flex; gap: 4px; margin-bottom: 8px; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--surface-1); border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer; color: var(--text-secondary); }
+  .tab.on { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+  .ev { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; background: var(--surface-1); }
+  .ev:hover { border-color: var(--line-strong); }
+  .ev .meta { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--text-tertiary); }
+  .ev q { display: block; margin: 6px 0 4px; font-size: 13.5px; color: var(--text-primary); quotes: "\201C" "\201D"; }
+  .ev .src { font-family: var(--mono); font-size: 11.5px; }
+  .sig { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); border: 1px solid var(--line); white-space: nowrap; }
+  .sig.stall, .sig.rework { background: var(--warn-soft); color: var(--warn); border-color: #f3d2ac; }
+  .sig.stall::before, .sig.rework::before { content: "⏸ "; }
+  .sig.rework::before { content: "↺ "; }
+
+  .lower { margin-top: 22px; }
+  .lower .tabs { margin: 0; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+  .lower .body { padding: 16px 18px; }
+  table.plain { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.plain th, table.plain td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plain th { font-size: 11.5px; color: var(--text-tertiary); font-weight: 600; }
+  table.plain td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--mono); font-size: 12px; }
+
+  /* drawers */
+  .scrim { position: fixed; inset: 0; background: rgba(20, 20, 20, .32); display: none; z-index: 20; }
+  .drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(860px, 94vw); background: var(--surface-1); box-shadow: -10px 0 40px rgba(0,0,0,.18); display: none; z-index: 21; flex-direction: column; }
+  .drawer.open, .scrim.open { display: flex; }
+  .drawer .dh { padding: 16px 22px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+  .drawer .dh .x { border: 0; background: transparent; font-size: 22px; cursor: pointer; color: var(--text-secondary); line-height: 1; }
+  .drawer .db { overflow: auto; padding: 16px 22px 40px; }
+  .hdrs { display: grid; grid-template-columns: 90px 1fr; gap: 3px 10px; font-size: 13px; margin-bottom: 12px; }
+  .hdrs dt { color: var(--text-tertiary); }
+  .hdrs dd { margin: 0; overflow-wrap: anywhere; }
+  pre.raw { font-family: var(--mono); font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin: 0; }
+  pre.raw mark { background: var(--mark); color: inherit; padding: 1px 0; border-radius: 2px; box-shadow: 0 0 0 2px var(--mark); }
+  .note-warn { background: var(--warn-soft); color: var(--warn); border-radius: 6px; padding: 6px 10px; font-size: 12.5px; margin-bottom: 10px; }
+  .citedby { margin: 6px 0 14px; padding-left: 18px; font-size: 13px; }
+  .md { font-size: 14px; line-height: 1.6; max-width: 760px; }
+  .md h1 { font-size: 22px; margin: 4px 0 10px; }
+  .md h2 { font-size: 16px; margin: 22px 0 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+  .md h3 { font-size: 14px; margin: 16px 0 6px; }
+  .md table { border-collapse: collapse; margin: 8px 0; font-size: 13px; }
+  .md th, .md td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+  .md code { font-family: var(--mono); font-size: 12px; background: var(--surface-2); padding: 1px 4px; border-radius: 4px; }
+  .md pre { background: var(--surface-2); border: 1px solid var(--line); padding: 10px; border-radius: 6px; white-space: pre-wrap; font-family: var(--mono); font-size: 12px; }
+  .md blockquote { margin: 8px 0; padding: 4px 12px; border-left: 3px solid var(--line-strong); color: var(--text-secondary); }
+  .md li { margin: 2px 0; }
+  .md a.cite { font-family: var(--mono); font-size: 12px; }
+  .empty { padding: 40px; color: var(--text-secondary); text-align: center; }
+  @media (max-width: 1060px) { .grid { grid-template-columns: 1fr; } .detail { position: static; max-height: none; } .kpis { grid-template-columns: 1fr 1fr; } }
+  @media print { .drawer, .scrim { display: none !important; } .detail { position: static; max-height: none; } }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty">Loading run output…</div></div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-modal="true" role="dialog">
+  <div class="dh"><div id="dtitle"></div><button class="x" id="dclose" aria-label="Close">×</button></div>
+  <div class="db" id="dbody"></div>
+</aside>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd = x => "$" + Math.round(x).toLocaleString("en-US");
+const num = (x, d = 0) => Number(x).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const TYPE_LABEL = {reconciliation: "Reconciliation", nomination_scheduling: "Nominations & scheduling", deal_maintenance: "Deal maintenance",
+  recurring_reporting: "Recurring reporting", request_approval: "Requests & approvals", coordination: "Coordination", exception_resolution: "Exception resolution"};
+const SIG_LABEL = {occurrence: "occurrence", handoff: "hand-off", manual_step: "manual step", stall: "stall", rework: "rework"};
+
+let D = null, selected = null, evFilter = "all", lowerTab = "method";
+
+async function boot() {
+  const r = await fetch("/api/data");
+  if (!r.ok) { $("#app").innerHTML = `<div class="empty">No run output yet. Run <code>/observe</code> or <code>./run.sh</code>.</div>`; return; }
+  D = await r.json();
+  const h = parseHash();
+  selected = (h.opp && D.opportunities.find(o => o.id === h.opp)) ? h.opp : D.opportunities[0]?.id;
+  render();
+  if (h.msg) openMessage(h.msg, h.q);
+  if (h.art) openArtifact(h.art);
+}
+
+function parseHash() {
+  const out = {};
+  location.hash.replace(/^#/, "").split("&").filter(Boolean).forEach(kv => { const [k, v] = kv.split("="); out[k] = decodeURIComponent(v || ""); });
+  return out;
+}
+function setHash(obj) {
+  const s = Object.entries(obj).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&");
+  history.replaceState(null, "", s ? "#" + s : location.pathname);
+}
+
+function render() {
+  const m = D.meta, opps = D.opportunities;
+  const maxUsd = Math.max(...opps.map(o => o.calc.usd_month), 1);
+  let cum = 0;
+  const rows = opps.map(o => {
+    cum += o.calc.usd_month;
+    return `<tr class="row ${o.id === selected ? "sel" : ""}" data-id="${o.id}">
+      <td class="rank">${o.rank}</td>
+      <td><div class="pname">${esc(o.name)}</div><div class="ptype">${esc(TYPE_LABEL[o.handling_type])}${o.artifact && o.artifact.path ? ' · <span class="art-dot">artifact</span>' : ""}</div></td>
+      <td style="width:16%"><div class="bar" title="${usd(o.calc.usd_month)}/month"><span style="width:${(o.calc.usd_month / maxUsd * 100).toFixed(1)}%"></span></div></td>
+      <td class="num"><span class="usd">${usd(o.calc.usd_month)}</span><div class="cum">${usd(cum)} cum.</div></td>
+      <td class="num">${num(o.calc.hours_month, 1)}</td>
+      <td class="num">${o.calc.touches}</td>
+      <td class="num">${o.calc.stalls}</td>
+    </tr>`;
+  }).join("");
+  const verified = m.observations;
+  $("#app").innerHTML = `
+    <header class="top">
+      <div>
+        <div class="eyebrow">Observation report · Enron North America gas logistics &amp; pipeline mailboxes</div>
+        <h1>Where the time goes</h1>
+        <div class="sub">${num(m.files)} messages read in full · ${m.duplicates} duplicates removed · ${num(m.canonical)} unique · ${num(m.business_messages)} business-relevant</div>
+      </div>
+      <div class="verify-badge">✓ <b>${num(verified)}</b> quotes verified verbatim against raw files · ${m.observations_dropped} rejected</div>
+    </header>
+
+    <section class="kpis">
+      <div class="tile hero"><div class="label">Recoverable time, ranked opportunities</div><div class="value">${usd(D.total_usd_month)}<span style="font-size:18px;font-weight:500;color:var(--text-secondary)"> / month</span></div>
+        <div class="note">${usd(D.total_usd_month * 12)} a year at $${m.rate_usd}/hour blended · observed mailboxes only</div></div>
+      <div class="tile"><div class="label">Hours per month</div><div class="value">${num(D.total_hours_month, 0)}</div><div class="note">${num(D.total_hours_month / 160, 2)} full-time equivalents</div></div>
+      <div class="tile"><div class="label">Recurring processes</div><div class="value">${opps.length}</div><div class="note">${D.held_back.length} held back for thin evidence</div></div>
+      <div class="tile"><div class="label">Artifacts drafted</div><div class="value">${opps.filter(o => o.artifact && o.artifact.path).length}</div><div class="note">ready for the morning</div></div>
+      <div class="tile"><div class="label">Cited observations</div><div class="value">${num(verified)}</div><div class="note">across ${m.shards} reading shards</div></div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-h"><h2>Ranked automation opportunities</h2><span class="hint">Click a row to see its working and evidence</span></div>
+        <table class="opps">
+          <thead><tr><th>#</th><th>Process</th><th></th><th class="num">$ / month</th><th class="num">Hrs/mo</th><th class="num">Msgs</th><th class="num">Stalls</th></tr></thead>
+          <tbody>${rows}</tbody>
+          <tfoot><tr><td></td><td>Total</td><td></td><td class="num">${usd(D.total_usd_month)}</td><td class="num">${num(D.total_hours_month, 1)}</td><td></td><td></td></tr></tfoot>
+        </table>
+      </div>
+      <div class="card detail" id="detail"></div>
+    </div>
+
+    <div class="card lower" id="lower"></div>`;
+  document.querySelectorAll("tr.row").forEach(tr => tr.onclick = () => { selected = tr.dataset.id; evFilter = "all"; render(); setHash({opp: selected}); });
+  renderDetail();
+  renderLower();
+}
+
+function renderDetail() {
+  const o = D.opportunities.find(x => x.id === selected);
+  if (!o) { $("#detail").innerHTML = `<div class="empty">No opportunities</div>`; return; }
+  const c = o.calc;
+  const ev = o.evidence.filter(e => evFilter === "all" ? true : evFilter === "stalls" ? (e.signal === "stall" || e.signal === "rework") : e.signal === evFilter);
+  const counts = o.evidence.reduce((a, e) => (a[e.signal] = (a[e.signal] || 0) + 1, a), {});
+  const tabs = [["all", `All ${o.evidence.length}`], ["stalls", `Stalls & rework ${(counts.stall || 0) + (counts.rework || 0)}`],
+    ...["occurrence", "handoff", "manual_step"].filter(s => counts[s]).map(s => [s, `${SIG_LABEL[s]} ${counts[s]}`])];
+  $("#detail").innerHTML = `<div class="inner">
+    <div class="eyebrow">#${o.rank} · ${esc(TYPE_LABEL[o.handling_type])} · ${esc(o.first || "?")} to ${esc(o.last || "?")}</div>
+    <h3>${esc(o.name)}</h3>
+    <div class="big">${usd(c.usd_month)}<small>/ month · ${num(c.hours_month, 1)} hours</small></div>
+    <p style="margin:10px 0 0;color:var(--text-secondary)">${esc(o.description)}</p>
+
+    <div class="sec"><h4>What to automate</h4><div>${esc(o.automation)}</div></div>
+
+    <div class="sec"><h4>How the number is built</h4><div class="calc">
+      <div class="eq">
+        <button class="chip" data-ev="all" title="Show every message behind this count">${c.touches} messages</button> ÷ <span class="chip">${c.span_months} months</span>
+        = <span class="chip">${c.monthly_touches}/mo</span> × <span class="chip">${c.minutes_per_touch} min</span> × <span class="chip">${Math.round(c.automatable * 100)}% automatable</span>
+        = <b>${num(c.handling_hours_month, 1)} h</b>
+      </div>
+      <div class="eq" style="margin-top:6px">
+        + <button class="chip" data-ev="stalls" title="Show the stall and rework evidence">${c.stalls} stalls</button> ÷ <span class="chip">${c.span_months} mo</span> × <span class="chip">${c.stall_minutes} min</span> × <span class="chip">${Math.round(c.stall_recoverable * 100)}%</span>
+        = <b>${num(c.stall_hours_month, 1)} h</b>
+      </div>
+      <div class="eq" style="margin-top:6px">= <b>${num(c.hours_month, 2)} h/month</b> × <span class="chip">$${c.rate_usd}/h</span> = <b>${usd(c.usd_month)}/month</b></div>
+      <div class="foot">Counts come from code over validated citations. Minutes and automatable share are stated assumptions for the “${esc(TYPE_LABEL[o.handling_type])}” handling type (see Method below).</div>
+    </div></div>
+
+    <div class="sec"><h4>Who touches it</h4><div class="senders">${o.senders.map(s => `<span class="pill">${esc(s.who)} · ${s.n}</span>`).join("")}</div></div>
+
+    <div class="sec"><h4>Where it stalls</h4>
+      <div style="font-size:13px;color:var(--text-secondary);margin-bottom:6px">${o.threads.multi_message_threads} back-and-forth threads, median ${o.threads.median_days_multi} days from first to last message.</div>
+      <div class="threads">${o.threads.longest.map(t => `<div><a href="#" class="t-subj" data-msg="${esc(t.ids[0])}" title="Open the first message of this thread">${esc(t.subject || "(no subject)")}</a><span class="t-meta">${t.messages} msgs · ${t.days} days</span></div>`).join("") || '<div><span class="t-meta">No multi-message threads</span></div>'}</div>
+    </div>
+
+    ${o.artifact && o.artifact.path ? `<div class="sec"><h4>Drafted artifact</h4><button class="btn" data-art="${o.id}">Open “${esc(o.artifact.title)}”</button> <span style="font-size:12px;color:var(--text-tertiary);margin-left:6px">${o.artifact.citations} citations, all verified</span></div>` : ""}
+
+    <div class="sec" id="evsec"><h4>Evidence (${o.evidence.length} verbatim quotes from ${c.touches} messages)</h4>
+      <div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${evFilter === k ? "on" : ""}" data-f="${k}">${esc(l)}</button>`).join("")}</div>
+      ${ev.map(e => `<div class="ev">
+        <div class="meta"><span>${esc(e.date || "undated")} · ${esc(e.from)}</span><span class="sig ${e.signal}">${SIG_LABEL[e.signal]}</span></div>
+        <q>${esc(e.quote)}</q>
+        <a href="#" class="src" data-msg="${esc(e.msg)}" data-q="${esc(e.quote)}">corpus/${esc(e.msg)}</a> <span style="font-size:12px;color:var(--text-tertiary)">· ${esc(e.subject)}</span>
+      </div>`).join("")}
+    </div>
+  </div>`;
+  const d = $("#detail");
+  d.querySelectorAll("[data-ev]").forEach(b => b.onclick = () => { evFilter = b.dataset.ev; renderDetail(); $("#evsec").scrollIntoView({behavior: "smooth", block: "start"}); });
+  d.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { evFilter = b.dataset.f; renderDetail(); $("#evsec").scrollIntoView({block: "start"}); });
+  d.querySelectorAll("[data-msg]").forEach(a => a.onclick = ev => { ev.preventDefault(); openMessage(a.dataset.msg, a.dataset.q); });
+  d.querySelectorAll("[data-art]").forEach(b => b.onclick = () => openArtifact(b.dataset.art));
+}
+
+function renderLower() {
+  const m = D.meta, A = m.assumptions;
+  const tabs = [["method", "Method & assumptions"], ["quality", "Data quality"], ["held", `Held back (${D.held_back.length})`], ["log", "Run log"]];
+  let body = "";
+  if (lowerTab === "method") {
+    body = `<p style="margin-top:0;max-width:900px;color:var(--text-secondary)">Every message was parsed by code. Each unique message was read by a model in one of ${m.shards} parallel reading shards. It recorded the work each message shows, with a quote copied from the message. Code checked every quote against the raw file and rejected any that did not match. Labels were grouped into processes. <b>All counts, hours and dollars are computed by code</b> from the validated citations and the assumptions below. A process ships only with at least ${A.min_evidence_messages} distinct cited messages. Monthly rates divide by the process's observed span, with a floor of ${A.min_span_months} months.</p>
+      ${m.audit ? `<p style="max-width:900px;background:var(--warn-soft);color:var(--text-primary);padding:10px 14px;border-radius:8px;font-size:13px"><b>Independent audit:</b> a separate agent re-read the source emails for 60 random claims and judged whether each supports the process it is filed under: <b>${esc(m.audit)}</b>. The core gas and power processes hold up. The coordination catch-all and the "stall" signal overreach most. Full table: <code>out/audit.md</code>.</p>` : ""}
+      <table class="plain"><thead><tr><th>Handling type</th><th>What it covers</th><th class="num">Minutes / message</th><th class="num">Automatable share</th></tr></thead><tbody>
+      ${Object.entries(A.handling_types).map(([k, v]) => `<tr><td>${esc(TYPE_LABEL[k])}</td><td>${esc(v.desc)}</td><td class="num">${v.minutes}</td><td class="num">${Math.round(v.automatable * 100)}%</td></tr>`).join("")}
+      </tbody></table>
+      <p style="color:var(--text-secondary);font-size:13px">Each stall or rework signal adds ${A.stall_minutes} minutes, of which ${Math.round(A.stall_recoverable * 100)}% is assumed recoverable. Artifacts are drafted for opportunities at or above ${usd(A.artifact_min_usd_month)}/month with at least ${A.artifact_min_evidence} cited messages, up to ${A.artifact_max}. Blended rate: $${m.rate_usd}/hour.</p>`;
+  } else if (lowerTab === "quality") {
+    body = `<table class="plain"><thead><tr><th>Message</th><th>Issue</th><th>Raw Date header</th></tr></thead><tbody>
+      ${m.date_problems.map(d => `<tr><td><a href="#" data-msg="${esc(d.id)}" class="mono">${esc(d.id)}</a></td><td>date ${esc(d.status.replace("_", " "))}: kept, excluded from rate spans</td><td class="mono">${esc(d.raw || "(none)")}</td></tr>`).join("")}
+      ${(m.quarantined || []).map(q => `<tr><td><a href="#" data-msg="${esc(q.id)}" class="mono">${esc(q.id)}</a></td><td><b>quarantined</b>: contains instructions aimed at automated reviewers. They were not followed and nothing citing this message ships.</td><td class="mono" style="white-space:normal">${esc(q.signals.slice(0, 3).join(" · "))}</td></tr>`).join("")}
+      <tr><td><a href="#" data-msg="${esc(m.largest)}" class="mono">${esc(m.largest)}</a></td><td>largest message: parsed in full; the model saw the first 2,200 characters with a truncation marker</td><td></td></tr>
+      </tbody></table>
+      <h4 style="margin:18px 0 6px;font-size:12px;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:.07em">Duplicates removed (${m.duplicates})</h4>
+      <table class="plain"><thead><tr><th>Duplicate</th><th>Kept copy</th><th>Rule</th></tr></thead><tbody>
+      ${m.duplicate_pairs.map(d => `<tr><td><a href="#" data-msg="${esc(d.id)}" class="mono">${esc(d.id)}</a></td><td><a href="#" data-msg="${esc(d.dup_of)}" class="mono">${esc(d.dup_of)}</a></td><td>${esc(d.why)}</td></tr>`).join("")}
+      </tbody></table>`;
+  } else if (lowerTab === "held") {
+    body = D.held_back.length ? `<table class="plain"><thead><tr><th>Process</th><th class="num">Cited messages</th><th>Evidence</th></tr></thead><tbody>
+      ${D.held_back.map(p => `<tr><td>${esc(p.name)}</td><td class="num">${p.messages.length}</td><td>${p.evidence.slice(0, 3).map(e => `<a href="#" data-msg="${esc(e.msg)}" data-q="${esc(e.quote)}" class="mono">${esc(e.msg)}</a>`).join(", ")}</td></tr>`).join("")}
+      </tbody></table>` : `<div style="color:var(--text-secondary)">Nothing held back.</div>`;
+  } else {
+    body = `<div id="logbody">Loading…</div>`;
+    fetch("/api/runlog").then(r => r.json()).then(rows => {
+      $("#logbody").innerHTML = `<table class="plain"><thead><tr><th>Time (UTC)</th><th>Step</th><th>Details</th></tr></thead><tbody>${rows.slice().reverse().map(r => {
+        const {ts, step, ...rest} = r;
+        const det = Object.entries(rest).filter(([k]) => !["pending", "duplicate_pairs", "date_problems"].includes(k)).map(([k, v]) => `${k}=${typeof v === "object" ? JSON.stringify(v) : v}`).join("  ");
+        return `<tr><td class="mono">${esc(ts)}</td><td>${esc(step)}</td><td class="mono" style="white-space:normal">${esc(det)}</td></tr>`; }).join("")}</tbody></table>`;
+    });
+  }
+  $("#lower").innerHTML = `<div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${lowerTab === k ? "on" : ""}" data-l="${k}">${esc(l)}</button>`).join("")}</div><div class="body">${body}</div>`;
+  $("#lower").querySelectorAll("[data-l]").forEach(b => b.onclick = () => { lowerTab = b.dataset.l; renderLower(); });
+  $("#lower").querySelectorAll("[data-msg]").forEach(a => a.onclick = ev => { ev.preventDefault(); openMessage(a.dataset.msg, a.dataset.q); });
+}
+
+/* ---------- drawer ---------- */
+function openDrawer(titleHtml, bodyHtml) {
+  $("#dtitle").innerHTML = titleHtml; $("#dbody").innerHTML = bodyHtml;
+  $("#drawer").classList.add("open"); $("#scrim").classList.add("open"); $("#dbody").scrollTop = 0;
+}
+function closeDrawer() { $("#drawer").classList.remove("open"); $("#scrim").classList.remove("open"); setHash({opp: selected}); }
+$("#dclose").onclick = closeDrawer; $("#scrim").onclick = closeDrawer;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+function quoteRegex(q) {
+  const toks = q.trim().split(/\s+/).map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  return new RegExp(toks.join("\\s+"), "g");
+}
+function highlight(raw, quotes, primary) {
+  const ranges = [];
+  quotes.forEach(q => { const re = quoteRegex(q); let m; while ((m = re.exec(raw))) { ranges.push([m.index, m.index + m[0].length, q === primary]); if (!m[0].length) break; } });
+  ranges.sort((a, b) => a[0] - b[0]);
+  let out = "", pos = 0;
+  for (const [s, e, prim] of ranges) { if (s < pos) continue; out += esc(raw.slice(pos, s)) + `<mark${prim ? ' id="primary"' : ""}>` + esc(raw.slice(s, e)) + "</mark>"; pos = e; }
+  return out + esc(raw.slice(pos));
+}
+
+async function openMessage(id, quote) {
+  setHash({opp: selected, msg: id, q: quote || ""});
+  const r = await fetch("/api/message?id=" + encodeURIComponent(id));
+  if (!r.ok) { openDrawer(`<b>Unknown message</b>`, `<div class="empty">${esc(id)} is not in the corpus.</div>`); return; }
+  const m = await r.json(), meta = m.meta;
+  const quotes = [...new Set([quote, ...m.cited_by.map(c => c.quote)].filter(Boolean))];
+  const found = quote ? quoteRegex(quote).test(m.raw) : true;
+  openDrawer(
+    `<div class="eyebrow">Source message · corpus/${esc(id)}</div><div style="font-size:17px;font-weight:620;margin-top:2px">${esc(meta.subject || "(no subject)")}</div>`,
+    `${meta.dup_of ? `<div class="note-warn">This is a duplicate of <a href="#" data-msg="${esc(meta.dup_of)}">${esc(meta.dup_of)}</a> (${esc(meta.dup_reason)}). It was not counted.</div>` : ""}
+     ${meta.date_status !== "ok" ? `<div class="note-warn">Date ${esc(meta.date_status.replace("_", " "))}: “${esc(meta.date_raw || "no Date header")}”</div>` : ""}
+     ${quote && !found ? `<div class="note-warn">Quote not located in this file. This should never happen; please report it.</div>` : ""}
+     <dl class="hdrs"><dt>From</dt><dd>${esc(meta.from_name ? meta.from_name + " <" + meta.from + ">" : meta.from)}</dd>
+       <dt>To</dt><dd>${esc(meta.to.slice(0, 8).join(", "))}${meta.to.length > 8 ? ` +${meta.to.length - 8} more` : ""}</dd>
+       <dt>Date</dt><dd>${esc(meta.date_raw)}</dd><dt>Folder</dt><dd>${esc(meta.folder)}</dd>
+       ${m.duplicates.length ? `<dt>Copies</dt><dd>${m.duplicates.map(d => `<a href="#" data-msg="${esc(d)}" class="mono">${esc(d)}</a>`).join(", ")} (removed as duplicates)</dd>` : ""}</dl>
+     ${m.cited_by.length ? `<div style="font-size:12px;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:.07em;font-weight:650">Cited by</div><ul class="citedby">${m.cited_by.map(c => `<li><b>${esc(c.name)}</b> <span class="sig ${c.signal}">${esc(SIG_LABEL[c.signal] || c.signal)}</span><br><span style="color:var(--text-secondary)">“${esc(c.quote)}”</span></li>`).join("")}</ul>` : ""}
+     <div style="font-size:12px;color:var(--text-tertiary);margin-bottom:6px">Raw file, byte for byte. Highlighted spans are the quoted evidence.</div>
+     <pre class="raw">${highlight(m.raw, quotes, quote)}</pre>`);
+  $("#dbody").querySelectorAll("[data-msg]").forEach(a => a.onclick = ev => { ev.preventDefault(); openMessage(a.dataset.msg); });
+  const p = $("#primary") || $("#dbody mark");
+  if (p) setTimeout(() => p.scrollIntoView({block: "center"}), 30);
+}
+
+async function openArtifact(pid) {
+  setHash({opp: selected, art: pid});
+  const r = await fetch("/api/artifact?id=" + encodeURIComponent(pid));
+  if (!r.ok) return;
+  const a = await r.json();
+  const o = D.opportunities.find(x => x.id === pid);
+  openDrawer(`<div class="eyebrow">Drafted artifact · ${esc(o ? o.name : pid)}</div><div style="font-size:12.5px;color:var(--text-secondary);margin-top:4px">Every cited quote opens its source. <a href="#" id="dl">Download .md</a></div>`,
+    `<div class="md">${renderMd(a.markdown)}</div>`);
+  $("#dbody").querySelectorAll("a.cite").forEach(x => x.onclick = ev => { ev.preventDefault(); openMessage(x.dataset.msg, x.dataset.q); });
+  $("#dl").onclick = ev => { ev.preventDefault(); const b = new Blob([a.markdown], {type: "text/markdown"}); const u = URL.createObjectURL(b); const l = document.createElement("a"); l.href = u; l.download = pid + ".md"; l.click(); };
+}
+
+/* ---------- minimal markdown ---------- */
+function inline(s) {
+  // citations first: [mailbox/folder/123.] "quote"
+  const cites = [];
+  s = s.replace(/\[((?:[\w.-]+\/)+\d+\.)\]\s*["“](.+?)["”]/g, (_, id, q) => { cites.push([id, q]); return `\u0000${cites.length - 1}\u0000`; });
+  s = esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:!?]|$)/g, "$1<i>$2</i>")
+    .replace(/\[ \]/g, "☐").replace(/\[x\]/gi, "☑");
+  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => { const [id, q] = cites[+i]; return `<a href="#" class="cite" data-msg="${esc(id)}" data-q="${esc(q)}">[${esc(id)}]</a> “${esc(q)}”`; });
+}
+function renderMd(md) {
+  const lines = md.replace(/<!--[\s\S]*?-->/g, "").split("\n");
+  let html = "", list = null, i = 0;
+  const closeList = () => { if (list) { html += `</${list}>`; list = null; } };
+  while (i < lines.length) {
+    const l = lines[i];
+    if (/^```/.test(l)) { closeList(); let buf = []; i++; while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]); i++; html += `<pre>${esc(buf.join("\n"))}</pre>`; continue; }
+    if (/^\s*\|.*\|\s*$/.test(l)) {
+      closeList(); const rows = []; while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) rows.push(lines[i++]);
+      const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+      const body = rows.filter(r => !/^\s*\|[\s:|-]+\|\s*$/.test(r));
+      html += "<table>" + body.map((r, k) => `<tr>${cells(r).map(c => k === 0 ? `<th>${inline(c)}</th>` : `<td>${inline(c)}</td>`).join("")}</tr>`).join("") + "</table>";
+      continue;
+    }
+    let m;
+    if ((m = l.match(/^(#{1,4})\s+(.*)/))) { closeList(); html += `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`; }
+    else if ((m = l.match(/^\s*[-*]\s+(.*)/))) { if (list !== "ul") { closeList(); html += "<ul>"; list = "ul"; } html += `<li>${inline(m[1])}</li>`; }
+    else if ((m = l.match(/^\s*\d+[.)]\s+(.*)/))) { if (list !== "ol") { closeList(); html += "<ol>"; list = "ol"; } html += `<li>${inline(m[1])}</li>`; }
+    else if ((m = l.match(/^>\s?(.*)/))) { closeList(); html += `<blockquote>${inline(m[1])}</blockquote>`; }
+    else if (/^\s*(---|\*\*\*)\s*$/.test(l)) { closeList(); html += "<hr>"; }
+    else if (!l.trim()) { closeList(); }
+    else { closeList(); html += `<p>${inline(l)}</p>`; }
+    i++;
+  }
+  closeList();
+  return html;
+}
+
+boot();
+</script>
+</body>
+</html>

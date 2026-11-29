@@ -1,0 +1,1149 @@
+{
+ "shard": "shard_019",
+ "shard_hash": "50147f047d68",
+ "messages": [
+  {
+   "id": "giron-d/sent/684.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/685.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/686.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send report copy to requester",
+     "signal": "handoff",
+     "quote": "As requested, here is an unprotected copy.",
+     "actors": [
+      "Daniel Falcone",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/687.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/688.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "approve daily p&l report",
+     "signal": "handoff",
+     "quote": "For your approval.",
+     "actors": [
+      "Daniel Falcone",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/689.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/69.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/690.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/691.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send report copy to requester",
+     "signal": "handoff",
+     "quote": "But the copies we receive have some sort of protection which I'm sure you are aware of.",
+     "actors": [
+      "Darron Giron",
+      "Daniel Falcone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/692.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/693.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/694.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily p&l report",
+     "signal": "stall",
+     "quote": "after I put in the deals, the system went down and I was not able to get them to calc.",
+     "actors": [
+      "Darron Giron",
+      "Lee Fascetti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/695.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile origination recognized on p&l",
+     "signal": "handoff",
+     "quote": "Intracentral recognized $11,812 origination on their P&L that was not granted on the origination schedule.",
+     "actors": [
+      "Binh Pham",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/696.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/697.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/698.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/699.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/7.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/70.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/700.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/701.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/702.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/703.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily p&l report",
+     "signal": "occurrence",
+     "quote": "I held back $1,087,409 from the MEH book.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/704.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/705.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "coordinate meeting or schedule",
+     "signal": "stall",
+     "quote": "Well, I hate to write this, but I found out last night that I will have to be in Chicago next Wednesday thru Friday.",
+     "actors": [
+      "Darron Giron",
+      "Debny Greenlee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/706.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/707.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "book business travel itinerary",
+     "signal": "rework",
+     "quote": "I had left a message asking for two double beds.",
+     "actors": [
+      "Darron Giron",
+      "Anabel Soria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/708.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/709.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/71.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "document offsetting hedge trades",
+     "signal": "handoff",
+     "quote": "we have another done on March 7, 2001 ticket # QV8401.1, please add it to the list.",
+     "actors": [
+      "Dan Fancler",
+      "Jeffrey Gossett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/710.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "link deals across booking systems",
+     "signal": "occurrence",
+     "quote": "Link all physical Tagg deals by putting the Sitara number in the LINK field",
+     "actors": [
+      "Darron Giron",
+      "Kevin Radous"
+     ]
+    },
+    {
+     "activity": "rebook failed online deal manually",
+     "signal": "manual_step",
+     "quote": "Manually rebook every EOL deal that fails",
+     "actors": [
+      "Darron Giron",
+      "Kevin Radous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/711.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "handoff",
+     "quote": "We need to have two more books created as soon as possible.",
+     "actors": [
+      "Darron Giron",
+      "Gary Stadler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/712.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/713.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/714.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/715.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/716.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/717.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update deal ticket price adjustment",
+     "signal": "stall",
+     "quote": "Have you had a chance to look at this adjustment to $.1134? Sitara still shows .0556.",
+     "actors": [
+      "Kevin Drachenberg",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/718.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/719.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/72.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/720.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/721.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "create or extend deal ticket",
+     "signal": "occurrence",
+     "quote": "The new exchange deals for the EMW Park & Loan are 350499 and 350511.",
+     "actors": [
+      "Darron Giron",
+      "Karie Hastings"
+     ]
+    },
+    {
+     "activity": "kill duplicate deal in system",
+     "signal": "rework",
+     "quote": "kill the two physical forwards",
+     "actors": [
+      "Darron Giron",
+      "Karie Hastings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/722.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile origination recognized on p&l",
+     "signal": "stall",
+     "quote": "There is still a remaining difference of 771.00 dollars that IM Central and/ or Chicago have not recognized on their P&L.",
+     "actors": [
+      "Gabriel Monroy",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/723.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "review process flow document",
+     "signal": "handoff",
+     "quote": "Please review (especially Settlements), make changes as necessary.",
+     "actors": [
+      "Carrie Hollomon",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/724.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request deal ticket correction",
+     "signal": "rework",
+     "quote": "I changed the counterparty name in Tagg",
+     "actors": [
+      "Darron Giron",
+      "Lesli Campbell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/725.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/726.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/727.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/728.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report existing deals by counterparty",
+     "signal": "occurrence",
+     "quote": "The only deals I came up with were with Nicor.",
+     "actors": [
+      "Darron Giron",
+      "Gregg Penman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/729.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report existing deals by counterparty",
+     "signal": "handoff",
+     "quote": "I want to make sure we have covered all of the counterparties.",
+     "actors": [
+      "Darron Giron",
+      "Kevin Radous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/73.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/730.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/731.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/732.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/733.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/734.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/735.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/736.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/737.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/738.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update deal demand charges to match invoice",
+     "signal": "handoff",
+     "quote": "Please update the Sitara demand charges on the following deals to match the actualized pipeline statements:",
+     "actors": [
+      "Kevin Drachenberg",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/739.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send daily p&l report",
+     "signal": "rework",
+     "quote": "Currently attached is the P&L that was signed off on last night.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/74.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "run exception reporting database",
+     "signal": "stall",
+     "quote": "I get an error when I launch the program in Access.",
+     "actors": [
+      "Darron Giron",
+      "Christy Lobusch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/740.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/741.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report list of official trading books",
+     "signal": "occurrence",
+     "quote": "Physical Books CENTRAL 483279 Gulf",
+     "actors": [
+      "Darron Giron",
+      "Rahmaan Mwongozi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/742.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/743.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/744.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/745.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send monthly deal pricing calculation",
+     "signal": "rework",
+     "quote": "I was calculating the differential off of the wrong location index.",
+     "actors": [
+      "Darron Giron",
+      "Drew Hill"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/746.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/747.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "return borrowed software media",
+     "signal": "stall",
+     "quote": "we aren't able to send/receive CD's through the mail for security reasons.",
+     "actors": [
+      "Albernita Travis",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/748.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "return borrowed software media",
+     "signal": "stall",
+     "quote": "The CD is in my desk in Houston.",
+     "actors": [
+      "Darron Giron",
+      "Albernita Travis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/749.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/75.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "rebook deals to correct counterparty",
+     "signal": "handoff",
+     "quote": "Aquila Energy Marketing Corp. v28299.1 Rebook to Aquila Risk Managment",
+     "actors": [
+      "Russell Diamond",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/750.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "confirm settlement system for deals",
+     "signal": "handoff",
+     "quote": "Are these deasl going to be settled by Unify?",
+     "actors": [
+      "Darron Giron",
+      "Audrey Cook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/751.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/752.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/753.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/754.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/755.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "stall",
+     "quote": "I wanted to show you when I sent this and how long it took to set it up.",
+     "actors": [
+      "Darron Giron",
+      "Kam Keiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/756.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/757.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/758.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "correct deal valuation booking",
+     "signal": "rework",
+     "quote": "that the way we were booking NSS was not correct.",
+     "actors": [
+      "Kevin Radous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/759.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "configure online deal booking to new books",
+     "signal": "handoff",
+     "quote": "We are breaking up our Central Midcon region into two books beginning July 1.",
+     "actors": [
+      "Darron Giron",
+      "Stephanie Sever"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/76.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/760.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/761.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/762.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "update deal demand charges to match invoice",
+     "signal": "handoff",
+     "quote": "Can you update for transport? Sitara #131389 (North Shore) and #131405 (Peoples).",
+     "actors": [
+      "Audrey Cook",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/763.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile origination recognized on p&l",
+     "signal": "handoff",
+     "quote": "Darron, you recognized 3.975 (thousand) of orig, and I did not see that coming out of any book.",
+     "actors": [
+      "Gabriel Monroy",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/764.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/765.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "reconcile origination recognized on p&l",
+     "signal": "occurrence",
+     "quote": "We recognized a total of $9,488 of Orig last night. All from FT-Central.",
+     "actors": [
+      "Darron Giron",
+      "Gabriel Monroy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/766.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/767.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/768.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "stall",
+     "quote": "Does this mean that the two new Sitara books I requested are complete?",
+     "actors": [
+      "Darron Giron",
+      "Imelda Frayre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/769.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "handoff",
+     "quote": "We need to add a new book in Tagg.",
+     "actors": [
+      "Darron Giron",
+      "Gary Stadler",
+      "Ron Nolte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/77.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/770.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/771.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/772.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "handoff",
+     "quote": "Please add the following book to Tagg:",
+     "actors": [
+      "Darron Giron",
+      "Ron Nolte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/773.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "send commodity curve mapping update",
+     "signal": "handoff",
+     "quote": "This is the latest from Imelda.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/774.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/775.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "change deal subregion and curve mapping",
+     "signal": "handoff",
+     "quote": "Please change the subregion code for all ANR ML5 deals from Market to Midcon.",
+     "actors": [
+      "Darron Giron",
+      "Imelda Frayre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/776.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "map pipelines to trading books",
+     "signal": "occurrence",
+     "quote": "it might be easier to allow the two books to have deals on any Central pipe.",
+     "actors": [
+      "Darron Giron",
+      "Imelda Frayre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/777.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "map pipelines to trading books",
+     "signal": "handoff",
+     "quote": "do you know which pipes these two new business units will be trading?",
+     "actors": [
+      "Imelda Frayre",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/778.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request new trading book setup",
+     "signal": "handoff",
+     "quote": "We need to break out our Midcon region into two separate books starting with July production.",
+     "actors": [
+      "Darron Giron",
+      "Imelda Frayre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/779.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/78.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/780.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/781.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "collect survey responses from team",
+     "signal": "handoff",
+     "quote": "Please detatch, resave, and run this file using your info and send it back to me.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/782.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/783.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit accomplishments for performance review",
+     "signal": "occurrence",
+     "quote": "*Ran Aruba and Sithe books in order to become familiar with risk procedures",
+     "actors": [
+      "Darron Giron",
+      "Jeffrey Gossett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/784.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report list of official trading books",
+     "signal": "occurrence",
+     "quote": "IM-CENT-MID INTRA-CNT-GULF INTRA-NGPL-STRG",
+     "actors": [
+      "Darron Giron",
+      "Robin Rodrigue"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/785.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/786.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "report list of official trading books",
+     "signal": "handoff",
+     "quote": "Could you have someone send me a list of the different books used in Tagg to book deals for the Central cash desk.",
+     "actors": [
+      "Russ Severson",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/787.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "collect survey responses from team",
+     "signal": "handoff",
+     "quote": "Please detatch, resave, and run this file using your info and send it back to me.",
+     "actors": [
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/788.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/789.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "request system access",
+     "signal": "handoff",
+     "quote": "I don't believe I am set up to review as a supervisor in the PEP system.",
+     "actors": [
+      "Darron Giron",
+      "Hector McLoughlin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/79.",
+   "business": true,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/790.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "nominate reviewers for performance review",
+     "signal": "handoff",
+     "quote": "I think I could review Chris, Jason, Anne, and Jennifer.",
+     "actors": [
+      "Darron Giron",
+      "Jeffrey Gossett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/791.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "submit budget information",
+     "signal": "stall",
+     "quote": "I sincerely apologize about my tardiness.",
+     "actors": [
+      "Darron Giron",
+      "Diane Cook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/792.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/793.",
+   "business": false,
+   "observations": []
+  },
+  {
+   "id": "giron-d/sent/794.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "complete performance feedback review",
+     "signal": "stall",
+     "quote": "complete her feedback by end of business Wednesday?",
+     "actors": [
+      "Bryce Baxter",
+      "Darron Giron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giron-d/sent/795.",
+   "business": true,
+   "observations": [
+    {
+     "activity": "confirm daily gas nomination",
+     "signal": "occurrence",
+     "quote": "Confirmed on my end. Same volumes as yesterday, no changes to the path.",
+     "actors": [
+      "Darron Giron",
+      "Mary Poorman"
+     ]
+    }
+   ]
+  }
+ ]
+}

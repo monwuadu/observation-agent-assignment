@@ -1,0 +1,208 @@
+{
+ "process": {
+  "id": "P04",
+  "name": "Meter volume allocation and imbalance reconciliation",
+  "description": "Volume management and logistics reconcile meter volume variances, allocate production to deals and contracts, set up accounting arrangements, resolve pipeline imbalances and OBAs, and request approval to write off volumes to unaccounted for gas. It recurs every production month.",
+  "handling_type": "reconciliation",
+  "automation": "Match measured meter volumes to nominated and deal volumes automatically by meter, day and contract, and route only the variances above a tolerance to an analyst with the proposed allocation."
+ },
+ "numbers": {
+  "touches": 231,
+  "stalls": 67,
+  "monthly_touches": 8.48,
+  "hours_month": 2.53,
+  "usd_month": 215.01
+ },
+ "senders": [
+  {
+   "who": "Clem Cernosek",
+   "n": 26
+  },
+  {
+   "who": "Mary Poorman",
+   "n": 17
+  },
+  {
+   "who": "Lokay, Michelle",
+   "n": 17
+  },
+  {
+   "who": "Jackie Young",
+   "n": 15
+  },
+  {
+   "who": "Aimee Lannou",
+   "n": 13
+  }
+ ],
+ "threads": [
+  {
+   "subject": "Meter 984132 for 1/16/99",
+   "messages": 6,
+   "days": 13.9,
+   "has_reply": true,
+   "ids": [
+    "farmer-d/logistics/1351.",
+    "farmer-d/logistics/1357.",
+    "farmer-d/logistics/1359.",
+    "farmer-d/logistics/1362.",
+    "farmer-d/logistics/1377.",
+    "farmer-d/logistics/1387."
+   ]
+  },
+  {
+   "subject": "RE: Mojave Imbalance with Transwestern",
+   "messages": 5,
+   "days": 20.9,
+   "has_reply": true,
+   "ids": [
+    "lokay-m/sent_items/89.",
+    "lokay-m/sent_items/90.",
+    "lokay-m/sent_items/91.",
+    "lokay-m/sent_items/103.",
+    "lokay-m/sent_items/123."
+   ]
+  },
+  {
+   "subject": "COWTRAP ALLOCATION - 4/01",
+   "messages": 4,
+   "days": 1.7,
+   "has_reply": true,
+   "ids": [
+    "farmer-d/logistics/134.",
+    "farmer-d/logistics/130.",
+    "farmer-d/logistics/128.",
+    "farmer-d/logistics/127."
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "msg": "williams-w3/inbox/142.",
+   "quote": "Volumes tie to the\nscheduled quantity except for the 14th, which I am still working through with\nthe operator.",
+   "signal": "stall",
+   "activity": "reconcile meter volume variance",
+   "date": null,
+   "subject": "Meter 984132 recap",
+   "from": "Cernosek, Clem"
+  },
+  {
+   "msg": "farmer-d/logistics/581.",
+   "quote": "There was no nomination for Reliant at this point in November and, therefore, there should be no volume allocated to their contract.",
+   "signal": "rework",
+   "activity": "allocate production volumes to deals",
+   "date": "1999-12-14",
+   "subject": "Meter 7268 Nov Allocation",
+   "from": "Lauri A Allen"
+  },
+  {
+   "msg": "farmer-d/logistics/582.",
+   "quote": "I still see active deals at meter 3405 in Path Manager for Teco, Vastar, Vintage, Tejones, and Swift",
+   "signal": "stall",
+   "activity": "resolve pipeline imbalance",
+   "date": "1999-12-14",
+   "subject": "McMullen Gas for 11/99",
+   "from": "Anita Luong"
+  },
+  {
+   "msg": "farmer-d/logistics/583.",
+   "quote": "These were buybacks that were incorrectly nominated to transport contracts",
+   "signal": "rework",
+   "activity": "allocate production volumes to deals",
+   "date": "1999-12-14",
+   "subject": "Meter 1517 - Jan 1999",
+   "from": "Howard B Camp"
+  },
+  {
+   "msg": "farmer-d/logistics/605.",
+   "quote": "In November volume was applied to deal #92963 when, in fact, all volume",
+   "signal": "rework",
+   "activity": "allocate production volumes to deals",
+   "date": "1999-12-21",
+   "subject": "Re: Meter #1512",
+   "from": "Kenneth Seaman"
+  },
+  {
+   "msg": "farmer-d/logistics/642.",
+   "quote": "These will not allocate properly as you know. Suggest you double check",
+   "signal": "rework",
+   "activity": "verify deal rankings for allocation",
+   "date": "2000-01-04",
+   "subject": "January Setup -- MOPS",
+   "from": "Kenneth Seaman"
+  },
+  {
+   "msg": "farmer-d/logistics/654.",
+   "quote": "The gas looks like it is not allocating correctly in Jan.",
+   "signal": "rework",
+   "activity": "allocate production volumes to deals",
+   "date": "2000-01-06",
+   "subject": "Lyondell -- #1063",
+   "from": "Kenneth Seaman"
+  },
+  {
+   "msg": "farmer-d/logistics/663.",
+   "quote": "I didn't path the gas on PGEH, however, I",
+   "signal": "rework",
+   "activity": "allocate production volumes to deals",
+   "date": "2000-01-10",
+   "subject": "Cox Exploration",
+   "from": "Mandy MacKinnon"
+  },
+  {
+   "msg": "farmer-d/logistics/677.",
+   "quote": "Meter 1517, Sweeny Phillips, has been reallocated for 12/99.",
+   "signal": "rework",
+   "activity": "reallocate meter volumes for prior month",
+   "date": "2000-01-12",
+   "subject": "meter 1517 - 12/99",
+   "from": "Aimee Lannou"
+  },
+  {
+   "msg": "farmer-d/logistics/679.",
+   "quote": "I need a delivery at this meter in order for this meter to balanced.",
+   "signal": "stall",
+   "activity": "resolve meter allocation exception",
+   "date": "2000-01-12",
+   "subject": "Re: Sales to PanEnergy at Exxon Clear Lake for 2/99",
+   "from": "Kimberly Vaughn"
+  },
+  {
+   "msg": "farmer-d/logistics/731.",
+   "quote": "Equistar has requested a scheduling/nomination change retroactive to January 1.",
+   "signal": "rework",
+   "activity": "reallocate meter volumes for prior month",
+   "date": "2000-01-31",
+   "subject": "Re: Equistar",
+   "from": "Robert E Lloyd"
+  },
+  {
+   "msg": "farmer-d/logistics/754.",
+   "quote": "Clem Cernosek expressed that these delivery noms are causing errors on his end of the spectrum.",
+   "signal": "stall",
+   "activity": "resolve meter allocation exception",
+   "date": "2000-02-04",
+   "subject": "Meter 98-9699 & 98-2662 (Receipt Meters w/Delivery Noms)",
+   "from": "Jackie Young"
+  },
+  {
+   "msg": "farmer-d/logistics/770.",
+   "quote": "I don't see a deal for meter 6725 in path manager for days 1-20 thus I cannot create accounting arrangement for these.",
+   "signal": "stall",
+   "activity": "set up accounting arrangement for meter",
+   "date": "2000-02-08",
+   "subject": "Re: Accounting Arrangements for 98-6725, 98-6575 & 98-6014",
+   "from": "Jackie Young"
+  },
+  {
+   "msg": "farmer-d/logistics/792.",
+   "quote": "therefore I have removed the nom from POPS confirmed volumes and re-allocated the meter.",
+   "signal": "rework",
+   "activity": "reallocate meter volumes for prior month",
+   "date": "2000-02-14",
+   "subject": "Re: Sale to Shoreline",
+   "from": "Charlotte Hawkins"
+  }
+ ],
+ "job_hash": "45272192e7f0"
+}

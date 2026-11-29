@@ -1,0 +1,206 @@
+{
+ "process": {
+  "id": "P01",
+  "name": "Deal ticket entry and correction",
+  "description": "Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.",
+  "handling_type": "deal_maintenance",
+  "automation": "Validate deal tickets at entry against counterparty, contract, point and price rules and push EOL trades into Sitara automatically with linked ids, so corrections are caught before settlement instead of requested by email."
+ },
+ "numbers": {
+  "touches": 481,
+  "stalls": 141,
+  "monthly_touches": 18.62,
+  "hours_month": 3.7,
+  "usd_month": 314.81
+ },
+ "senders": [
+  {
+   "who": "Darron C Giron",
+   "n": 67
+  },
+  {
+   "who": "Aimee Lannou",
+   "n": 38
+  },
+  {
+   "who": "Jackie Young",
+   "n": 34
+  },
+  {
+   "who": "Williams III, Bill",
+   "n": 29
+  },
+  {
+   "who": "Mary Poorman",
+   "n": 25
+  }
+ ],
+ "threads": [
+  {
+   "subject": "FW: Killing ENA to ENA deals in Sitara",
+   "messages": 5,
+   "days": 0.7,
+   "has_reply": true,
+   "ids": [
+    "farmer-d/logistics/7.",
+    "farmer-d/logistics/6.",
+    "farmer-d/logistics/5.",
+    "farmer-d/logistics/4.",
+    "farmer-d/logistics/1."
+   ]
+  },
+  {
+   "subject": "Re: 05/01 ENA Gas Sales on HPL, to D & H Gas Company",
+   "messages": 4,
+   "days": 6.2,
+   "has_reply": true,
+   "ids": [
+    "farmer-d/logistics/117.",
+    "farmer-d/logistics/116.",
+    "farmer-d/logistics/114.",
+    "farmer-d/logistics/112."
+   ]
+  },
+  {
+   "subject": "Deal extension for 11/21/2000 for 98-439",
+   "messages": 4,
+   "days": 2.0,
+   "has_reply": true,
+   "ids": [
+    "farmer-d/logistics/1982.",
+    "farmer-d/logistics/1983.",
+    "farmer-d/logistics/1987.",
+    "farmer-d/logistics/1999."
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "msg": "farmer-d/logistics/602.",
+   "quote": "Gary, I have not seen any documentation of this from Valero. Please follow up with your counterpart to secure the letter of notice",
+   "signal": "stall",
+   "activity": "confirm buyback status on deal",
+   "date": "1999-12-21",
+   "subject": "Valero 8018 and 1394",
+   "from": "Kenneth Seaman"
+  },
+  {
+   "msg": "farmer-d/logistics/604.",
+   "quote": "I wanted to update you on those Phillips deals that the counterparty is",
+   "signal": "stall",
+   "activity": "request deal ticket correction",
+   "date": "1999-12-21",
+   "subject": "PHILLIPS PETROLEUM",
+   "from": "Julie Meyers"
+  },
+  {
+   "msg": "farmer-d/logistics/617.",
+   "quote": "I need some information for Daren before it",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "1999-12-27",
+   "subject": "Re: UA4 - Meter 1441 for 11/97 - Falfurrias",
+   "from": "Stella L Morris"
+  },
+  {
+   "msg": "farmer-d/logistics/626.",
+   "quote": "What is the status of this?",
+   "signal": "stall",
+   "activity": "confirm buyback status on deal",
+   "date": "1999-12-29",
+   "subject": "Valero 8018 and 1394",
+   "from": "Howard B Camp"
+  },
+  {
+   "msg": "farmer-d/logistics/643.",
+   "quote": "Listed below are expense contracts that need rates input into Sitara.",
+   "signal": "stall",
+   "activity": "input missing service rates",
+   "date": "2000-01-04",
+   "subject": "Re: Missing Service Rates for ENA/HPLC Cash Desk",
+   "from": "Ami Chokshi"
+  },
+  {
+   "msg": "farmer-d/logistics/679.",
+   "quote": "Daren. I need a deal ticket for this.",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "2000-01-12",
+   "subject": "Re: Sales to PanEnergy at Exxon Clear Lake for 2/99",
+   "from": "Kimberly Vaughn"
+  },
+  {
+   "msg": "farmer-d/logistics/694.",
+   "quote": "There are valid actuals for 1/1 and 1/2 and I need to allocate these volumes to a contract otherwise I will keep getting an allocation exception error.",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "2000-01-18",
+   "subject": "Re: Meter 989614",
+   "from": "Julie Meyers"
+  },
+  {
+   "msg": "farmer-d/logistics/695.",
+   "quote": "Just a reminder for you to roll the first six days of December 1999 for 98-9789 Sitara #108246.",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "2000-01-18",
+   "subject": "Re: 12/99 K's Needed and 1/2000 K's Needed",
+   "from": "Jackie Young"
+  },
+  {
+   "msg": "farmer-d/logistics/707.",
+   "quote": "Oooops! How about 100% IF/HSC LESS $0.10",
+   "signal": "rework",
+   "activity": "request deal ticket correction",
+   "date": "2000-01-21",
+   "subject": "Re: GMT. Inc.",
+   "from": "Vance L Taylor"
+  },
+  {
+   "msg": "farmer-d/logistics/721.",
+   "quote": "As Sitara currently stands, 500 of the 10,000 for EGP Fuels will be at Gas Daily.",
+   "signal": "rework",
+   "activity": "request deal ticket correction",
+   "date": "2000-01-26",
+   "subject": "Re: 02/00 NATURAL GAS NOMINATION",
+   "from": "Lee L Papayoti"
+  },
+  {
+   "msg": "farmer-d/logistics/739.",
+   "quote": "What is the status on this meter?",
+   "signal": "stall",
+   "activity": "resolve accounting treatment for park and ride deals",
+   "date": "2000-02-01",
+   "subject": "Re: UA4",
+   "from": "Susan D Trevino"
+  },
+  {
+   "msg": "farmer-d/logistics/782.",
+   "quote": "Logistics is waiting to hear from Daren on this issue. He will either need to extend the deal or maybe there should be another deal in place.",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "2000-02-10",
+   "subject": "Sale to Shoreline",
+   "from": "Stella L Morris"
+  },
+  {
+   "msg": "farmer-d/logistics/869.",
+   "quote": "I have identified the additional HPLC wellhead purchases and have made",
+   "signal": "rework",
+   "activity": "create or extend deal ticket",
+   "date": "2000-03-03",
+   "subject": "Re: 3-rivers / King Ranch / HPLR Liquids",
+   "from": "Mandy MacKinnon"
+  },
+  {
+   "msg": "farmer-d/logistics/875.",
+   "quote": "I never saw where you opened your e-mail.",
+   "signal": "stall",
+   "activity": "create or extend deal ticket",
+   "date": "2000-03-03",
+   "subject": "Re: 1/2000 Meter 9643 Three Rivers Issues",
+   "from": "Stella L Morris"
+  }
+ ],
+ "job_hash": "e7d20b79eb3d"
+}

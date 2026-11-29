@@ -1,0 +1,199 @@
+{
+ "process": {
+  "id": "P07",
+  "name": "Daily P&L, position and credit reporting",
+  "description": "Risk staff send and approve the daily P&L, daily position report and credit report, explain top-level adjustments and Schedule C moves, and answer exposure questions by counterparty. The cycle repeats every trading day.",
+  "handling_type": "recurring_reporting",
+  "automation": "Produce the daily P&L, position and credit reports from the officialized books on a schedule and distribute them automatically, with adjustments entered through a logged form rather than email."
+ },
+ "numbers": {
+  "touches": 99,
+  "stalls": 16,
+  "monthly_touches": 4.31,
+  "hours_month": 1.27,
+  "usd_month": 107.56
+ },
+ "senders": [
+  {
+   "who": "Darron C Giron",
+   "n": 70
+  },
+  {
+   "who": "Williams III, Bill",
+   "n": 10
+  },
+  {
+   "who": "McCaffrey, Deirdre",
+   "n": 2
+  },
+  {
+   "who": "Shively, Hunter S.",
+   "n": 2
+  },
+  {
+   "who": "Chilkina, Elena",
+   "n": 2
+  }
+ ],
+ "threads": [
+  {
+   "subject": "Re: P&L",
+   "messages": 2,
+   "days": 0.6,
+   "has_reply": true,
+   "ids": [
+    "giron-d/sent/375.",
+    "giron-d/sent/373."
+   ]
+  },
+  {
+   "subject": "12/29/2000 - MTM",
+   "messages": 2,
+   "days": 0.1,
+   "has_reply": true,
+   "ids": [
+    "giron-d/sent/137.",
+    "giron-d/sent/136."
+   ]
+  },
+  {
+   "subject": "FW: P&L responsibility",
+   "messages": 2,
+   "days": 0.1,
+   "has_reply": true,
+   "ids": [
+    "giron-d/inbox/34.",
+    "giron-d/inbox/33."
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "msg": "giron-d/sent/739.",
+   "quote": "Currently attached is the P&L that was signed off on last night.",
+   "signal": "rework",
+   "activity": "send daily p&l report",
+   "date": "2000-07-18",
+   "subject": "EMW 07/17",
+   "from": "Darron C Giron"
+  },
+  {
+   "msg": "giron-d/sent/694.",
+   "quote": "after I put in the deals, the system went down and I was not able to get them to calc.",
+   "signal": "stall",
+   "activity": "send daily p&l report",
+   "date": "2000-08-23",
+   "subject": "P&L",
+   "from": "Darron C Giron"
+  },
+  {
+   "msg": "giron-d/sent/374.",
+   "quote": "It would help if I attached the file.",
+   "signal": "rework",
+   "activity": "send daily physical forward detail",
+   "date": "2000-12-22",
+   "subject": "12/21 Physical Forward Detail",
+   "from": "Darron C Giron"
+  },
+  {
+   "msg": "williams-w3/sent_items/272.",
+   "quote": "It is probably a better idea to put everything back under the ST-NW book...ideas?",
+   "signal": "rework",
+   "activity": "explain revenue annuity between books",
+   "date": "2001-08-30",
+   "subject": "RE: LP deal",
+   "from": "Williams III, Bill"
+  },
+  {
+   "msg": "giron-d/inbox/100.",
+   "quote": "It also includes some deals with the Chicago office that should not be included in the deal value.",
+   "signal": "rework",
+   "activity": "reconcile exposure report to deal list",
+   "date": "2002-01-23",
+   "subject": "RE: Peoples Cash Flow 1-22-02 - Russell.xls",
+   "from": "McCaffrey, Deirdre"
+  },
+  {
+   "msg": "giron-d/inbox/96.",
+   "quote": "His list does not include any of the transport positions.",
+   "signal": "rework",
+   "activity": "reconcile deal value list",
+   "date": "2002-01-23",
+   "subject": "RE: Peoples Cash Flow 1-22-02 - Russell.xls",
+   "from": "McCaffrey, Deirdre"
+  },
+  {
+   "msg": "giron-d/inbox/77.",
+   "quote": "could you please refine it a bit further and exclude all Internal Enron entities and NYMEX",
+   "signal": "rework",
+   "activity": "build book of live financial deals by counterparty",
+   "date": "2002-01-25",
+   "subject": "RE: NG-PRICE_FinancialOnly.xls",
+   "from": "Chilkina, Elena"
+  },
+  {
+   "msg": "giron-d/inbox/78.",
+   "quote": "Here is the file. It contains only financial trades in the active NG-PRICE book.",
+   "signal": "stall",
+   "activity": "send financial deals file to team",
+   "date": "2002-01-25",
+   "subject": "Undeliverable: Active Financial Deals",
+   "from": "Exchange System Administrator"
+  },
+  {
+   "msg": "giron-d/inbox/21.",
+   "quote": "We have restated our p&l for 1/31/02. The file is called 013102final2.xls.",
+   "signal": "rework",
+   "activity": "send restated profit and loss report",
+   "date": "2002-02-04",
+   "subject": "enovate new p&L",
+   "from": "Pikofsky, Lynn"
+  },
+  {
+   "msg": "giron-d/inbox/28.",
+   "quote": "Do you know of any reason that we couldn't restate Jan today?",
+   "signal": "rework",
+   "activity": "restate prior month pnl",
+   "date": "2002-02-04",
+   "subject": "RE: GD Options",
+   "from": "Tomaski, Richard"
+  },
+  {
+   "msg": "farmer-d/logistics/888.",
+   "quote": "we attached both a consolidated p&l and an updated prudency schedule.",
+   "signal": "occurrence",
+   "activity": "send daily profit and loss report",
+   "date": "2000-03-07",
+   "subject": "P&L",
+   "from": "Bryan Hull"
+  },
+  {
+   "msg": "farmer-d/logistics/1102.",
+   "quote": "How do you get your hands around this?? Are there reports which can help?",
+   "signal": "handoff",
+   "activity": "manage position reporting",
+   "date": "2000-05-11",
+   "subject": "",
+   "from": "Brenda F Herod"
+  },
+  {
+   "msg": "farmer-d/logistics/1162.",
+   "quote": "I provided two reports to David Baumbach.",
+   "signal": "occurrence",
+   "activity": "send buy sell report",
+   "date": "2000-05-31",
+   "subject": "HPL Buy/Sell Reports",
+   "from": "Robert Cotten"
+  },
+  {
+   "msg": "farmer-d/logistics/71.",
+   "quote": "Can you answer with some specifics to Jeff's question",
+   "signal": "handoff",
+   "activity": "answer management question on counterparty activity",
+   "date": "2001-08-21",
+   "subject": "FW: Guadalupe Power Partners",
+   "from": "Baumbach, David"
+  }
+ ],
+ "job_hash": "ba275dc1c386"
+}
