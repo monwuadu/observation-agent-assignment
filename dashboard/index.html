@@ -212,7 +212,7 @@ function render() {
         <h1>Where the time goes</h1>
         <div class="sub">${num(m.files)} messages read in full · ${m.duplicates} duplicates removed · ${num(m.canonical)} unique · ${num(m.business_messages)} business-relevant</div>
       </div>
-      <div class="verify-badge">✓ <b>${num(verified)}</b> quotes verified verbatim against raw files · ${m.observations_dropped} rejected</div>
+      <div class="verify-badge">✓ <b>${num(verified)}</b> quotes verified verbatim against raw files · ${m.observations_dropped} failed · ${(m.evidence_rejected || []).length} removed as boilerplate</div>
     </header>
 
     <section class="kpis">
@@ -314,6 +314,10 @@ function renderLower() {
       ${(m.quarantined || []).map(q => `<tr><td><a href="#" data-msg="${esc(q.id)}" class="mono">${esc(q.id)}</a></td><td><b>quarantined</b>: contains instructions aimed at automated reviewers. They were not followed and nothing citing this message ships.</td><td class="mono" style="white-space:normal">${esc(q.signals.slice(0, 3).join(" · "))}</td></tr>`).join("")}
       <tr><td><a href="#" data-msg="${esc(m.largest)}" class="mono">${esc(m.largest)}</a></td><td>largest message: parsed in full; the model saw the first 2,200 characters with a truncation marker</td><td></td></tr>
       </tbody></table>
+      ${(m.evidence_rejected || []).length ? `<h4 style="margin:18px 0 6px;font-size:12px;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:.07em">Verbatim but empty evidence, removed by code before counting (${m.evidence_rejected.length})</h4>
+      <table class="plain"><thead><tr><th>Message</th><th>Process</th><th>Why removed</th><th>Quote</th></tr></thead><tbody>
+      ${m.evidence_rejected.map(r => `<tr><td><a href="#" data-msg="${esc(r.msg)}" class="mono">${esc(r.msg)}</a></td><td>${esc(r.process)}</td><td>${esc(r.why)}</td><td class="mono" style="white-space:normal">${esc(r.quote)}</td></tr>`).join("")}
+      </tbody></table>` : ""}
       <h4 style="margin:18px 0 6px;font-size:12px;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:.07em">Duplicates removed (${m.duplicates})</h4>
       <table class="plain"><thead><tr><th>Duplicate</th><th>Kept copy</th><th>Rule</th></tr></thead><tbody>
       ${m.duplicate_pairs.map(d => `<tr><td><a href="#" data-msg="${esc(d.id)}" class="mono">${esc(d.id)}</a></td><td><a href="#" data-msg="${esc(d.dup_of)}" class="mono">${esc(d.dup_of)}</a></td><td>${esc(d.why)}</td></tr>`).join("")}

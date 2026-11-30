@@ -6,7 +6,7 @@ This repo reads a 3,240-message email archive, finds where the company loses tim
 | Deterministic code (`obs/`) | Model (subagents in `.claude/agents/`) |
 |---|---|
 | parsing, dates, dedupe, sharding | reading messages and judging what work they show |
-| quote validation against raw files | choosing a verbatim quote |
+| quote validation against raw files, evidence-quality rules (`obs/evidence.py`) | choosing a verbatim quote |
 | counting, hours, dollars, ranking | grouping activity labels into processes |
 | action threshold (which opportunities get an artifact) | writing the artifact text |
 | report rendering, dashboard server | |

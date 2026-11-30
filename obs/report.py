@@ -13,7 +13,9 @@ def write_report(data: dict) -> None:
     L.append(f"Corpus: {m['files']:,} files read, {m['duplicates']} duplicates removed, "
              f"{m['canonical']:,} canonical messages, {m['business_messages']:,} judged business-relevant. "
              f"{m['observations']:,} cited observations survived verbatim-quote validation "
-             f"({m['observations_dropped']} were dropped for failing it).\n")
+             f"({m['observations_dropped']} were dropped for failing it). "
+             f"Of those, {len(m.get('evidence_rejected', [])):,} were verbatim but proved nothing (forward banners, bare "
+             "header lines, mail-server bounces) and were removed by code before counting.\n")
     L.append(f"**Recoverable time across ranked opportunities: {data['total_hours_month']:,.1f} hours/month, "
              f"{_usd(data['total_usd_month'])}/month at ${m['rate_usd']:.0f}/hour.**\n")
     audit = config.OUT / "audit.md"
@@ -46,7 +48,8 @@ def write_report(data: dict) -> None:
         L.append(f"- Where it stalls: {th['multi_message_threads']} back-and-forth threads, median "
                  f"{th['median_days_multi']} days open; {c['stalls']} stall/rework signals")
         L.append(f"- Calculation: {c['formula']} = **{_usd(c['usd_month'])}/month**\n")
-        L.append("Evidence (first 6 of {}; full list on the dashboard):\n".format(len(p["evidence"])))
+        L.append("Evidence (6 of {} cited quotes from {} messages; full list on the dashboard):\n".format(
+            len(p["evidence"]), len(p["messages"])))
         stalls = [e for e in p["evidence"] if e["signal"] in config.STALL_SIGNALS]
         shown = (stalls[:3] + [e for e in p["evidence"] if e not in stalls[:3]])[:6]
         for e in shown:
@@ -67,6 +70,14 @@ def write_report(data: dict) -> None:
     for q in m.get("quarantined", []):
         L.append(f"- Quarantined `{q['id']}`: the message contains instructions aimed at automated reviewers "
                  f"({'; '.join(q['signals'][:3])}). It was read, its instructions were not followed, and nothing citing it ships.")
+    rej = m.get("evidence_rejected", [])
+    if rej:
+        by_why = {}
+        for r in rej:
+            by_why.setdefault(r["why"], []).append(r)
+        for why, rows in by_why.items():
+            L.append(f"- Rejected evidence, {why} ({len(rows)}): " + ", ".join(f"`{r['msg']}`" for r in rows[:8])
+                     + (" and more" if len(rows) > 8 else "") + ". Listed in full in `out/data.json`.")
     L.append(f"- Largest message: `{m['largest']}`. It was parsed in full, but the model saw only the first "
              "2,200 characters, with a marker saying the rest was cut.")
     config.REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")

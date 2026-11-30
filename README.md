@@ -13,7 +13,7 @@ Inside an interactive Claude Code session, `/observe` does the same run and `/sp
 
 | Where | What |
 |---|---|
-| `obs/` | deterministic core: parsing, dedupe, injection guard, sharding, citation validation, arithmetic, report, server |
+| `obs/` | deterministic core: parsing, dedupe, injection guard, sharding, citation validation, evidence-quality rules, arithmetic, report, server |
 | `.claude/` | the runtime: `commands/observe.md` (orchestrator), `agents/` (extractor, clusterer, drafter), `settings.json` (validation hook and permissions), `run-settings.json` (run-time lockdown) |
 | `dashboard/index.html` | the dashboard (single file, no build step) |
 | `out/` | this run's output: `report.md`, `data.json`, `artifacts/`, `run_log.jsonl` |

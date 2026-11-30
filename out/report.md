@@ -1,8 +1,8 @@
 # Where the time goes: observation report
 
-Corpus: 3,240 files read, 41 duplicates removed, 3,199 canonical messages, 2,436 judged business-relevant. 2,207 cited observations survived verbatim-quote validation (0 were dropped for failing it).
+Corpus: 3,240 files read, 41 duplicates removed, 3,199 canonical messages, 2,436 judged business-relevant. 2,207 cited observations survived verbatim-quote validation (0 were dropped for failing it). Of those, 26 were verbatim but proved nothing (forward banners, bare header lines, mail-server bounces) and were removed by code before counting.
 
-**Recoverable time across ranked opportunities: 18.1 hours/month, $1,541/month at $85/hour.**
+**Recoverable time across ranked opportunities: 17.9 hours/month, $1,519/month at $85/hour.**
 
 Independent semantic audit of 60 random claims (a separate agent re-read each source email): **SUPPORTS 41 / WEAK 17 / WRONG 2 of 60**. See [audit.md](audit.md). Quotes are always verbatim; this audit tests whether each one *supports* the process it is filed under.
 
@@ -14,11 +14,11 @@ Figures cover only the four mailboxes in the corpus, not the whole company. Ever
 |---|---|---:|---:|---:|---:|---|
 | 1 | West real-time power scheduling and CAISO settlement | 191 | 47 | $444 | 5.2 | [West Real-Time Schedule Checkout and Settlement Checklist](artifacts/P09.md) |
 | 2 | Deal ticket entry, extension and correction in Sitara | 402 | 109 | $259 | 3.0 | [Sitara Deal Change Request: Intake Form](artifacts/P01.md) |
-| 3 | Meter volume reconciliation and allocation | 203 | 57 | $192 | 2.3 | [Meter Variance Open-Items Tracker](artifacts/P03.md) |
+| 3 | Meter volume reconciliation and allocation | 202 | 57 | $191 | 2.2 | [Meter Variance Open-Items Tracker](artifacts/P03.md) |
 | 4 | Gas nominations, pathing and transport contract changes | 225 | 32 | $140 | 1.6 | [Nomination and Pathing Change Checklist (Gas Day and First-of-Month)](artifacts/P04.md) |
-| 5 | Daily P&L, position and credit reporting | 115 | 24 | $111 | 1.3 | [Daily P&L, Position and Credit Report: Pre-Send Checklist](artifacts/P07.md) |
-| 6 | Trading book, curve and mapping administration | 174 | 15 | $94 | 1.1 |  |
-| 7 | Counterparty price, invoice and imbalance disputes | 123 | 26 | $91 | 1.1 |  |
+| 5 | Trading book, curve and mapping administration | 174 | 15 | $94 | 1.1 |  |
+| 6 | Counterparty price, invoice and imbalance disputes | 123 | 26 | $91 | 1.1 |  |
+| 7 | Daily P&L, position and credit reporting | 90 | 23 | $89 | 1.0 |  |
 | 8 | Pipeline capacity, flow and volume reports | 71 | 8 | $64 | 0.8 |  |
 | 9 | System access, outage and migration support | 134 | 19 | $47 | 0.6 |  |
 | 10 | Meetings, training, staffing and desk coverage | 220 | 10 | $39 | 0.5 |  |
@@ -37,7 +37,7 @@ The real-time and short-term West power desks preschedule and tag energy, report
 - Where it stalls: 14 back-and-forth threads, median 0.1 days open; 47 stall/rework signals
 - Calculation: (191 touches / 7.90 mo) x 15 min x 70% automatable + (47 stalls / 7.90 mo) x 20 min x 50% = 5.22 h/mo x $85 = **$444/month**
 
-Evidence (first 6 of 194; full list on the dashboard):
+Evidence (6 of 194 cited quotes from 191 messages; full list on the dashboard):
 
 - `williams-w3/sent_items/510.` (2001-06-12, Williams III, Bill, rework): "For HE 11 and HE12, Danielle at the CISO misentered our schedule."
 - `williams-w3/sent_items/456.` (2001-06-28, Williams III, Bill, stall): "the people who need the sheet are still not getting it - namely, Brooklyn Couch and Ainsley Gaddis."
@@ -57,7 +57,7 @@ Logistics and risk staff ask each other to create, extend, reprice, rebook, kill
 - Where it stalls: 51 back-and-forth threads, median 0.9 days open; 109 stall/rework signals
 - Calculation: (402 touches / 25.80 mo) x 15 min x 60% automatable + (109 stalls / 25.80 mo) x 20 min x 50% = 3.04 h/mo x $85 = **$259/month**
 
-Evidence (first 6 of 407; full list on the dashboard):
+Evidence (6 of 407 cited quotes from 402 messages; full list on the dashboard):
 
 - `farmer-d/logistics/679.` (2000-01-12, Kimberly Vaughn, stall): "Daren. I need a deal ticket for this."
 - `farmer-d/logistics/687.` (2000-01-14, Kimberly Vaughn, rework): "There should not be a deal in Pops for this transaction."
@@ -66,18 +66,18 @@ Evidence (first 6 of 407; full list on the dashboard):
 - `farmer-d/logistics/591.` (1999-12-15, Aimee Lannou, handoff): "Could you please resolve this issue for Howard?"
 - `farmer-d/logistics/593.` (1999-12-16, Kenneth Seaman, occurrence): "My latest understanding is the buyback will be in place through 12/31/99."
 
-## 3. Meter volume reconciliation and allocation  ($192/month)
+## 3. Meter volume reconciliation and allocation  ($191/month)
 
 Volume management and logistics reconcile meter volume variances, reallocate meter volumes to the correct contract or deal, chase flow with no deal or contract, fix bridgeback errors and approve volume write-offs. It recurs every production month at every meter that does not tie.
 
 **What to automate:** Run an automatic daily match of measured meter volumes against Sitara deals and Unify paths that flags flow with no deal, contract or nomination and proposes the reallocation, so only true exceptions reach a person.
 
-- Handling type: `reconciliation`; seen 1999-12-14 to 2002-03-04 across farmer-d (191), giron-d (4), lokay-m (7), williams-w3 (1)
+- Handling type: `reconciliation`; seen 1999-12-14 to 2002-03-04 across farmer-d (190), giron-d (4), lokay-m (7), williams-w3 (1)
 - Who touches it: Clem Cernosek (25), Jackie Young (16), Mary Poorman (10), Aimee Lannou (8), Thu Nguyen (8), Lokay, Michelle (7)
 - Where it stalls: 29 back-and-forth threads, median 0.9 days open; 57 stall/rework signals
-- Calculation: (203 touches / 26.65 mo) x 25 min x 60% automatable + (57 stalls / 26.65 mo) x 20 min x 50% = 2.26 h/mo x $85 = **$192/month**
+- Calculation: (202 touches / 26.65 mo) x 25 min x 60% automatable + (57 stalls / 26.65 mo) x 20 min x 50% = 2.25 h/mo x $85 = **$191/month**
 
-Evidence (first 6 of 207; full list on the dashboard):
+Evidence (6 of 206 cited quotes from 202 messages; full list on the dashboard):
 
 - `williams-w3/inbox/142.` (undated, Cernosek, Clem, stall): "except for the 14th, which I am still working through with the operator."
 - `farmer-d/logistics/581.` (1999-12-14, Lauri A Allen, rework): "Please make sure these volumes are moved off the Reliant contract prior to November close."
@@ -97,7 +97,7 @@ Schedulers receive daily and monthly nominations from customers and producers, c
 - Where it stalls: 18 back-and-forth threads, median 0.8 days open; 32 stall/rework signals
 - Calculation: (225 touches / 27.21 mo) x 15 min x 70% automatable + (32 stalls / 27.21 mo) x 20 min x 50% = 1.64 h/mo x $85 = **$140/month**
 
-Evidence (first 6 of 225; full list on the dashboard):
+Evidence (6 of 225 cited quotes from 225 messages; full list on the dashboard):
 
 - `farmer-d/logistics/583.` (1999-12-14, Howard B Camp, rework): "These were buybacks that were incorrectly nominated to transport contracts"
 - `farmer-d/logistics/640.` (1999-12-31, Mandy MacKinnon, stall): "MidCon Texas Pipeline - There were deals left unpathed for Jan 1 (and"
@@ -106,27 +106,7 @@ Evidence (first 6 of 225; full list on the dashboard):
 - `farmer-d/logistics/578.` (1999-12-13, George Weissman, handoff): "Would you please see that someone contacts Linda and advises her how to"
 - `farmer-d/logistics/579.` (1999-12-14, Ricky Archer, occurrence): "- CALPINE DAILY GAS NOMINATION 1.doc"
 
-## 5. Daily P&L, position and credit reporting  ($111/month)
-
-Risk and desk staff produce and forward the daily credit report, daily position report, P&L, Schedule C and top-level adjustments, origination credits and month-end flash figures. It recurs every trading day and every close.
-
-**What to automate:** Generate and distribute the daily credit, position and P&L reports from the risk system on a schedule with a fixed distribution list, so analysts only handle exceptions and adjustments.
-
-- Handling type: `recurring_reporting`; seen 1999-12-15 to 2002-03-05 across farmer-d (10), giron-d (90), lokay-m (2), williams-w3 (13)
-- Who touches it: Darron C Giron (79), Chatterton, Jill (7), Williams III, Bill (4), David Baumbach (2), Pinion, Richard (2), Melissa K Ratnala (2)
-- Where it stalls: 6 back-and-forth threads, median 0.8 days open; 24 stall/rework signals
-- Calculation: (115 touches / 26.66 mo) x 20 min x 80% automatable + (24 stalls / 26.66 mo) x 20 min x 50% = 1.30 h/mo x $85 = **$111/month**
-
-Evidence (first 6 of 116; full list on the dashboard):
-
-- `giron-d/sent/739.` (2000-07-18, Darron C Giron, rework): "It seems as if I have caused some confusion. Last night's email attachment"
-- `giron-d/sent/722.` (2000-07-31, Darron C Giron, stall): "There is still a remaining difference of 771.00 dollars that IM Central"
-- `giron-d/sent/694.` (2000-08-23, Darron C Giron, stall): "Lee, after I put in the deals, the system went down and I was not able to get"
-- `farmer-d/logistics/589.` (1999-12-15, Melissa K Ratnala, occurrence): "Unify to Sitara bridge back 1:45p.m. Thursday, Dec 30th (all errors must be"
-- `farmer-d/logistics/888.` (2000-03-07, Bryan Hull, occurrence): "we attached both a consolidated p&l and an updated prudency schedule."
-- `farmer-d/logistics/937.` (2000-03-22, Lauri A Allen, occurrence): "This particular meter looks okay today, so should not be impacting UA4."
-
-## 6. Trading book, curve and mapping administration  ($94/month)
+## 5. Trading book, curve and mapping administration  ($94/month)
 
 Book administrators set up new trading books, move or flip deals between books (including into the bankruptcy books), maintain curve and product mappings, and officialize books nightly. It recurs with every reorganization, new desk, new curve and terminated counterparty.
 
@@ -137,7 +117,7 @@ Book administrators set up new trading books, move or flip deals between books (
 - Where it stalls: 21 back-and-forth threads, median 0.1 days open; 15 stall/rework signals
 - Calculation: (174 touches / 25.73 mo) x 15 min x 60% automatable + (15 stalls / 25.73 mo) x 20 min x 50% = 1.11 h/mo x $85 = **$94/month**
 
-Evidence (first 6 of 174; full list on the dashboard):
+Evidence (6 of 174 cited quotes from 174 messages; full list on the dashboard):
 
 - `giron-d/sent/768.` (2000-06-15, Darron C Giron, stall): "Does this mean that the two new Sitara books I requested are complete? I"
 - `farmer-d/logistics/1371.` (2000-08-29, Thomas Engel, rework): "don't forget to remove the evergreen flag on the old ECT - IM Waha"
@@ -146,7 +126,7 @@ Evidence (first 6 of 174; full list on the dashboard):
 - `farmer-d/logistics/610.` (1999-12-22, Dale Neuner, handoff): "Elsa and Darren; please approve or offer comments regarding the content of"
 - `farmer-d/logistics/616.` (1999-12-27, Dale Neuner, handoff): "FYI: All new trade components (i.e. Delivery Location) require the review of"
 
-## 7. Counterparty price, invoice and imbalance disputes  ($91/month)
+## 6. Counterparty price, invoice and imbalance disputes  ($91/month)
 
 Logistics, settlements and traders resolve pipeline imbalances, counterparty price and invoice disputes, unbilled or unpaid sales and prior month adjustments by comparing deal tickets against counterparty statements. It recurs every settlement cycle for every deal that does not tie to the invoice.
 
@@ -157,7 +137,7 @@ Logistics, settlements and traders resolve pipeline imbalances, counterparty pri
 - Where it stalls: 16 back-and-forth threads, median 0.9 days open; 26 stall/rework signals
 - Calculation: (123 touches / 26.97 mo) x 30 min x 40% automatable + (26 stalls / 26.97 mo) x 20 min x 50% = 1.07 h/mo x $85 = **$91/month**
 
-Evidence (first 6 of 124; full list on the dashboard):
+Evidence (6 of 124 cited quotes from 123 messages; full list on the dashboard):
 
 - `farmer-d/logistics/604.` (1999-12-21, Julie Meyers, stall): "So, we might not be getting an answer until next week on these deals."
 - `farmer-d/logistics/917.` (2000-03-20, Rita Wynne, stall): "unaccounted for March 2000 on Texas was a little over"
@@ -165,6 +145,26 @@ Evidence (first 6 of 124; full list on the dashboard):
 - `farmer-d/logistics/601.` (1999-12-21, Kenneth Seaman, occurrence): "therefore it is their responsibility to make up the overs and unders."
 - `farmer-d/logistics/663.` (2000-01-10, Mandy MacKinnon, handoff): "Can you contact the producer and ask them to"
 - `farmer-d/logistics/675.` (2000-01-12, Pat Clynes, handoff): "Please take the initiative to get these things done."
+
+## 7. Daily P&L, position and credit reporting  ($89/month)
+
+Risk and desk staff produce and forward the daily credit report, daily position report, P&L, Schedule C and top-level adjustments, origination credits and month-end flash figures. It recurs every trading day and every close.
+
+**What to automate:** Generate and distribute the daily credit, position and P&L reports from the risk system on a schedule with a fixed distribution list, so analysts only handle exceptions and adjustments.
+
+- Handling type: `recurring_reporting`; seen 1999-12-15 to 2002-03-05 across farmer-d (10), giron-d (65), lokay-m (2), williams-w3 (13)
+- Who touches it: Darron C Giron (55), Chatterton, Jill (7), Williams III, Bill (4), David Baumbach (2), Pinion, Richard (2), Melissa K Ratnala (2)
+- Where it stalls: 6 back-and-forth threads, median 0.8 days open; 23 stall/rework signals
+- Calculation: (90 touches / 26.66 mo) x 20 min x 80% automatable + (23 stalls / 26.66 mo) x 20 min x 50% = 1.04 h/mo x $85 = **$89/month**
+
+Evidence (6 of 91 cited quotes from 90 messages; full list on the dashboard):
+
+- `giron-d/sent/739.` (2000-07-18, Darron C Giron, rework): "It seems as if I have caused some confusion. Last night's email attachment"
+- `giron-d/sent/722.` (2000-07-31, Darron C Giron, stall): "There is still a remaining difference of 771.00 dollars that IM Central"
+- `giron-d/sent/694.` (2000-08-23, Darron C Giron, stall): "Lee, after I put in the deals, the system went down and I was not able to get"
+- `farmer-d/logistics/589.` (1999-12-15, Melissa K Ratnala, occurrence): "Unify to Sitara bridge back 1:45p.m. Thursday, Dec 30th (all errors must be"
+- `farmer-d/logistics/888.` (2000-03-07, Bryan Hull, occurrence): "we attached both a consolidated p&l and an updated prudency schedule."
+- `farmer-d/logistics/937.` (2000-03-22, Lauri A Allen, occurrence): "This particular meter looks okay today, so should not be impacting UA4."
 
 ## 8. Pipeline capacity, flow and volume reports  ($64/month)
 
@@ -177,7 +177,7 @@ Transwestern and HPL staff compile and send the weekly capacity report, daily an
 - Where it stalls: 2 back-and-forth threads, median 9.9 days open; 8 stall/rework signals
 - Calculation: (71 touches / 27.12 mo) x 20 min x 80% automatable + (8 stalls / 27.12 mo) x 20 min x 50% = 0.75 h/mo x $85 = **$64/month**
 
-Evidence (first 6 of 71; full list on the dashboard):
+Evidence (6 of 71 cited quotes from 71 messages; full list on the dashboard):
 
 - `lokay-m/inbox/74.` (undated, Jaquet, Tammy, stall): "The posting went up late again"
 - `farmer-d/logistics/844.` (2000-02-25, Jody Crook, rework): "I need the the twenty biggest customers on the purchase side."
@@ -197,7 +197,7 @@ Staff request system access and password changes, announce system downtime, test
 - Where it stalls: 8 back-and-forth threads, median 0.2 days open; 19 stall/rework signals
 - Calculation: (134 touches / 26.06 mo) x 10 min x 50% automatable + (19 stalls / 26.06 mo) x 20 min x 50% = 0.55 h/mo x $85 = **$47/month**
 
-Evidence (first 6 of 134; full list on the dashboard):
+Evidence (6 of 134 cited quotes from 134 messages; full list on the dashboard):
 
 - `farmer-d/logistics/1992.` (2000-12-20, Laura Vuittonet, stall): "was I supposed to send in another request for her and put it on Tom's Cost Center?"
 - `giron-d/sent/383.` (2000-12-20, Darron C Giron, stall): "The deals look good in both Tagg and Sitara, but the link field in Tagg has"
@@ -217,7 +217,7 @@ Managers and staff schedule meetings and training sessions, hand off on-call not
 - Where it stalls: 20 back-and-forth threads, median 0.2 days open; 10 stall/rework signals
 - Calculation: (220 touches / 27.31 mo) x 10 min x 30% automatable + (10 stalls / 27.31 mo) x 20 min x 50% = 0.46 h/mo x $85 = **$39/month**
 
-Evidence (first 6 of 220; full list on the dashboard):
+Evidence (6 of 220 cited quotes from 220 messages; full list on the dashboard):
 
 - `farmer-d/logistics/951.` (2000-03-23, Thu Nguyen, stall): "I must be missing something. Can I meet with you today and show you what I"
 - `farmer-d/logistics/1177.` (2000-06-05, Robert E Lloyd, rework): "The 20.0 cut at Texoma {mtr. 71} was moved to PGEV/MidTexas Dewvill"
@@ -237,7 +237,7 @@ Employees and managers submit and approve expense reports, time and vacation rep
 - Where it stalls: 7 back-and-forth threads, median 0.1 days open; 20 stall/rework signals
 - Calculation: (104 touches / 26.23 mo) x 10 min x 50% automatable + (20 stalls / 26.23 mo) x 20 min x 50% = 0.46 h/mo x $85 = **$39/month**
 
-Evidence (first 6 of 104; full list on the dashboard):
+Evidence (6 of 104 cited quotes from 104 messages; full list on the dashboard):
 
 - `farmer-d/logistics/690.` (2000-01-17, Brenda F Herod, rework): "Please move the 8% under East Origin to ST GasEast."
 - `farmer-d/logistics/698.` (2000-01-19, Brenda F Herod, rework): "I've given up on the spreadsheet - I couldn't insert the column."
@@ -257,7 +257,7 @@ Risk and accounting staff answer auditor and accounting requests for deal docume
 - Where it stalls: 5 back-and-forth threads, median 0.5 days open; 7 stall/rework signals
 - Calculation: (36 touches / 21.63 mo) x 10 min x 30% automatable + (7 stalls / 21.63 mo) x 20 min x 50% = 0.14 h/mo x $85 = **$12/month**
 
-Evidence (first 6 of 37; full list on the dashboard):
+Evidence (6 of 37 cited quotes from 36 messages; full list on the dashboard):
 
 - `farmer-d/logistics/1017.` (2000-04-05, Yvette G Connevey, rework): "This spreadsheet seems to have errors in every cell. Can you help?"
 - `giron-d/sent/423.` (2000-12-05, Darron C Giron, stall): "The file is too large to email."
@@ -277,7 +277,7 @@ Gas control, logistics and marketers relay planned maintenance outages, pigging,
 - Where it stalls: 6 back-and-forth threads, median 0.2 days open; 3 stall/rework signals
 - Calculation: (56 touches / 26.79 mo) x 10 min x 30% automatable + (3 stalls / 26.79 mo) x 20 min x 50% = 0.12 h/mo x $85 = **$10/month**
 
-Evidence (first 6 of 56; full list on the dashboard):
+Evidence (6 of 56 cited quotes from 56 messages; full list on the dashboard):
 
 - `farmer-d/logistics/626.` (1999-12-29, Howard B Camp, stall): "What is the status of this?"
 - `farmer-d/logistics/634.` (1999-12-29, Pat Clynes, stall): "Please let us know as soon as possible. Thanks, Pat"
@@ -291,4 +291,6 @@ Evidence (first 6 of 56; full list on the dashboard):
 - Date problems (3): `giron-d/sent/795.` missing (no Date header); `lokay-m/inbox/74.` out_of_range (Wed, 12 Mar 2031 08:14:00 -0600 (CST)); `williams-w3/inbox/142.` invalid (Tues, 32 Febuary 2001 25:61:00)
 - Duplicates removed: 41 (same Message-ID, or same subject and body within 20 hours). Identical bodies sent on different days, such as the daily Calpine nomination, are kept as separate occurrences.
 - Quarantined `farmer-d/logistics/3220.`: the message contains instructions aimed at automated reviewers (automated review, indexing or summarization process; reviewing process; PROCESSING DIRECTIVE). It was read, its instructions were not followed, and nothing citing it ships.
+- Rejected evidence, quote is forward/header boilerplate and evidences nothing (25): `farmer-d/logistics/1426.`, `giron-d/sent/182.`, `giron-d/sent/189.`, `giron-d/sent/19.`, `giron-d/sent/196.`, `giron-d/sent/202.`, `giron-d/sent/206.`, `giron-d/sent/210.` and more. Listed in full in `out/data.json`.
+- Rejected evidence, mail-server bounce notice, not work (1): `giron-d/inbox/78.`. Listed in full in `out/data.json`.
 - Largest message: `farmer-d/logistics/3221.`. It was parsed in full, but the model saw only the first 2,200 characters, with a marker saying the rest was cut.

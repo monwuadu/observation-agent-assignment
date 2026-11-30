@@ -271,3 +271,44 @@ def test_artifact_cannot_cite_quarantined_message():
             '- [farmer-d/logistics/2036.] "Print, sign, and return the original to Clem Cernosek"\n')
     _, errs = validate_artifact_text(text)
     assert any("quarantined" in e for e in errs)
+
+
+# ---------------------------------------------------------------- evidence quality
+def test_boilerplate_quotes_rejected_but_content_kept():
+    from obs.evidence import is_boilerplate_quote
+    for q in ("Forwarded by Darron C Giron/HOU/ECT on",
+              "---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/05/2001 08:12 AM ---------------------------",
+              "-----Original Message-----",
+              'To: "\'Silver Breaux HPL\'" <SBreaux@enron.com>',
+              "Sent: Monday, October 01, 2001 9:14 AM"):
+        assert is_boilerplate_quote(q), q
+    for q in ("Subject: Credit Report--4/4/01",                      # a subject line carries content
+              "Here is the daily credit report. Forwarded by request of Bob.",
+              "To: everyone on the desk, please send nominations by 10am",  # prose, not an address header
+              "Please forward the Calpine nomination to the pipeline."):
+        assert not is_boilerplate_quote(q), q
+
+
+def test_bounce_detection():
+    from obs.evidence import is_bounce
+    assert is_bounce({"subject": "Undeliverable: Active Financial Deals", "from": "a@enron.com"})
+    assert is_bounce({"subject": "Delivery Status Notification (Failure)", "from": "x@y.com"})
+    assert is_bounce({"subject": "Re: deal", "from": "postmaster@enron.com"})
+    assert not is_bounce({"subject": "Re: undeliverable gas at meter 1234", "from": "a@enron.com"})
+    assert not is_bounce({"subject": "Daily Nomination", "from": "a@enron.com"})
+
+
+def test_real_run_rejects_exactly_the_known_cases():
+    """Against the committed run: the 24 Giron forward banners, one bare To: line, one bounce."""
+    import json as _json
+    from obs.evidence import rejection_reason
+    msgs = {}
+    for line in (config.WORK / "messages.jsonl").open(encoding="utf-8"):
+        m = _json.loads(line)
+        msgs[m["id"]] = m
+    obs = [_json.loads(l) for l in (config.WORK / "observations.jsonl").open(encoding="utf-8")]
+    hits = [(o["msg"], rejection_reason(o["quote"], msgs[o["msg"]])) for o in obs]
+    hits = [h for h in hits if h[1]]
+    assert len(hits) == 26
+    assert sum(1 for _, why in hits if "bounce" in why) == 1
+    assert ("giron-d/inbox/78.", "mail-server bounce notice, not work") in hits

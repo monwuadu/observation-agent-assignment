@@ -7,11 +7,11 @@
   "automation": "Run an automatic daily match of measured meter volumes against Sitara deals and Unify paths that flags flow with no deal, contract or nomination and proposes the reallocation, so only true exceptions reach a person."
  },
  "numbers": {
-  "touches": 203,
+  "touches": 202,
   "stalls": 57,
-  "monthly_touches": 7.62,
-  "hours_month": 2.26,
-  "usd_month": 192.14
+  "monthly_touches": 7.58,
+  "hours_month": 2.25,
+  "usd_month": 191.35
  },
  "senders": [
   {
@@ -204,5 +204,5 @@
    "from": "Lauri A Allen"
   }
  ],
- "job_hash": "e403ac0b4df5"
+ "job_hash": "e9de478a2782"
 }

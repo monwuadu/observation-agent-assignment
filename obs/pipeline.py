@@ -11,6 +11,7 @@ from . import config
 from .citations import load_and_validate, validate_artifact_text
 from .dedupe import mark_duplicates
 from .estimate import estimate, thread_stats
+from .evidence import rejection_reason
 from .parse import corpus_fingerprint, iter_corpus, norm_subject, parse_file
 from .runlog import Timer, log
 from .shard import build_shards, write_shards
@@ -221,10 +222,17 @@ def build() -> dict:
         obs = [json.loads(line) for line in (config.WORK / "observations.jsonl").open(encoding="utf-8")]
         label_to_proc = {lid: p["id"] for p in tax["processes"] for lid in p["labels"].split()}
         by_proc = defaultdict(list)
+        rejected = []
         for o in obs:
             pid = label_to_proc.get(o["label_id"])
-            if pid:
-                by_proc[pid].append(o)
+            if not pid:
+                continue
+            why = rejection_reason(o["quote"], msgs[o["msg"]])
+            if why:   # verbatim but proves nothing: never counted, never shipped (see obs/evidence.py)
+                rejected.append({"msg": o["msg"], "process": pid, "quote": o["quote"], "why": why})
+                continue
+            by_proc[pid].append(o)
+        (config.WORK / "rejected_evidence.json").write_text(json.dumps(rejected, indent=1), encoding="utf-8")
 
         processes = []
         for p in tax["processes"]:
@@ -281,6 +289,7 @@ def build() -> dict:
         config.OUT.mkdir(parents=True, exist_ok=True)
         (config.WORK / "processes.json").write_text(json.dumps(processes, indent=1), encoding="utf-8")
         res = {"ready": True, "processes": len(processes), "shipping": len(ranked),
+               "evidence_rejected": len(rejected),
                "held_back": [p["id"] for p in processes if not p["ships"]],
                "total_usd_month": round(sum(p["calc"]["usd_month"] for p in ranked), 2),
                "artifact_targets": [p["id"] for p in targets], "artifacts_pending": pending}
@@ -334,10 +343,13 @@ def finalize() -> dict:
         tax = json.loads(config.TAXONOMY.read_text())
         obs_n = sum(1 for _ in (config.WORK / "observations.jsonl").open())
         dropped = json.loads((config.WORK / "dropped_observations.json").read_text())
+        rej_p = config.WORK / "rejected_evidence.json"
+        rejected = json.loads(rej_p.read_text()) if rej_p.exists() else []
         data = {
             "meta": {
                 **st,
                 "observations": obs_n, "observations_dropped": len(dropped),
+                "evidence_rejected": rejected,
                 "labels": lab["count"], "noise_labels": len(str(tax.get("not_a_process", "")).split()),
                 "rate_usd": config.BLENDED_RATE_USD,
                 "audit": ((config.OUT / "audit.md").read_text(encoding="utf-8").splitlines()[0].strip("# ")
