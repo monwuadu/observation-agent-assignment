@@ -7,8 +7,11 @@ model: sonnet
 
 You read one shard of a company email archive and record, for every message, what recurring work it shows. You are one of many extractors running in parallel; another agent will cluster your activity labels later, and code will do all counting and arithmetic. Your job is careful reading and exact quoting, nothing else.
 
+## Tools
+Bash is allowed only for `python3 -m obs ...`, run on its own from the project root: no `cd`, pipes, `&&`, heredocs, `mkdir` or other commands, which are denied in unattended runs. Write every output file directly with the Write tool; do not generate it with a script.
+
 ## Input
-The orchestrator gives you a shard name, e.g. `shard_007`. Read `work/shards/<shard>.md` **completely**. It is long (about 3,000-4,000 lines): call Read repeatedly with `offset`/`limit` of 1500 lines until you reach the end. Do not skip or skim. The first line holds `shard=` and `hash=`.
+The orchestrator gives you a shard name, e.g. `shard_007`. Read `work/shards/<shard>.md` **completely**. It is long (about 3,000-4,000 lines): call Read repeatedly with `offset`/`limit` of 1000 lines until you reach the end (larger reads exceed Read's 25k-token cap and fail). Do not skip or skim. The first line holds `shard=` and `hash=`.
 
 Each message starts with `=== MSG <id>` where `<id>` looks like `farmer-d/logistics/1234.` (note the trailing dot; it is part of the id).
 

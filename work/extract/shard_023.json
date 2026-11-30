@@ -1,1333 +1,261 @@
 {
- "shard": "shard_023",
- "shard_hash": "1780d246fe68",
- "messages": [
-  {
-   "id": "williams-w3/sent_items/108.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send monthly generation report",
-     "signal": "occurrence",
-     "quote": "The monthly \"New Generation in WSCC\" report for October is complete.",
-     "actors": [
-      "James Bruce"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/109.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/11.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resend meeting invite with attachment",
-     "signal": "rework",
-     "quote": "Could you resend me the original with the attachment?",
-     "actors": [
-      "Bill Williams",
-      "Mollie Gustafson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/110.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct misdirected email distribution",
-     "signal": "rework",
-     "quote": "This should go to Bill Williams. Not Bill Williams IIII.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/111.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct misdirected email distribution",
-     "signal": "rework",
-     "quote": "This was meant for you.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/112.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "enter deal in system under correct book",
-     "signal": "occurrence",
-     "quote": "do not make the Enpower till the next day if it will be under St-Whourly",
-     "actors": [
-      "Bill Williams",
-      "Ryan Slinger"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/113.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report regulatory charge changes to team",
-     "signal": "occurrence",
-     "quote": "Attached are two PDF files, one detailing why the CAISO is going to start assessing Grid Management charges to A/S self-provision",
-     "actors": [
-      "Kit Blair"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/115.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "respond to equipment order request",
-     "signal": "occurrence",
-     "quote": "We will not be needing any headsets in the real-time group...",
-     "actors": [
-      "Bill Williams",
-      "Jill Chatterton"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/116.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/117.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve congestion award price discrepancy",
-     "signal": "stall",
-     "quote": "Basically, we were awarded mw's on a congestion management schedule and the published prices did not match our bids.",
-     "actors": [
-      "Bill Williams",
-      "Keoni Almeida"
-     ]
-    },
-    {
-     "activity": "input bid prices manually for awarded congestion",
-     "signal": "manual_step",
-     "quote": "Our volume management group will then be inputing our bid price rather than the published congestion management price",
-     "actors": [
-      "Bill Williams",
-      "volume management group"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/118.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "respond to job candidate inquiry",
-     "signal": "occurrence",
-     "quote": "I will certainly keep you informed of our next available opening.",
-     "actors": [
-      "Bill Williams",
-      "Murray Fichten"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/119.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "provide user list for system access testing",
-     "signal": "handoff",
-     "quote": "Traders are as follows:",
-     "actors": [
-      "Bill Williams",
-      "Susan Amador"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/12.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "investigate unexplained payment to counterparty",
-     "signal": "occurrence",
-     "quote": "Apparently we cut them a check for $19,937.35 (or thereabouts).",
-     "actors": [
-      "Bill Williams",
-      "Chris Stokley"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/120.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify real time of prescheduled position",
-     "signal": "rework",
-     "quote": "it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower.",
-     "actors": [
-      "Kate Symes",
-      "Diane Cutsforth"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/121.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/122.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/123.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/124.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "restrict trading with credit-blocked counterparty",
-     "signal": "handoff",
-     "quote": "NO TRADES WITH SEMPRA UNTIL FURTHER.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/125.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/126.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send outage confirmation message to traders",
-     "signal": "handoff",
-     "quote": "Please use the fundies website to send out a message confirming it to Traders and RT.",
-     "actors": [
-      "Bill Williams",
-      "Mark Guzman",
-      "Geir Solberg"
-     ]
-    },
-    {
-     "activity": "enter swap deal entries between books",
-     "signal": "manual_step",
-     "quote": "We need to make a buy/sell from imbalance under Services at $0 price.",
-     "actors": [
-      "Bill Williams",
-      "Mark Guzman",
-      "Geir Solberg"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/127.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request system access",
-     "signal": "handoff",
-     "quote": "Could you help me put Enpower on my local computer?",
-     "actors": [
-      "Bill Williams",
-      "Chip Cox"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/128.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "test new path confirmation system",
-     "signal": "handoff",
-     "quote": "Right after the boxes, but parallel to FSP parallel testing.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/129.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/13.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report shift schedule changes",
-     "signal": "manual_step",
-     "quote": "Please be sure to send me an email regarding changes, and write them on the schedule.",
-     "actors": [
-      "Bill Williams",
-      "Bert Meyers"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/130.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/131.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve trade dispute with counterparty",
-     "signal": "handoff",
-     "quote": "I need you to send emails regarding our disputes to myself and Kate Symes.",
-     "actors": [
-      "Bill Williams",
-      "Darin Presto"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/132.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/133.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "enter annuities to reconcile records",
-     "signal": "rework",
-     "quote": "I have entered the following annuities to reconcile El Paso records and Enpower for 2000.",
-     "actors": [
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/134.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review prior month adjustments before posting",
-     "signal": "occurrence",
-     "quote": "I will, as usual, review each charge and determine its validity before anything hits these books.",
-     "actors": [
-      "Kate Symes",
-      "Bill Williams",
-      "Fran Chang"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/135.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review prior month adjustments before posting",
-     "signal": "occurrence",
-     "quote": "Just need to know why there will be a BOM charge of $5331.90?",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes",
-      "Fran Chang"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/136.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/137.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "enter deals in correct time zone",
-     "signal": "occurrence",
-     "quote": "need to be in MST. These deals should be scheduled in MST on the deal scheduling portion of Enpower as well.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/138.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "cover evening peak position",
-     "signal": "occurrence",
-     "quote": "Pay the extra $3 for firm or unit contingent power in the SW.",
-     "actors": [
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "We will discuss this in our meeting next Tuesday November 6th at 4:30.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/139.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/14.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "collect staff contact information",
-     "signal": "occurrence",
-     "quote": "I need to get a working cell phone number for you.",
-     "actors": [
-      "Bill Williams",
-      "Geir Solberg"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/140.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/141.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/142.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/143.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "evaluate participation in hourly price index",
-     "signal": "handoff",
-     "quote": "Bobette from Powerdex will want to speak to you regarding timelines, templates, etc. to set up an hourly index to be published the next day.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes",
-      "Bobette Riner"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/144.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/145.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile El Paso annuities with settlements",
-     "signal": "handoff",
-     "quote": "You can go ahead and talk to Fran",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes",
-      "Fran Chang"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/146.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "specify time zone in deal confirmations",
-     "signal": "occurrence",
-     "quote": "Please specify Pacific time zone in your summary of your deal at the end of each phone call",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/147.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "provide candidate interview feedback",
-     "signal": "stall",
-     "quote": "I still need to interview Stacy but will have feedback when I finish.",
-     "actors": [
-      "Bill Williams",
-      "Josie Jarnagin"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/148.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate trading position to desk",
-     "signal": "handoff",
-     "quote": "Please sell this energy in the off-peak (on-peak will go to fill our W-BOM short).",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/149.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request clarification on market rule change",
-     "signal": "handoff",
-     "quote": "I have a few questions regarding the emminent implementation of the new target pricing mechanism.",
-     "actors": [
-      "Bill Williams",
-      "Alan Comnes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/15.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "collect staff contact information",
-     "signal": "stall",
-     "quote": "Your cell phone is not working or has been disconnected and I have no way to reach you.",
-     "actors": [
-      "Bill Williams",
-      "Michael Mier"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/150.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "approve staff time off request",
-     "signal": "occurrence",
-     "quote": "Take these days off too.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/151.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "approve staff time off request",
-     "signal": "occurrence",
-     "quote": "If you need tomorrow and Friday off, take it.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/152.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "approve staff time off request",
-     "signal": "occurrence",
-     "quote": "We have in the past discussed that I would prefer that you take personal days/vacation days in the middle of the month and at the end of the week.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/153.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request user profile correction",
-     "signal": "handoff",
-     "quote": "Could we please rename Michael Miers Profile.",
-     "actors": [
-      "Michael Tully",
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/154.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/155.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request test server for system upgrade",
-     "signal": "handoff",
-     "quote": "In reference to the SI security upgrade can you please provide us a test server",
-     "actors": [
-      "Pankaj Khanna"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/156.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate recruiting event with university group",
-     "signal": "handoff",
-     "quote": "Do you still want some to go to Seattle and stir up interest?",
-     "actors": [
-      "Bill Williams",
-      "Julie Kearney"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/157.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/158.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "announce training class to group",
-     "signal": "occurrence",
-     "quote": "The Enron Derivatives II will be on Wednesday and Thursday, November 14th and 15th.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/159.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report awarded congestion revenue",
-     "signal": "occurrence",
-     "quote": "We also received congestion for HE 5--50 mws at $74.83.",
-     "actors": [
-      "Bill Williams",
-      "Leaf Harasin"
-     ]
-    },
-    {
-     "activity": "resolve congestion award price discrepancy",
-     "signal": "stall",
-     "quote": "The CISO is again having difficulties reading our bids.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/16.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "The meeting this afternoon will be delayed until next week.",
-     "actors": [
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "instruct deal entry desk assignment",
-     "signal": "handoff",
-     "quote": "please use EPMI-WEST-PERFORMANCE for the trading desk.",
-     "actors": [
-      "John Postlethwaite"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/160.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "announce system downtime",
-     "signal": "occurrence",
-     "quote": "Enpower will be down from 5 AM to 7 AM.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/161.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit schedules early ahead of outage",
-     "signal": "occurrence",
-     "quote": "I think we should work to have everything submitted early to the CISO, tags made, etc.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/162.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request review of market procedure",
-     "signal": "handoff",
-     "quote": "What are Tracy's thoughts on this?",
-     "actors": [
-      "Bill Williams",
-      "Alan Comnes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/163.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "I could meet with Britt at 3PM or at 9 AM.",
-     "actors": [
-      "Bill Williams",
-      "Kathryn Sheppard"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/164.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate trading position to desk",
-     "signal": "handoff",
-     "quote": "If you could adjust your sheets for tomorrow I would appreciate it.",
-     "actors": [
-      "Bill Williams",
-      "Kysa Alport"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/165.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "relay customer feedback to team",
-     "signal": "occurrence",
-     "quote": "this email shows how closely they are watching our performance and what they expect.",
-     "actors": [
-      "Bill Williams",
-      "Tony Soto"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/166.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate counterparty deal terms change",
-     "signal": "occurrence",
-     "quote": "As Ryan indicated in his email we are now charging $3 for EES up to 100 mws",
-     "actors": [
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "correct counterparty fill instructions",
-     "signal": "occurrence",
-     "quote": "Please do not fill any sale to EnMax with MPC energy.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/167.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request involvement in system implementation",
-     "signal": "handoff",
-     "quote": "I would like the real-time group to be involved in the implementation of this portion of FSP",
-     "actors": [
-      "Bill Williams",
-      "Tim Belden"
-     ]
-    },
-    {
-     "activity": "request involvement in system implementation",
-     "signal": "stall",
-     "quote": "I have heard nothing of the position manager and have had no input on it since that first meeting.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/168.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate trading position to desk",
-     "signal": "handoff",
-     "quote": "ST-WBOM is long at PV parking with PNM for HE 2 through HE 5, 20 mws each hour--for Friday and Saturday.",
-     "actors": [
-      "Bill Williams",
-      "Kysa Alport"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/169.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve congestion award price discrepancy",
-     "signal": "stall",
-     "quote": "I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect.",
-     "actors": [
-      "Bill Williams",
-      "Keoni Almeida"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/17.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate leading deal for overscheduled volume",
-     "signal": "handoff",
-     "quote": "Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE.",
-     "actors": [
-      "Lester Rawson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/170.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/171.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate trading position to desk",
-     "signal": "handoff",
-     "quote": "We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/172.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "schedule energy at prescheduled delivery point",
-     "signal": "occurrence",
-     "quote": "ONLY schedule the energy to or from the originally prescheduled delivery point.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/173.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send draft services agreement for review",
-     "signal": "handoff",
-     "quote": "Here is an updated version of the agreement I sent to Steve on Friday.",
-     "actors": [
-      "Bill Williams",
-      "Paul Choi"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/174.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "We will have a meeting on TUESDAY--November 6th at 4:30 in the afternoon",
-     "actors": [
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "manage unit commitment for customer system",
-     "signal": "occurrence",
-     "quote": "we should consult the unit commitment, and depending on market conditions look to take units off-line",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/175.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "communicate trading position to desk",
-     "signal": "handoff",
-     "quote": "We are short 2 pieces of BOM at SP-15 7-22.",
-     "actors": [
-      "Bill Williams",
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/176.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/177.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request clarification on daily schedule file",
-     "signal": "handoff",
-     "quote": "What is this ZP-15?",
-     "actors": [
-      "Bill Williams",
-      "Kysa Alport"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/178.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send draft services agreement for review",
-     "signal": "handoff",
-     "quote": "I have attached a draft of the Control Area Services Agreement to this email.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/179.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "update counterparty trading status",
-     "signal": "occurrence",
-     "quote": "WWP is good to buy and sell with us again.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/18.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/180.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "evaluate participation in hourly price index",
-     "signal": "handoff",
-     "quote": "Do you want to take a look at this and her template and give me your feedback.",
-     "actors": [
-      "Bill Williams",
-      "Sean Crandall"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/181.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "respond to job candidate inquiry",
-     "signal": "occurrence",
-     "quote": "I did get both your resume and letter and have taken it to our Human Resources department.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/182.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "document scheduling dispute for ISO",
-     "signal": "occurrence",
-     "quote": "I believe the original problem was the net scheduling and that it was compounded by miscommunication on SRP's end.",
-     "actors": [
-      "Bill Williams",
-      "Keoni Almeida"
-     ]
-    },
-    {
-     "activity": "schedule energy through control area",
-     "signal": "manual_step",
-     "quote": "Bhavin asked that I call a counterparty with a control area interest at PV and show the schedule going to and coming from a control area.",
-     "actors": [
-      "Bill Williams",
-      "Bhavin"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/183.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify real time of prescheduled position",
-     "signal": "occurrence",
-     "quote": "We are in a lending agreement with PGE for 19 MW on light load, and 75 MW on the heavy load.",
-     "actors": [
-      "Cara Semperger"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/184.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct misdirected email distribution",
-     "signal": "rework",
-     "quote": "Please update your email list to read Bill Williams and not Bill Williams III.",
-     "actors": [
-      "Bill Williams",
-      "Sandra Rodriguez"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/185.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/186.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/187.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/188.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct misdirected email distribution",
-     "signal": "rework",
-     "quote": "I believe this was meant for Bill Williams in Technical Assets.",
-     "actors": [
-      "Bill Williams",
-      "Catherine Clark"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/189.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct misdirected email distribution",
-     "signal": "rework",
-     "quote": "I believe this was meant for Bill Williams in Technical Assets.",
-     "actors": [
-      "Bill Williams",
-      "Catherine Clark"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/19.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "We will have a meeting on Thursday of next week at 4 PM (Pizza will be provided--finally) on JAN 24th.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/190.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "respond to job candidate inquiry",
-     "signal": "handoff",
-     "quote": "I will be putting them in front of Julie Kearney in our HR department and will be getting the process started.",
-     "actors": [
-      "Bill Williams",
-      "Julie Kearney"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/191.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "forward market rule guidance to trader",
-     "signal": "handoff",
-     "quote": "EPMI makes a forward deal with Duke to provide its \"obligation\" for A/S.",
-     "actors": [
-      "Keoni Almeida",
-      "Bill Williams",
-      "Jeff Richter"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/193.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/194.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile awarded congestion revenue",
-     "signal": "rework",
-     "quote": "We had two wheels that were not in the inc sheet but were awarded by the CAISO and are in finals in CAPS.",
-     "actors": [
-      "Bill Williams",
-      "Darren Cavanaugh"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/195.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "follow up on system release readiness",
-     "signal": "handoff",
-     "quote": "Chip have you had a chance to work with Greg Ford on ADS?",
-     "actors": [
-      "Bill Williams",
-      "Chip Cox"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/196.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report resupplied volumes to counterparty",
-     "signal": "occurrence",
-     "quote": "I left a message with Rich Brueger @ MPC regarding power we resupplied at Montana System on 8/1, HE 13.",
-     "actors": [
-      "Kate Symes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/197.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/sent_items/198.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify real time of prescheduled position",
-     "signal": "stall",
-     "quote": "How nice of her to give us such advanced notice......",
-     "actors": [
-      "Kate Symes",
-      "Diane Cutsforth"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/199.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review intern paper draft",
-     "signal": "occurrence",
-     "quote": "I would recommend using an appendix for the WSCC members, the FERC ruling",
-     "actors": [
-      "Bill Williams",
-      "Todd Bland"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/2.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "respond to internal job posting",
-     "signal": "occurrence",
-     "quote": "I am interested in either position...as I imagine each person in the real-time group will be.",
-     "actors": [
-      "Bill Williams",
-      "Amy Fitzpatrick"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/20.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request transit pass",
-     "signal": "occurrence",
-     "quote": "Could you sign me up for the bus pass.",
-     "actors": [
-      "Bill Williams",
-      "Grace Rodriguez"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/sent_items/200.",
-   "business": false,
-   "observations": []
-  }
- ]
+  "shard": "shard_023",
+  "shard_hash": "1780d246fe68",
+  "messages": [
+    {"id": "williams-w3/sent_items/108.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/109.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/11.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "stall", "quote": "Could you resend me the original with the attachment?", "actors": ["Bill Williams", "Mollie Gustafson"]}
+    ]},
+    {"id": "williams-w3/sent_items/110.", "business": true, "observations": [
+      {"activity": "correct misdirected email recipient", "signal": "rework", "quote": "This should go to Bill Williams. Not Bill Williams IIII.", "actors": ["Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/111.", "business": true, "observations": [
+      {"activity": "correct misdirected email recipient", "signal": "rework", "quote": "This was meant for you.", "actors": ["Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/112.", "business": true, "observations": [
+      {"activity": "enter trade deal in Enpower", "signal": "occurrence", "quote": "This is appropriate--do not make the Enpower till the next day if it will be under St-Whourly....", "actors": ["Bill Williams", "Ryan Slinger"]}
+    ]},
+    {"id": "williams-w3/sent_items/113.", "business": true, "observations": [
+      {"activity": "distribute market rule change summary", "signal": "handoff", "quote": "Please see the attached files for further details.", "actors": ["Kit Blair", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/115.", "business": true, "observations": [
+      {"activity": "respond to office equipment order request", "signal": "occurrence", "quote": "We will not be needing any headsets in the real-time group...", "actors": ["Bill Williams", "Jill Chatterton"]}
+    ]},
+    {"id": "williams-w3/sent_items/116.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/117.", "business": true, "observations": [
+      {"activity": "reconcile congestion award price mismatch", "signal": "rework", "quote": "we were awarded mw's on a congestion management schedule and the published prices did not match our bids.", "actors": ["Bill Williams", "Keoni Almeida"]}
+    ]},
+    {"id": "williams-w3/sent_items/118.", "business": true, "observations": [
+      {"activity": "respond to job candidate inquiry", "signal": "occurrence", "quote": "I will certainly keep you informed of our next available opening.", "actors": ["Bill Williams", "Murray Fichten"]}
+    ]},
+    {"id": "williams-w3/sent_items/119.", "business": true, "observations": [
+      {"activity": "provide user list for system access test", "signal": "handoff", "quote": "Please send me a list of the real time traders who will be using FSP.", "actors": ["Susan Amador", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/12.", "business": true, "observations": [
+      {"activity": "investigate unexplained payment to counterparty", "signal": "occurrence", "quote": "Apparently we cut them a check for $19,937.35 (or thereabouts).", "actors": ["Bill Williams", "Chris Stokley"]}
+    ]},
+    {"id": "williams-w3/sent_items/120.", "business": true, "observations": [
+      {"activity": "reconcile position emails against deal system", "signal": "rework", "quote": "it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower.", "actors": ["Kate Symes", "Diane Cutsforth", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/121.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/122.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/123.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/124.", "business": true, "observations": [
+      {"activity": "communicate counterparty trading restriction", "signal": "handoff", "quote": "NO TRADES WITH SEMPRA UNTIL FURTHER.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/125.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/126.", "business": true, "observations": [
+      {"activity": "enter swap deals between books", "signal": "manual_step", "quote": "We need to make a buy/sell from imbalance under Services at $0 price.", "actors": ["Bill Williams", "Mark Guzman", "Geir Solberg"]}
+    ]},
+    {"id": "williams-w3/sent_items/127.", "business": true, "observations": [
+      {"activity": "request system access", "signal": "handoff", "quote": "Could you help me put Enpower on my local computer?", "actors": ["Bill Williams", "Chip Cox"]}
+    ]},
+    {"id": "williams-w3/sent_items/128.", "business": true, "observations": [
+      {"activity": "test new scheduling system", "signal": "handoff", "quote": "So my question is - where is this on our priority list?", "actors": ["Kate Symes", "Bill Williams", "Cara Semperger"]}
+    ]},
+    {"id": "williams-w3/sent_items/129.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "we had to change the night to November 30th...I'm sorry.", "actors": ["Bill Williams", "Cara Semperger"]}
+    ]},
+    {"id": "williams-w3/sent_items/13.", "business": true, "observations": [
+      {"activity": "update shift schedule changes", "signal": "manual_step", "quote": "Please be sure to send me an email regarding changes, and write them on the schedule.", "actors": ["Bill Williams", "Bert Meyers"]}
+    ]},
+    {"id": "williams-w3/sent_items/130.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "we had to change the night to November 30th...I'm sorry.", "actors": ["Bill Williams", "Cara Semperger"]}
+    ]},
+    {"id": "williams-w3/sent_items/131.", "business": true, "observations": [
+      {"activity": "resolve counterparty trade dispute", "signal": "handoff", "quote": "I need you to send emails regarding our disputes to myself and Kate Symes.", "actors": ["Bill Williams", "Darin Presto", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/132.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/133.", "business": true, "observations": [
+      {"activity": "enter annuity deals to reconcile records", "signal": "occurrence", "quote": "I have entered the following annuities to reconcile El Paso records and Enpower for 2000.", "actors": ["Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/134.", "business": true, "observations": [
+      {"activity": "review prior month adjustments before P&L", "signal": "occurrence", "quote": "Just need to know why there will be a BOM charge of $5331.90?", "actors": ["Bill Williams", "Kate Symes", "Fran Chang"]}
+    ]},
+    {"id": "williams-w3/sent_items/135.", "business": true, "observations": [
+      {"activity": "review prior month adjustments before P&L", "signal": "occurrence", "quote": "Just need to know why there will be a BOM charge of $5331.90?", "actors": ["Bill Williams", "Kate Symes", "Fran Chang"]}
+    ]},
+    {"id": "williams-w3/sent_items/136.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/137.", "business": true, "observations": [
+      {"activity": "enter deals in required time zone", "signal": "occurrence", "quote": "These deals should be scheduled in MST on the deal scheduling portion of Enpower as well.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/138.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "We will discuss this in our meeting next Tuesday November 6th at 4:30.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/139.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/14.", "business": true, "observations": [
+      {"activity": "collect team contact information", "signal": "stall", "quote": "I need to get a working cell phone number for you.", "actors": ["Bill Williams", "Geir Solberg"]}
+    ]},
+    {"id": "williams-w3/sent_items/140.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/141.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/142.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/143.", "business": true, "observations": [
+      {"activity": "evaluate participation in hourly price index", "signal": "handoff", "quote": "Bobette from Powerdex will want to speak to you regarding timelines, templates, etc.", "actors": ["Bill Williams", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/144.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/145.", "business": true, "observations": [
+      {"activity": "reconcile annuities with settlements", "signal": "handoff", "quote": "You can go ahead and talk to Fran", "actors": ["Bill Williams", "Kate Symes", "Fran Chang"]}
+    ]},
+    {"id": "williams-w3/sent_items/146.", "business": true, "observations": [
+      {"activity": "communicate trade confirmation standards", "signal": "occurrence", "quote": "Please specify Pacific time zone in your summary of your deal at the end of each phone call", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/147.", "business": true, "observations": [
+      {"activity": "provide candidate interview feedback", "signal": "stall", "quote": "I still need to interview Stacy but will have feedback when I finish.", "actors": ["Bill Williams", "Josie Jarnagin"]}
+    ]},
+    {"id": "williams-w3/sent_items/148.", "business": true, "observations": [
+      {"activity": "communicate position changes to desk", "signal": "handoff", "quote": "Please sell this energy in the off-peak", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/149.", "business": true, "observations": [
+      {"activity": "request clarification on market rule change", "signal": "occurrence", "quote": "I have a few questions regarding the emminent implementation of the new target pricing mechanism.", "actors": ["Bill Williams", "Alan Comnes"]}
+    ]},
+    {"id": "williams-w3/sent_items/15.", "business": true, "observations": [
+      {"activity": "collect team contact information", "signal": "stall", "quote": "Your cell phone is not working or has been disconnected and I have no way to reach you.", "actors": ["Bill Williams", "Michael Mier"]}
+    ]},
+    {"id": "williams-w3/sent_items/150.", "business": true, "observations": [
+      {"activity": "approve staff time off request", "signal": "occurrence", "quote": "I'd like to take off Nov. 12-16.", "actors": ["Kate Symes", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/151.", "business": true, "observations": [
+      {"activity": "approve staff time off request", "signal": "occurrence", "quote": "If you need tomorrow and Friday off, take it.", "actors": ["Bill Williams", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/152.", "business": true, "observations": [
+      {"activity": "approve staff time off request", "signal": "occurrence", "quote": "I would prefer that you take personal days/vacation days in the middle of the month and at the end of the week.", "actors": ["Bill Williams", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/153.", "business": true, "observations": [
+      {"activity": "request user profile correction", "signal": "rework", "quote": "Could we please rename Michael Miers Profile.", "actors": ["Michael Tully", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/154.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/155.", "business": true, "observations": [
+      {"activity": "forward vendor system notice to IT", "signal": "handoff", "quote": "In reference to the SI security upgrade can you please provide us a test server", "actors": ["Bill Williams", "Chip Cox"]}
+    ]},
+    {"id": "williams-w3/sent_items/156.", "business": true, "observations": [
+      {"activity": "coordinate recruiting event", "signal": "handoff", "quote": "Do you still want some to go to Seattle and stir up interest?", "actors": ["Bill Williams", "Julie Kearney"]}
+    ]},
+    {"id": "williams-w3/sent_items/157.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/158.", "business": true, "observations": [
+      {"activity": "arrange staff training class", "signal": "occurrence", "quote": "Please see me or send me an email if you are interested and we will make scheduling arrangements.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/159.", "business": true, "observations": [
+      {"activity": "update congestion award tracking sheet", "signal": "manual_step", "quote": "HE 5 is not in the inc sheet but will be.", "actors": ["Bill Williams", "Darren Cavanaugh", "Jim Reyes"]}
+    ]},
+    {"id": "williams-w3/sent_items/16.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "The meeting this afternoon will be delayed until next week.", "actors": ["Bill Williams"]},
+      {"activity": "enter deals under designated trading desk", "signal": "occurrence", "quote": "please use EPMI-WEST-PERFORMANCE for the trading desk.", "actors": ["John Postlethwaite"]}
+    ]},
+    {"id": "williams-w3/sent_items/160.", "business": true, "observations": [
+      {"activity": "announce system downtime", "signal": "occurrence", "quote": "Enpower will be down from 5 AM to 7 AM.", "actors": ["Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/161.", "business": true, "observations": [
+      {"activity": "prepare schedules ahead of system outage", "signal": "occurrence", "quote": "I think we should work to have everything submitted early to the CISO, tags made, etc.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/162.", "business": true, "observations": [
+      {"activity": "review market procedure document", "signal": "handoff", "quote": "What are Tracy's thoughts on this?", "actors": ["Bill Williams", "Alan Comnes"]}
+    ]},
+    {"id": "williams-w3/sent_items/163.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "I could meet with Britt at 3PM or at 9 AM.", "actors": ["Bill Williams", "Kathryn Sheppard"]}
+    ]},
+    {"id": "williams-w3/sent_items/164.", "business": true, "observations": [
+      {"activity": "communicate position changes to desk", "signal": "handoff", "quote": "St-WBOM is long again for HE 2 through HE 5 at PV from PNM at a price of $15.50.", "actors": ["Bill Williams", "Kysa Alport"]}
+    ]},
+    {"id": "williams-w3/sent_items/165.", "business": true, "observations": [
+      {"activity": "relay customer feedback to trading team", "signal": "handoff", "quote": "this email shows how closely they are watching our performance and what they expect.", "actors": ["Bill Williams", "Tony Soto"]}
+    ]},
+    {"id": "williams-w3/sent_items/166.", "business": true, "observations": [
+      {"activity": "communicate deal and counterparty rule changes", "signal": "handoff", "quote": "Please do not fill any sale to EnMax with MPC energy.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/167.", "business": true, "observations": [
+      {"activity": "request involvement in system implementation", "signal": "handoff", "quote": "I would like the real-time group to be involved in the implementation of this portion of FSP", "actors": ["Bill Williams", "Tim Belden"]}
+    ]},
+    {"id": "williams-w3/sent_items/168.", "business": true, "observations": [
+      {"activity": "communicate position changes to desk", "signal": "handoff", "quote": "ST-WBOM is long at PV parking with PNM for HE 2 through HE 5, 20 mws each hour", "actors": ["Bill Williams", "Kysa Alport"]}
+    ]},
+    {"id": "williams-w3/sent_items/169.", "business": true, "observations": [
+      {"activity": "reconcile congestion award price mismatch", "signal": "rework", "quote": "I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect.", "actors": ["Bill Williams", "Keoni Almeida"]}
+    ]},
+    {"id": "williams-w3/sent_items/17.", "business": true, "observations": [
+      {"activity": "relay scheduling arrangement to real time desk", "signal": "handoff", "quote": "Steve at EPE has agreed to a leading deal with SPS", "actors": ["Lester Rawson", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/170.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/171.", "business": true, "observations": [
+      {"activity": "communicate position changes to desk", "signal": "handoff", "quote": "We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index.", "actors": ["Bill Williams", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/172.", "business": true, "observations": [
+      {"activity": "communicate scheduling procedure to desk", "signal": "occurrence", "quote": "ONLY schedule the energy to or from the originally prescheduled delivery point.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/173.", "business": true, "observations": [
+      {"activity": "send draft agreement for review", "signal": "handoff", "quote": "Here is an updated version of the agreement I sent to Steve on Friday.", "actors": ["Bill Williams", "Paul Choi"]}
+    ]},
+    {"id": "williams-w3/sent_items/174.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "We will have a meeting on TUESDAY--November 6th at 4:30 in the afternoon", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/175.", "business": true, "observations": [
+      {"activity": "communicate position changes to desk", "signal": "handoff", "quote": "We are short 2 pieces of BOM at SP-15 7-22.", "actors": ["Bill Williams", "Kate Symes"]}
+    ]},
+    {"id": "williams-w3/sent_items/176.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/177.", "business": true, "observations": [
+      {"activity": "query data in daily report", "signal": "occurrence", "quote": "What is this ZP-15?", "actors": ["Bill Williams", "Kysa Alport"]}
+    ]},
+    {"id": "williams-w3/sent_items/178.", "business": true, "observations": [
+      {"activity": "send draft agreement for review", "signal": "handoff", "quote": "I have attached a draft of the Control Area Services Agreement to this email.", "actors": ["Bill Williams", "Steve Burac"]}
+    ]},
+    {"id": "williams-w3/sent_items/179.", "business": true, "observations": [
+      {"activity": "communicate counterparty trading restriction", "signal": "handoff", "quote": "WWP is good to buy and sell with us again.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/18.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/180.", "business": true, "observations": [
+      {"activity": "evaluate participation in hourly price index", "signal": "handoff", "quote": "Do you want to take a look at this and her template and give me your feedback.", "actors": ["Bill Williams", "Sean Crandall"]}
+    ]},
+    {"id": "williams-w3/sent_items/181.", "business": true, "observations": [
+      {"activity": "respond to job candidate inquiry", "signal": "occurrence", "quote": "I currently have 11 people on rotation(shift work), and 10 is the appropriate number for me to have on shift.", "actors": ["Bill Williams", "John Adams"]}
+    ]},
+    {"id": "williams-w3/sent_items/182.", "business": true, "observations": [
+      {"activity": "report scheduling error root cause", "signal": "rework", "quote": "I believe the original problem was the net scheduling and that it was compounded by miscommunication on SRP's end.", "actors": ["Bill Williams", "Keoni Almeida"]}
+    ]},
+    {"id": "williams-w3/sent_items/183.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/184.", "business": true, "observations": [
+      {"activity": "correct distribution list entry", "signal": "rework", "quote": "Please update your email list to read Bill Williams and not Bill Williams III.", "actors": ["Bill Williams", "Sandra Rodriguez"]}
+    ]},
+    {"id": "williams-w3/sent_items/185.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/186.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/187.", "business": false, "observations": []},
+    {"id": "williams-w3/sent_items/188.", "business": true, "observations": [
+      {"activity": "correct misdirected email recipient", "signal": "rework", "quote": "I believe this was meant for Bill Williams in Technical Assets.", "actors": ["Bill Williams", "Catherine Clark"]}
+    ]},
+    {"id": "williams-w3/sent_items/189.", "business": true, "observations": [
+      {"activity": "correct misdirected email recipient", "signal": "rework", "quote": "I believe this was meant for Bill Williams in Technical Assets.", "actors": ["Bill Williams", "Catherine Clark"]}
+    ]},
+    {"id": "williams-w3/sent_items/19.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "We will have a meeting on Thursday of next week at 4 PM (Pizza will be provided--finally) on JAN 24th.", "actors": ["Bill Williams", "real time traders"]}
+    ]},
+    {"id": "williams-w3/sent_items/190.", "business": true, "observations": [
+      {"activity": "hand off job candidate to HR", "signal": "handoff", "quote": "I will be putting them in front of Julie Kearney in our HR department and will be getting the process started.", "actors": ["Bill Williams", "Julie Kearney"]}
+    ]},
+    {"id": "williams-w3/sent_items/191.", "business": true, "observations": [
+      {"activity": "forward market rules explanation to trader", "signal": "handoff", "quote": "EPMI has a resource within its portfolio that will self provide the", "actors": ["Keoni Almeida", "Bill Williams", "Jeff Richter"]}
+    ]},
+    {"id": "williams-w3/sent_items/193.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/194.", "business": true, "observations": [
+      {"activity": "reconcile congestion revenue awards", "signal": "handoff", "quote": "Could you meet with me regarding congestion revenue for 10/05?", "actors": ["Bill Williams", "Darren Cavanaugh"]}
+    ]},
+    {"id": "williams-w3/sent_items/195.", "business": true, "observations": [
+      {"activity": "follow up on market system project", "signal": "stall", "quote": "Chip have you had a chance to work with Greg Ford on ADS?", "actors": ["Bill Williams", "Chip Cox"]}
+    ]},
+    {"id": "williams-w3/sent_items/196.", "business": true, "observations": [
+      {"activity": "report resupply of cut load", "signal": "occurrence", "quote": "Out of Montana's 62 mw of choice customer load that hour, we resupplied 41 mw.", "actors": ["Kate Symes", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/197.", "business": true, "observations": []},
+    {"id": "williams-w3/sent_items/198.", "business": true, "observations": [
+      {"activity": "communicate prescheduled position to real time", "signal": "stall", "quote": "How nice of her to give us such advanced notice......", "actors": ["Kate Symes", "Diane Cutsforth", "Bill Williams"]}
+    ]},
+    {"id": "williams-w3/sent_items/199.", "business": true, "observations": [
+      {"activity": "review intern paper draft", "signal": "occurrence", "quote": "I would recommend using an appendix for the WSCC members, the FERC ruling", "actors": ["Bill Williams", "Todd Bland"]}
+    ]},
+    {"id": "williams-w3/sent_items/2.", "business": true, "observations": [
+      {"activity": "respond to job posting", "signal": "occurrence", "quote": "I am interested in either position...as I imagine each person in the real-time group will be.", "actors": ["Bill Williams", "Amy Fitzpatrick"]}
+    ]},
+    {"id": "williams-w3/sent_items/20.", "business": true, "observations": [
+      {"activity": "request commuter benefit enrollment", "signal": "occurrence", "quote": "Could you sign me up for the bus pass.", "actors": ["Bill Williams", "Grace Rodriguez"]}
+    ]},
+    {"id": "williams-w3/sent_items/200.", "business": false, "observations": []}
+  ]
 }

@@ -1,201 +1,208 @@
 {
  "process": {
   "id": "P03",
-  "name": "Gas nominations and pathing",
-  "description": "Schedulers submit daily and monthly gas nominations, change nominated volumes, estimate first-of-month volumes, and path unpathed deals in Unify, clearing bridge-back errors along the way. It recurs every gas day and every month.",
-  "handling_type": "nomination_scheduling",
-  "automation": "Generate nominations and paths directly from Sitara deal volumes and flag unpathed deals and bridge-back errors automatically each day instead of chasing them by email."
+  "name": "Meter volume reconciliation and allocation",
+  "description": "Volume management and logistics reconcile meter volume variances, reallocate meter volumes to the correct contract or deal, chase flow with no deal or contract, fix bridgeback errors and approve volume write-offs. It recurs every production month at every meter that does not tie.",
+  "handling_type": "reconciliation",
+  "automation": "Run an automatic daily match of measured meter volumes against Sitara deals and Unify paths that flags flow with no deal, contract or nomination and proposes the reallocation, so only true exceptions reach a person."
  },
  "numbers": {
-  "touches": 192,
-  "stalls": 26,
-  "monthly_touches": 8.24,
-  "hours_month": 1.63,
-  "usd_month": 138.34
+  "touches": 203,
+  "stalls": 57,
+  "monthly_touches": 7.62,
+  "hours_month": 2.26,
+  "usd_month": 192.14
  },
  "senders": [
   {
-   "who": "Ricky Archer",
-   "n": 23
+   "who": "Clem Cernosek",
+   "n": 25
   },
   {
-   "who": "Ami Chokshi",
-   "n": 18
+   "who": "Jackie Young",
+   "n": 16
   },
   {
-   "who": "Tom Acton",
+   "who": "Mary Poorman",
    "n": 10
   },
   {
-   "who": "Mark McCoy",
-   "n": 10
+   "who": "Aimee Lannou",
+   "n": 8
   },
   {
-   "who": "Kimberly Vaughn",
-   "n": 10
+   "who": "Thu Nguyen",
+   "n": 8
   }
  ],
  "threads": [
   {
-   "subject": "Calpine Daily Gas Nomination",
-   "messages": 3,
-   "days": 8.2,
+   "subject": "Meter 984132 for 1/16/99",
+   "messages": 6,
+   "days": 13.9,
    "has_reply": true,
    "ids": [
-    "farmer-d/logistics/184.",
-    "farmer-d/logistics/169.",
-    "giron-d/sent/795."
+    "farmer-d/logistics/1351.",
+    "farmer-d/logistics/1357.",
+    "farmer-d/logistics/1359.",
+    "farmer-d/logistics/1362.",
+    "farmer-d/logistics/1377.",
+    "farmer-d/logistics/1387."
    ]
   },
   {
-   "subject": "HILCORP old ocean volume",
-   "messages": 3,
-   "days": 0.8,
+   "subject": "RE: Mojave Imbalance with Transwestern",
+   "messages": 5,
+   "days": 20.9,
    "has_reply": true,
    "ids": [
-    "farmer-d/logistics/1530.",
-    "farmer-d/logistics/1532.",
-    "farmer-d/logistics/1533."
+    "lokay-m/sent_items/89.",
+    "lokay-m/sent_items/90.",
+    "lokay-m/sent_items/91.",
+    "lokay-m/sent_items/103.",
+    "lokay-m/sent_items/123."
    ]
   },
   {
-   "subject": "EPGT",
-   "messages": 2,
-   "days": 7.0,
+   "subject": "COWTRAP ALLOCATION - 4/01",
+   "messages": 4,
+   "days": 1.7,
    "has_reply": true,
    "ids": [
-    "farmer-d/logistics/108.",
-    "farmer-d/logistics/102."
+    "farmer-d/logistics/134.",
+    "farmer-d/logistics/130.",
+    "farmer-d/logistics/128.",
+    "farmer-d/logistics/127."
    ]
   }
  ],
  "evidence": [
   {
-   "msg": "farmer-d/logistics/640.",
-   "quote": "There were deals left unpathed for Jan 1 (and",
+   "msg": "williams-w3/inbox/142.",
+   "quote": "except for the 14th, which I am still working through with the operator.",
    "signal": "stall",
-   "activity": "resolve unpathed deals for month",
-   "date": "1999-12-31",
-   "subject": "Unresolved Issues for Jan 1.",
-   "from": "Mandy MacKinnon"
+   "activity": "reconcile meter volume variance",
+   "date": null,
+   "subject": "Meter 984132 recap",
+   "from": "Cernosek, Clem"
   },
   {
-   "msg": "farmer-d/logistics/673.",
-   "quote": "MidCon Texas Pipeline - There were deals left unpathed for Jan 1 (and Dec?).",
-   "signal": "stall",
-   "activity": "path unpathed deals for monthly nomination",
-   "date": "2000-01-11",
-   "subject": "Unresolved Issues for Jan 1.- Followup",
-   "from": "Mandy MacKinnon"
-  },
-  {
-   "msg": "farmer-d/logistics/733.",
-   "quote": "I changed a path you created for meter #: 1040 for 90,000/d to an incorrect contract {k#: 218}.",
+   "msg": "farmer-d/logistics/581.",
+   "quote": "Please make sure these volumes are moved off the Reliant contract prior to November close.",
    "signal": "rework",
-   "activity": "path unpathed deals for monthly nomination",
-   "date": "2000-01-31",
-   "subject": "Mobil February, 2000 Activity",
+   "activity": "reallocate meter volume to correct contract",
+   "date": "1999-12-14",
+   "subject": "Meter 7268 Nov Allocation",
+   "from": "Lauri A Allen"
+  },
+  {
+   "msg": "farmer-d/logistics/605.",
+   "quote": "No one resolved this. It still needs to be done.",
+   "signal": "stall",
+   "activity": "reallocate meter volume to correct deal",
+   "date": "1999-12-21",
+   "subject": "Re: Meter #1512",
    "from": "Kenneth Seaman"
   },
   {
-   "msg": "farmer-d/logistics/736.",
-   "quote": "Thanks Ken however, the term deal agreed to by Lyondell {via nomination} is only for 15.0.",
+   "msg": "farmer-d/logistics/622.",
+   "quote": "I checked OSS for the whole year of 1998 and there are no other deals in OSS.",
    "signal": "rework",
-   "activity": "path unpathed deals for monthly nomination",
-   "date": "2000-02-01",
-   "subject": "Re: Lyondell-Citgo",
+   "activity": "locate missing deal for metered flow",
+   "date": "1999-12-28",
+   "subject": "Revision - Black Marlin - meter 986782 for 8/98 - UA4",
+   "from": "Stella L Morris"
+  },
+  {
+   "msg": "farmer-d/logistics/642.",
+   "quote": "all the Industrials to ensure they are ranked correctly.",
+   "signal": "rework",
+   "activity": "correct deal rankings for allocation",
+   "date": "2000-01-04",
+   "subject": "January Setup -- MOPS",
    "from": "Kenneth Seaman"
   },
   {
-   "msg": "farmer-d/logistics/748.",
-   "quote": "Wanted to let you know that there are still two sitara deals that need to have the expected volume brought down",
+   "msg": "farmer-d/logistics/654.",
+   "quote": "The gas looks like it is not allocating correctly in Jan.",
+   "signal": "rework",
+   "activity": "correct deal rankings for allocation",
+   "date": "2000-01-06",
+   "subject": "Lyondell -- #1063",
+   "from": "Kenneth Seaman"
+  },
+  {
+   "msg": "farmer-d/logistics/770.",
+   "quote": "I don't see a deal for meter 6725 in path manager for days 1-20 thus I cannot",
    "signal": "stall",
-   "activity": "zero out volumes on deal tickets",
-   "date": "2000-02-03",
-   "subject": "Re: 98-3405 Activity Being Allocated/Nomed @ 98-9643",
+   "activity": "set up accounting arrangement for meter",
+   "date": "2000-02-08",
+   "subject": "Re: Accounting Arrangements for 98-6725, 98-6575 & 98-6014",
    "from": "Jackie Young"
   },
   {
-   "msg": "farmer-d/logistics/762.",
-   "quote": "On Beaumont Methanol, I made a mistake for the noms at the start of the month",
+   "msg": "farmer-d/logistics/792.",
+   "quote": "I have spoken with Koch today and they agree that the 16,700 should have gone",
    "signal": "rework",
-   "activity": "change nomination volume",
-   "date": "2000-02-07",
-   "subject": "woops ....",
-   "from": "Lee L Papayoti"
+   "activity": "reconcile meter volume variance",
+   "date": "2000-02-14",
+   "subject": "Re: Sale to Shoreline",
+   "from": "Charlotte Hawkins"
   },
   {
-   "msg": "farmer-d/logistics/823.",
-   "quote": "Cilco needs to be pathed the following way on a withdrawl day or month",
-   "signal": "rework",
-   "activity": "set up storage and transport pathing",
+   "msg": "farmer-d/logistics/826.",
+   "quote": "Have you heard anything on this yet? I need to pay it by Thursday.",
+   "signal": "stall",
+   "activity": "reconcile meter volume variance",
    "date": "2000-02-22",
-   "subject": "Cilco Pathing - Withdrawl and HPLC transport pathing",
-   "from": "Rita Wynne"
+   "subject": "meter 986315 Torch Rally/El Sordo 1/00",
+   "from": "Kimberly Vaughn"
   },
   {
-   "msg": "farmer-d/logistics/977.",
-   "quote": "This transaction has not been scheduled correctly.",
-   "signal": "rework",
-   "activity": "schedule transport deliveries across systems",
-   "date": "2000-03-28",
-   "subject": "Re: Tejas Deliveries at Oasis Katy",
-   "from": "Jackie Young"
-  },
-  {
-   "msg": "farmer-d/logistics/1008.",
-   "quote": "Sitara should be updated with any changes so that Daren can properly manage the Texas Desk position.",
-   "signal": "rework",
-   "activity": "update scheduling in sitara",
-   "date": "2000-04-03",
-   "subject": "King Ranch",
-   "from": "Pat Clynes"
-  },
-  {
-   "msg": "farmer-d/logistics/1022.",
-   "quote": "the co-owner volumes provided were given to me as gross volumes and should have been net (after PVR).",
-   "signal": "rework",
-   "activity": "change nomination volume",
-   "date": "2000-04-06",
-   "subject": "CES - Carthage",
-   "from": "Ami Chokshi"
-  },
-  {
-   "msg": "farmer-d/logistics/1057.",
-   "quote": "Total 5031+2100+2100+7000 = 16231",
-   "signal": "rework",
-   "activity": "estimate monthly nomination volume",
-   "date": "2000-04-19",
-   "subject": "So Union",
-   "from": "Ami Chokshi"
-  },
-  {
-   "msg": "farmer-d/logistics/1072.",
-   "quote": "Daren - Have you had a chance to check this out?",
+   "msg": "farmer-d/logistics/861.",
+   "quote": "Daren.. Have you had a chance to look at this yet?",
    "signal": "stall",
-   "activity": "change nomination volume",
-   "date": "2000-04-25",
-   "subject": "Meter #1591 Lamay Gas Lift",
-   "from": "Aimee Lannou"
+   "activity": "reconcile meter volume variance",
+   "date": "2000-03-01",
+   "subject": "Re: meter 986315 Torch Rally/El Sordo 1/00",
+   "from": "Kimberly Vaughn"
   },
   {
-   "msg": "farmer-d/logistics/1177.",
-   "quote": "1:00 pm Daren called to inform me of an additional 20.0mm cut at Texoma.",
-   "signal": "rework",
-   "activity": "report weekend scheduling activity",
-   "date": "2000-06-05",
-   "subject": "Weekend Activity Dated: June 2 thru June4th",
-   "from": "Robert E Lloyd"
+   "msg": "farmer-d/logistics/869.",
+   "quote": "We have worked very hard on this issue and I apologize that it has not yet",
+   "signal": "stall",
+   "activity": "reconcile meter volume variance",
+   "date": "2000-03-03",
+   "subject": "Re: 3-rivers / King Ranch / HPLR Liquids",
+   "from": "Mandy MacKinnon"
   },
   {
-   "msg": "farmer-d/logistics/1217.",
-   "quote": "Disregard the prior e-mail. This is the correct spreadsheet for HL&P.",
+   "msg": "farmer-d/logistics/877.",
+   "quote": "Have you a chance to look into this?",
+   "signal": "stall",
+   "activity": "reconcile intercompany accrual variances",
+   "date": "2000-03-03",
+   "subject": "meter 1335 July 99",
+   "from": "Thu Nguyen"
+  },
+  {
+   "msg": "farmer-d/logistics/878.",
+   "quote": "The new deal, 158220, is missing 10,000 for day 1.",
+   "signal": "stall",
+   "activity": "reconcile meter volume variance",
+   "date": "2000-03-06",
+   "subject": "1/2000 Lower Colorado River Vols",
+   "from": "Thu Nguyen"
+  },
+  {
+   "msg": "farmer-d/logistics/925.",
+   "quote": "Someone needs to be overriding the 0 volumes so that Sitara is receiving",
    "signal": "rework",
-   "activity": "report daily actual flow volumes",
-   "date": "2000-06-19",
-   "subject": "HL&P volumes 6/00",
-   "from": "Aimee Lannou"
+   "activity": "override zero volumes in measurement feed",
+   "date": "2000-03-21",
+   "subject": "PG&E Texoma Volumes",
+   "from": "Lauri A Allen"
   }
  ],
- "job_hash": "a5b389a660e4"
+ "job_hash": "e403ac0b4df5"
 }

@@ -1,1614 +1,229 @@
 {
- "shard": "shard_021",
- "shard_hash": "427956cd621b",
- "messages": [
-  {
-   "id": "lokay-m/sent_items/145.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/146.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 989 MMBtu/d (91%), with San Juan lateral throughput at 877 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/147.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "forward pipeline system notice to colleague",
-     "signal": "handoff",
-     "quote": "The purpose of this letter is to inform Northwest's shippers of how it",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/148.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "answer customer question on pipeline maintenance impact",
-     "signal": "occurrence",
-     "quote": "More information. The Questar (Southern Trails) tie-in is for one day only, 04/02.",
-     "actors": [
-      "Michelle Lokay",
-      "Terri Dickerson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/149.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract name change",
-     "signal": "handoff",
-     "quote": "Can we update the name from BURLINGTON RESOURCES TRADING, INC. to BURLINGTON RESOURCES Gathering, INC.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/15.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "please increase contract 27748 to 25,000 for gas day 12th for a rate of $.05.",
-     "actors": [
-      "Michelle Lokay",
-      "Julie Reames",
-      "Michael Bodnar"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/150.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract name change",
-     "signal": "handoff",
-     "quote": "Contract Administration needs you to email them officially requesting a name change.",
-     "actors": [
-      "Michelle Lokay",
-      "Julie Reames"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/151.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/152.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/153.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "Let's schedule all the marketers: me, Lorraine, TK, Paul, Mark, and Kim.",
-     "actors": [
-      "Michelle Lokay",
-      "Ramona Betancourt"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/154.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract amendment change",
-     "signal": "rework",
-     "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated",
-     "actors": [
-      "Mark Corley",
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/155.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/157.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/158.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "handoff",
-     "quote": "Please rearrange your schedules to attend a meeting with Stan Horton today at 10:45am in 49C3.",
-     "actors": [
-      "Cindy Stark",
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/16.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request payroll deduction change",
-     "signal": "handoff",
-     "quote": "How can I discontinue my United Way contributions effective Jan 1?",
-     "actors": [
-      "Michelle Lokay",
-      "Fran Fagan"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/160.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report weekly commercial accomplishments",
-     "signal": "occurrence",
-     "quote": "TW sold a total of 229,023 MMBtu/day of operational line pack at an average rate of $3.197/MMBtu.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    },
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "occurrence",
-     "quote": "Finalized OBA reconciliations with Mojave Pipeline.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/161.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "hand off on-call notes",
-     "signal": "handoff",
-     "quote": "Shelley, here is the current weekend on-call schedule for the TW marketers.",
-     "actors": [
-      "Michelle Lokay",
-      "Shelley Corman"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/162.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/163.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/164.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract amendment generation",
-     "signal": "handoff",
-     "quote": "Please generate amendments for PPL's Red Rock expansion contract #27641.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/17.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request payroll deduction change",
-     "signal": "handoff",
-     "quote": "Please discontinue UW deductions for Michelle Lokay, P514742, effective 01.01.02",
-     "actors": [
-      "Fran Fagan",
-      "Tracy Scott"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/18.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 1122 MMBtu/d (103%), with San Juan lateral throughput at 844 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/19.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request credit check on counterparty",
-     "signal": "handoff",
-     "quote": "Request submitted to CAS for Capacity approval",
-     "actors": [
-      "Michael Bodnar",
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/2.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "Please increase the Total Quantity from 10000 to 23115 for TODAY.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/20.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "calculate capacity release credit split",
-     "signal": "occurrence",
-     "quote": "Here is how I see the February release, with the 50/50 sharing mechanism:",
-     "actors": [
-      "Michelle Lokay",
-      "Elizabeth Brown"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/21.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "Sounds good, but TW has a weekly gas control meeting every Friday at 3:00.",
-     "actors": [
-      "Michelle Lokay",
-      "Mansoor Abdmoulaie"
-     ]
-    },
-    {
-     "activity": "resolve internal system defects",
-     "signal": "stall",
-     "quote": "There is a great concern from TW Planning/ Marketing that the existing CAS system is not responding to our expectations.",
-     "actors": [
-      "Mansoor Abdmoulaie",
-      "Perry Frazier"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/22.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/23.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/24.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/25.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/26.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/27.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/28.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/29.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "occurrence",
-     "quote": "Here is a spreadsheet that will hopefully help with reconciling the Mojave interconnect.",
-     "actors": [
-      "Michelle Lokay",
-      "Mike Clark"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/3.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "please increase our 27748 MDQ from 10,000 to 16,000 effective 12/11 for one day only.",
-     "actors": [
-      "Michelle Lokay",
-      "Julie Reames"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/30.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 933 MMBtu/d (86%), with San Juan lateral throughput at 864 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/31.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract amendment generation",
-     "signal": "occurrence",
-     "quote": "Amendments # 3 & 4 to Cr 27641 (PPL EnergyPlus) are being routed.",
-     "actors": [
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/32.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/33.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/34.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify customers of available capacity posting",
-     "signal": "occurrence",
-     "quote": "Bids are due today at 5:00...hope you guys bid!",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/35.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify customers of available capacity posting",
-     "signal": "occurrence",
-     "quote": "Due today at 5:00...hope you guys bid!",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/36.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify customers of available capacity posting",
-     "signal": "handoff",
-     "quote": "Here is the internet link from TW's EBB.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/37.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify customers of available capacity posting",
-     "signal": "occurrence",
-     "quote": "Due today at 5:00...hope you guys bid!",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/38.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify customers of available capacity posting",
-     "signal": "occurrence",
-     "quote": "Due today at 5:00 CST...hope you guys bid!",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/39.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review capacity posting before release",
-     "signal": "handoff",
-     "quote": "Can you guys review this posting prior to Tuesday morning?",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/4.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "Approved. Additional 15,000 on top of the 10,000 that is there all month.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/40.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 854 MMBtu/d (78%), with San Juan lateral throughput at 844 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/41.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/42.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/43.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/44.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "adjust invoice for capacity release credit",
-     "signal": "manual_step",
-     "quote": "FYI - When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.",
-     "actors": [
-      "Elizabeth Brown",
-      "Richard Hanagriff"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/45.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "adjust invoice for capacity release credit",
-     "signal": "occurrence",
-     "quote": "Let's discuss this prior to billing.",
-     "actors": [
-      "Michelle Lokay",
-      "Richard Hanagriff",
-      "Elizabeth Brown"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/46.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "rework",
-     "quote": "Sorry, the effective date for this new report is 01/07-01/11.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/47.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 855 MMBtu/d (79%), with San Juan lateral throughput at 839 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/48.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/49.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/5.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "execute operational balancing agreement",
-     "signal": "occurrence",
-     "quote": "Williams Field Services signed their new OBA and returned it (CR 27760).",
-     "actors": [
-      "Dennis Lee"
-     ]
-    },
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "occurrence",
-     "quote": "Williams will probably cash out the old OBA imbalance...$269,000!",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/50.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/51.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/52.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "occurrence",
-     "quote": "Are we still on tomorrow? What are the calling instructions?",
-     "actors": [
-      "Michelle Lokay",
-      "Jeff Dasovich"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/53.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "handoff",
-     "quote": "please attend a floor meeting with Stan on Monday, January 7, from 1:30 - 2:30",
-     "actors": [
-      "ETS General Announcements"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/54.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/55.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 840 MMBtu/d (77%), with San Juan lateral throughput at 829 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/56.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit time report",
-     "signal": "occurrence",
-     "quote": "I took my last day of vacation on Wednesday, Dec 26.",
-     "actors": [
-      "Michelle Lokay",
-      "Audrey Robertson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/57.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request contract amendment change",
-     "signal": "handoff",
-     "quote": "Please increase, on Amendment #4, the West Texas receipts from 14,265 to 18,000 effective Nov 2002-Feb 2003.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    },
-    {
-     "activity": "request contract amendment generation",
-     "signal": "stall",
-     "quote": "I do not see anything.",
-     "actors": [
-      "David Smith"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/58.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/59.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "Approved. Amendment to increase TQ by 10,000 for 2 days.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/6.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "stall",
-     "quote": "Yes, I will keep you posted. They have another level of approval left.",
-     "actors": [
-      "Michelle Lokay",
-      "Shelley Corman"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/60.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract capacity increase",
-     "signal": "handoff",
-     "quote": "Approved. Amendment to increase TQ by 10,000 for 2 days.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/61.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract extension",
-     "signal": "handoff",
-     "quote": "This is the San Juan to San Juan contract, with alternates out of the path. Same as December.",
-     "actors": [
-      "Michelle Lokay",
-      "Dennis Lee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/62.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "determine right of first refusal timing",
-     "signal": "occurrence",
-     "quote": "FYI. Section 13(h) does state 3 months prior to expiration and 07/31/02 is 3 months before 10/31/02.",
-     "actors": [
-      "Michelle Lokay",
-      "Kimberly Watson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/63.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 959 MMBtu/d (88%), with San Juan lateral throughput at 827 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/64.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/65.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/66.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/67.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 1059 MMBtu/d (97%), with San Juan lateral throughput at 839 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/68.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "stall",
-     "quote": "This is the wire transfer that I have been looking for since last week.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/69.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "resolve pipeline imbalance",
-     "signal": "occurrence",
-     "quote": "Yes. Kim Richards with Williams confirmed this morning.",
-     "actors": [
-      "Michelle Lokay",
-      "Laura Giambrone"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/7.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/70.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/71.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "handoff",
-     "quote": "FYI...this is the conference call that I'd mentioned during staff meeting yesterday.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/72.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/73.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "request short-term contract extension",
-     "signal": "handoff",
-     "quote": "Approved. The contract number will remain the same, #27785.",
-     "actors": [
-      "Michelle Lokay",
-      "Terri Dickerson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/74.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit annual accomplishments report",
-     "signal": "occurrence",
-     "quote": "I updated additional accomplishments...hope it's not too late!",
-     "actors": [
-      "Michelle Lokay",
-      "Kimberly Watson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/75.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit time report",
-     "signal": "occurrence",
-     "quote": "I was out Friday, the 25th, and would like to use my",
-     "actors": [
-      "Michelle Lokay",
-      "Audrey Robertson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/76.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile meter volume variance",
-     "signal": "occurrence",
-     "quote": "Here are the historical measured versus scheduled volumes for the Mojave OBA imbalances.",
-     "actors": [
-      "Michelle Lokay",
-      "Mike Clark"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/77.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/78.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/79.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 1058 MMBtu/d (97%), with San Juan lateral throughput at 864 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/80.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send gas sales confirmation",
-     "signal": "handoff",
-     "quote": "attached is the sales confirm I executed this morning.",
-     "actors": [
-      "Michelle Lokay",
-      "Paul Cherry"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/81.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/82.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/83.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review web page changes before production",
-     "signal": "handoff",
-     "quote": "Please go to http://twdev.ets.enron.com our testing site to view the modified TW Unsubscribed Capacity web page and see if this is what you guys want.",
-     "actors": [
-      "Jeff Huo",
-      "Perry Frazier"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/84.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send gas sales confirmation",
-     "signal": "handoff",
-     "quote": "Copy of confirmation of gas sales.",
-     "actors": [
-      "Michelle Lokay",
-      "Bert Hernandez"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/85.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "coordinate meeting or schedule",
-     "signal": "handoff",
-     "quote": "Burlington is scheduling a conference call with TW and EL Paso for next Thursday, 02/14/02, at 3:00.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/86.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/87.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "review web page changes before production",
-     "signal": "occurrence",
-     "quote": "This looks good from the Commercial side.",
-     "actors": [
-      "Michelle Lokay",
-      "Jeff Huo",
-      "Perry Frazier"
-     ]
-    },
-    {
-     "activity": "review web page changes before production",
-     "signal": "rework",
-     "quote": "When you print it the header nor disclaimer no longer shows up.",
-     "actors": [
-      "Toby Kuehl"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/88.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/89.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile meter volume variance",
-     "signal": "occurrence",
-     "quote": "Great! Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.",
-     "actors": [
-      "Michelle Lokay",
-      "Susan Mayher"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/9.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "execute operational balancing agreement",
-     "signal": "occurrence",
-     "quote": "Final approval received! I have an executed document signed by Williams and Danny McCarty.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/90.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile meter volume variance",
-     "signal": "manual_step",
-     "quote": "I would like to receive your daily volume statements...my fax is 713-646-4095.",
-     "actors": [
-      "Michelle Lokay",
-      "Susan Mayher"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/91.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "reconcile meter volume variance",
-     "signal": "manual_step",
-     "quote": "I would also like to receive your daily volume statements for 09/00 and 11/00...my fax is 713-646-4095.",
-     "actors": [
-      "Michelle Lokay",
-      "Susan Mayher"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/92.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit time report",
-     "signal": "occurrence",
-     "quote": "I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15.",
-     "actors": [
-      "Michelle Lokay",
-      "Audrey Robertson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/93.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "provide project economics analysis",
-     "signal": "handoff",
-     "quote": "Attached is the spreadsheet from Facility Planning showing our costs.",
-     "actors": [
-      "Michelle Lokay",
-      "Kevin Howard"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/94.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/95.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "confirm application retirement with users",
-     "signal": "occurrence",
-     "quote": "We are currently not utilizing these systems. Are you actually deleting them and can we resurrect if needed?",
-     "actors": [
-      "Michelle Lokay",
-      "Kimberly Carter"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/96.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/97.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send weekly capacity report",
-     "signal": "occurrence",
-     "quote": "Transwestern's average deliveries to California were 972 MMBtu/d (89%), with San Juan lateral throughput at 851 MMBtu/d.",
-     "actors": [
-      "Michelle Lokay"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lokay-m/sent_items/98.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "lokay-m/sent_items/99.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "submit time report",
-     "signal": "occurrence",
-     "quote": "I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15.",
-     "actors": [
-      "Michelle Lokay",
-      "Audrey Robertson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/1.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/10.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "distribute market simulation documentation",
-     "signal": "rework",
-     "quote": "I have attached the word formats.",
-     "actors": [
-      "Leslie Feusi"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/100.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "share workaround url during system outage",
-     "signal": "handoff",
-     "quote": "http://localhost/elpaso/current.asp",
-     "actors": [
-      "John Oh"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/102.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "report system outage affecting data downloads",
-     "signal": "stall",
-     "quote": "The El Paso scrape was down from 5AM through the end of my night shift.",
-     "actors": [
-      "John Anderson",
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "download hour-ahead final schedules from ISO",
-     "signal": "stall",
-     "quote": "I was not able to download HA finals from the ISO and finals were not created.",
-     "actors": [
-      "John Anderson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/103.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify traders of real time schedule deal",
-     "signal": "handoff",
-     "quote": "Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE.",
-     "actors": [
-      "Lester Rawson"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/104.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/105.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify contacts of new email address",
-     "signal": "handoff",
-     "quote": "you will need to notify your contacts to send mail to you at firstname.lastname@enron.com.",
-     "actors": [
-      "Enron Messaging Administration"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/106.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "summarize market rule proposal for traders",
-     "signal": "handoff",
-     "quote": "A more detailed version of CAISO's MD02 proposal was released on Wednesday.",
-     "actors": [
-      "Alan Comnes"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/107.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "send daily counterparty model file",
-     "signal": "occurrence",
-     "quote": "Please find the enclosed attachment:",
-     "actors": [
-      "Bert Meyers"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/108.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/109.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/11.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "distribute email backup instructions",
-     "signal": "handoff",
-     "quote": "Please read the document at:",
-     "actors": [
-      "John Oh"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/110.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "notify users of system outage",
-     "signal": "handoff",
-     "quote": "The EnPower database will be down from 4 PM Friday afternoon (6 PM Houston) to 4 PM Saturday afternoon (6PM Houston).",
-     "actors": [
-      "Susan Amador"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/111.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/112.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/113.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/114.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/115.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/116.",
-   "business": false,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/119.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "share training documentation",
-     "signal": "handoff",
-     "quote": "I've put a copy of JP Morgan's RiskMetrics documentation on the P: drive under \\MidMarketing\\RiskMetrics.",
-     "actors": [
-      "Tim Heizenrader"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/12.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/120.",
-   "business": true,
-   "observations": []
-  },
-  {
-   "id": "williams-w3/inbox/121.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "share file location for agreements",
-     "signal": "handoff",
-     "quote": "The master status file for NETCO transmission service agreements is located at: P:\\Legal\\PROJECT NETCO\\NETCO Transmission.",
-     "actors": [
-      "Steve Hall"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/122.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "record hourly deal sheets",
-     "signal": "stall",
-     "quote": "We are currently missing the deal sheet for 12/30/01 to 01/01/02.",
-     "actors": [
-      "Bill Williams"
-     ]
-    },
-    {
-     "activity": "record hourly deal sheets",
-     "signal": "rework",
-     "quote": "Those who were on shift for that period will need to coordinate what deals were done and will need to reconstruct a sheet.",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/123.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "track counterparty schedule cuts",
-     "signal": "manual_step",
-     "quote": "please put all cuts and scheduling sheets in the accordion file on the RT overflow desk",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/124.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "arrange shift coverage swap",
-     "signal": "handoff",
-     "quote": "If you will be unable to work a shift it is your responsibility to find a replacement",
-     "actors": [
-      "Bill Williams"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/125.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct hourly import schedule",
-     "signal": "rework",
-     "quote": "ENRJ_CISO_8000 has been corrected for the whole day.",
-     "actors": [
-      "Craig Dean"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/126.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "correct hourly import schedule",
-     "signal": "rework",
-     "quote": "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.",
-     "actors": [
-      "Bert Meyers",
-      "Craig Dean"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/127.",
-   "business": true,
-   "observations": [
-    {
-     "activity": "move day-ahead schedule to hour-ahead market",
-     "signal": "occurrence",
-     "quote": "I agreed to take a schedule from the DA to the HA in NP15 with the APX.",
-     "actors": [
-      "Bert Meyers"
-     ]
-    },
-    {
-     "activity": "move day-ahead schedule to hour-ahead market",
-     "signal": "rework",
-     "quote": "Please be sure to reempliment the original schedule.",
-     "actors": [
-      "Bert Meyers",
-      "Geir Solberg"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "williams-w3/inbox/128.",
-   "business": false,
-   "observations": []
-  }
- ]
+  "shard": "shard_021",
+  "shard_hash": "427956cd621b",
+  "messages": [
+    {"id": "lokay-m/sent_items/145.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/146.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 989 MMBtu/d (91%), with San Juan lateral throughput at 877 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/147.", "business": true, "observations": [
+      {"activity": "forward pipeline system notice to colleague", "signal": "handoff", "quote": "Questar Pipeline has announced it will shut in its Clay Basin facility from", "actors": ["Michelle Lokay", "Darrell Schoolcraft"]}]},
+    {"id": "lokay-m/sent_items/148.", "business": true, "observations": [
+      {"activity": "share pipeline maintenance impact with customer", "signal": "occurrence", "quote": "More information. The Questar (Southern Trails) tie-in is for one day only, 04/02.", "actors": ["Michelle Lokay", "Terri Dickerson"]}]},
+    {"id": "lokay-m/sent_items/149.", "business": true, "observations": [
+      {"activity": "request contract name change", "signal": "handoff", "quote": "Can we update the name from BURLINGTON RESOURCES TRADING, INC. to BURLINGTON RESOURCES Gathering, INC.", "actors": ["Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/15.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "please increase contract 27748 to 25,000 for gas day 12th for a rate of $.05.", "actors": ["Julie Reames", "Michelle Lokay", "Michael Bodnar"]}]},
+    {"id": "lokay-m/sent_items/150.", "business": true, "observations": [
+      {"activity": "request contract name change", "signal": "handoff", "quote": "Contract Administration needs you to email them officially requesting a name change.", "actors": ["Michelle Lokay", "Julie Reames"]}]},
+    {"id": "lokay-m/sent_items/151.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/152.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/153.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "Let's schedule all the marketers: me, Lorraine, TK, Paul, Mark, and Kim.", "actors": ["Michelle Lokay", "Ramona Betancourt"]}]},
+    {"id": "lokay-m/sent_items/154.", "business": true, "observations": [
+      {"activity": "request contract amendment change", "signal": "rework", "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated", "actors": ["Mark Corley", "Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/155.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/157.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/158.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "Please rearrange your schedules to attend a meeting with Stan Horton today at 10:45am in 49C3.", "actors": ["Cindy Stark", "Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/16.", "business": true, "observations": [
+      {"activity": "request payroll deduction change", "signal": "handoff", "quote": "How can I discontinue my United Way contributions effective Jan 1?", "actors": ["Michelle Lokay", "Fran Fagan"]}]},
+    {"id": "lokay-m/sent_items/160.", "business": true, "observations": [
+      {"activity": "send weekly accomplishment bullets", "signal": "occurrence", "quote": "Finalized OBA reconciliations with Mojave Pipeline.", "actors": ["Michelle Lokay", "Kimberly Watson"]}]},
+    {"id": "lokay-m/sent_items/161.", "business": true, "observations": [
+      {"activity": "send weekend on-call schedule", "signal": "handoff", "quote": "Shelley, here is the current weekend on-call schedule for the TW marketers.", "actors": ["Michelle Lokay", "Shelley Corman"]}]},
+    {"id": "lokay-m/sent_items/162.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/163.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/164.", "business": true, "observations": [
+      {"activity": "request contract amendment change", "signal": "handoff", "quote": "Please generate amendments for PPL's Red Rock expansion contract #27641.", "actors": ["Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/17.", "business": true, "observations": [
+      {"activity": "request payroll deduction change", "signal": "handoff", "quote": "Please discontinue UW deductions for Michelle Lokay, P514742, effective 01.01.02", "actors": ["Fran Fagan", "Tracy Scott"]}]},
+    {"id": "lokay-m/sent_items/18.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 1122 MMBtu/d (103%), with San Juan lateral throughput at 844 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/19.", "business": true, "observations": [
+      {"activity": "request credit approval for capacity contract", "signal": "handoff", "quote": "Request submitted to CAS for Capacity approval", "actors": ["Michael Bodnar", "Michelle Lokay", "Zuela Carter"]}]},
+    {"id": "lokay-m/sent_items/2.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "Please increase the Total Quantity from 10000 to 23115 for TODAY.", "actors": ["Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/20.", "business": true, "observations": [
+      {"activity": "calculate capacity release credit sharing", "signal": "occurrence", "quote": "Here is how I see the February release, with the 50/50 sharing mechanism:", "actors": ["Michelle Lokay", "Elizabeth Brown"]}]},
+    {"id": "lokay-m/sent_items/21.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "Sounds good, but TW has a weekly gas control meeting every Friday at 3:00.", "actors": ["Michelle Lokay", "Mansoor Abdmoulaie"]}]},
+    {"id": "lokay-m/sent_items/22.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/23.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/24.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/25.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/26.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/27.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/28.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/29.", "business": true, "observations": [
+      {"activity": "resolve pipeline imbalance", "signal": "occurrence", "quote": "Here is a spreadsheet that will hopefully help with reconciling the Mojave interconnect.", "actors": ["Michelle Lokay", "Mike Clark"]}]},
+    {"id": "lokay-m/sent_items/3.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "please increase our 27748 MDQ from 10,000 to 16,000 effective 12/11 for one day only.", "actors": ["Julie Reames", "Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/30.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 933 MMBtu/d (86%), with San Juan lateral throughput at 864 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/31.", "business": true, "observations": [
+      {"activity": "request contract amendment change", "signal": "occurrence", "quote": "Amendments # 3 & 4 to Cr 27641 (PPL EnergyPlus) are being routed.", "actors": ["Dennis Lee", "Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/32.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/33.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/34.", "business": true, "observations": [
+      {"activity": "promote available firm capacity posting", "signal": "occurrence", "quote": "Bids are due today at 5:00...hope you guys bid!", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/35.", "business": true, "observations": [
+      {"activity": "promote available firm capacity posting", "signal": "occurrence", "quote": "Due today at 5:00...hope you guys bid!", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/36.", "business": true, "observations": [
+      {"activity": "promote available firm capacity posting", "signal": "handoff", "quote": "Here is the internet link from TW's EBB.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/37.", "business": true, "observations": [
+      {"activity": "promote available firm capacity posting", "signal": "occurrence", "quote": "Due today at 5:00...hope you guys bid!", "actors": ["Michelle Lokay", "Terri Dickerson"]}]},
+    {"id": "lokay-m/sent_items/38.", "business": true, "observations": [
+      {"activity": "promote available firm capacity posting", "signal": "occurrence", "quote": "Due today at 5:00 CST...hope you guys bid!", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/39.", "business": true, "observations": [
+      {"activity": "review capacity posting before release", "signal": "handoff", "quote": "Can you guys review this posting prior to Tuesday morning?", "actors": ["Michelle Lokay", "Bill Rapp", "Robert Kilmer"]}]},
+    {"id": "lokay-m/sent_items/4.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "Approved. Additional 15,000 on top of the 10,000 that is there all month.", "actors": ["Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/40.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 854 MMBtu/d (78%), with San Juan lateral throughput at 844 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/41.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/42.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/43.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/44.", "business": true, "observations": [
+      {"activity": "adjust invoice for capacity release credit", "signal": "manual_step", "quote": "please be advised that a manual adjustment will need to occur on ENA's contract 24924.", "actors": ["Elizabeth Brown", "Amy Mulligan", "Richard Hanagriff"]}]},
+    {"id": "lokay-m/sent_items/45.", "business": true, "observations": [
+      {"activity": "adjust invoice for capacity release credit", "signal": "occurrence", "quote": "Let's discuss this prior to billing. I agree that ENA owes us money", "actors": ["Michelle Lokay", "Richard Hanagriff", "Elizabeth Brown"]}]},
+    {"id": "lokay-m/sent_items/46.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "rework", "quote": "Sorry, the effective date for this new report is 01/07-01/11.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/47.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 855 MMBtu/d (79%), with San Juan lateral throughput at 839 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/48.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/49.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/5.", "business": true, "observations": [
+      {"activity": "resolve pipeline imbalance", "signal": "occurrence", "quote": "Williams will probably cash out the old OBA imbalance...$269,000!", "actors": ["Michelle Lokay", "Steven Harris", "Shelley Corman"]}]},
+    {"id": "lokay-m/sent_items/50.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/51.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/52.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "Are we still on tomorrow? What are the calling instructions? Thanks.", "actors": ["Michelle Lokay", "Jeff Dasovich"]}]},
+    {"id": "lokay-m/sent_items/53.", "business": true, "observations": []},
+    {"id": "lokay-m/sent_items/54.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/55.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 840 MMBtu/d (77%), with San Juan lateral throughput at 829 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/56.", "business": true, "observations": [
+      {"activity": "submit time report", "signal": "occurrence", "quote": "I took my last day of vacation on Wednesday, Dec 26.", "actors": ["Michelle Lokay", "Audrey Robertson"]}]},
+    {"id": "lokay-m/sent_items/57.", "business": true, "observations": [
+      {"activity": "request contract amendment change", "signal": "handoff", "quote": "Please increase, on Amendment #4, the West Texas receipts from 14,265 to 18,000 effective Nov 2002-Feb 2003.", "actors": ["Michelle Lokay", "Dennis Lee", "David Smith"]}]},
+    {"id": "lokay-m/sent_items/58.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/59.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "Approved. Amendment to increase TQ by 10,000 for 2 days.", "actors": ["Michelle Lokay", "Dennis Lee", "Karen Swett"]}]},
+    {"id": "lokay-m/sent_items/6.", "business": true, "observations": [
+      {"activity": "resolve pipeline imbalance", "signal": "occurrence", "quote": "They have another level of approval left. If that happens, we will receive either check or wire.", "actors": ["Michelle Lokay", "Shelley Corman"]}]},
+    {"id": "lokay-m/sent_items/60.", "business": true, "observations": [
+      {"activity": "request contract capacity increase", "signal": "handoff", "quote": "Approved. Amendment to increase TQ by 10,000 for 2 days.", "actors": ["Michelle Lokay", "Dennis Lee", "Karen Swett"]}]},
+    {"id": "lokay-m/sent_items/61.", "business": true, "observations": [
+      {"activity": "request contract extension", "signal": "handoff", "quote": "This is the San Juan to San Juan contract, with alternates out of the path. Same as December.", "actors": ["Michelle Lokay", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/62.", "business": true, "observations": [
+      {"activity": "confirm right of first refusal timing", "signal": "occurrence", "quote": "FYI. Section 13(h) does state 3 months prior to expiration and 07/31/02 is 3 months before 10/31/02.", "actors": ["Michelle Lokay", "Kimberly Watson", "Paul Y'barbo"]}]},
+    {"id": "lokay-m/sent_items/63.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 959 MMBtu/d (88%), with San Juan lateral throughput at 827 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/64.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/65.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/66.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/67.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 1059 MMBtu/d (97%), with San Juan lateral throughput at 839 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/68.", "business": true, "observations": [
+      {"activity": "confirm imbalance cash payment received", "signal": "stall", "quote": "This is the wire transfer that I have been looking for since last week.", "actors": ["Michelle Lokay", "Tracy Geaccone", "Paul Cherry"]}]},
+    {"id": "lokay-m/sent_items/69.", "business": true, "observations": [
+      {"activity": "confirm imbalance cash payment received", "signal": "occurrence", "quote": "Yes. Kim Richards with Williams confirmed this morning.", "actors": ["Michelle Lokay", "Laura Giambrone"]}]},
+    {"id": "lokay-m/sent_items/7.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/70.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/71.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "handoff", "quote": "FYI...this is the conference call that I'd mentioned during staff meeting yesterday.", "actors": ["Michelle Lokay", "Robert Kilmer", "Glen Hass"]}]},
+    {"id": "lokay-m/sent_items/72.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/73.", "business": true, "observations": [
+      {"activity": "request contract extension", "signal": "handoff", "quote": "Approved. The contract number will remain the same, #27785.", "actors": ["Michelle Lokay", "Terri Dickerson", "Dennis Lee"]}]},
+    {"id": "lokay-m/sent_items/74.", "business": true, "observations": [
+      {"activity": "submit annual accomplishments update", "signal": "occurrence", "quote": "I updated additional accomplishments...hope it's not too late!", "actors": ["Michelle Lokay", "Kimberly Watson"]}]},
+    {"id": "lokay-m/sent_items/75.", "business": true, "observations": [
+      {"activity": "submit time report", "signal": "occurrence", "quote": "I was out Friday, the 25th, and would like to use my \"discretionary holiday\"! Thanks.", "actors": ["Michelle Lokay", "Audrey Robertson"]}]},
+    {"id": "lokay-m/sent_items/76.", "business": true, "observations": [
+      {"activity": "resolve pipeline imbalance", "signal": "occurrence", "quote": "Here are the historical measured versus scheduled volumes for the Mojave OBA imbalances.", "actors": ["Michelle Lokay", "Mike Clark"]}]},
+    {"id": "lokay-m/sent_items/77.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/78.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/79.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 1058 MMBtu/d (97%), with San Juan lateral throughput at 864 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/80.", "business": true, "observations": [
+      {"activity": "send gas sales confirmation", "signal": "handoff", "quote": "I am not sure how this info gets to you; but, attached is the sales confirm I executed this morning.", "actors": ["Michelle Lokay", "Paul Cherry"]}]},
+    {"id": "lokay-m/sent_items/81.", "business": true, "observations": []},
+    {"id": "lokay-m/sent_items/82.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/83.", "business": true, "observations": [
+      {"activity": "report web page error to support", "signal": "stall", "quote": "/infopostings/tw/asp/et_unsub_capacity_form.asp, line 2", "actors": ["Michelle Lokay", "Perry Frazier", "Jeff Huo"]}]},
+    {"id": "lokay-m/sent_items/84.", "business": true, "observations": [
+      {"activity": "send gas sales confirmation", "signal": "handoff", "quote": "Copy of confirmation of gas sales.", "actors": ["Michelle Lokay", "Bert Hernandez"]}]},
+    {"id": "lokay-m/sent_items/85.", "business": true, "observations": [
+      {"activity": "coordinate meeting or schedule", "signal": "occurrence", "quote": "Burlington is scheduling a conference call with TW and EL Paso for next Thursday, 02/14/02, at 3:00.", "actors": ["Michelle Lokay", "Darrell Schoolcraft", "Ron Matthews"]}]},
+    {"id": "lokay-m/sent_items/86.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/87.", "business": true, "observations": [
+      {"activity": "review web page change before production", "signal": "rework", "quote": "When the formatting issues are resolved, I recommend we move this to production.", "actors": ["Michelle Lokay", "Jeff Huo", "Perry Frazier", "Toby Kuehl"]}]},
+    {"id": "lokay-m/sent_items/88.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/89.", "business": true, "observations": [
+      {"activity": "reconcile meter volume variance", "signal": "occurrence", "quote": "Great! Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.", "actors": ["Michelle Lokay", "Susan Mayher"]}]},
+    {"id": "lokay-m/sent_items/9.", "business": true, "observations": [
+      {"activity": "obtain executed balancing agreement from counterparty", "signal": "occurrence", "quote": "Final approval received! I have an executed document signed by Williams and Danny McCarty.", "actors": ["Michelle Lokay", "Steven Harris", "Shelley Corman"]}]},
+    {"id": "lokay-m/sent_items/90.", "business": true, "observations": [
+      {"activity": "reconcile meter volume variance", "signal": "manual_step", "quote": "I would like to receive your daily volume statements...my fax is 713-646-4095.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/91.", "business": true, "observations": [
+      {"activity": "reconcile meter volume variance", "signal": "manual_step", "quote": "I would also like to receive your daily volume statements for 09/00 and 11/00...my fax is 713-646-4095.", "actors": ["Michelle Lokay", "Susan Mayher"]}]},
+    {"id": "lokay-m/sent_items/92.", "business": true, "observations": [
+      {"activity": "submit time report", "signal": "occurrence", "quote": "I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15.", "actors": ["Michelle Lokay", "Audrey Robertson"]}]},
+    {"id": "lokay-m/sent_items/93.", "business": true, "observations": [
+      {"activity": "send project cost economics", "signal": "handoff", "quote": "Attached is the spreadsheet from Facility Planning showing our costs.", "actors": ["Michelle Lokay", "Kevin Howard"]}]},
+    {"id": "lokay-m/sent_items/94.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/95.", "business": true, "observations": [
+      {"activity": "confirm application decommission with users", "signal": "occurrence", "quote": "We are currently not utilizing these systems.", "actors": ["Michelle Lokay", "Kimberly Carter"]}]},
+    {"id": "lokay-m/sent_items/96.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/97.", "business": true, "observations": [
+      {"activity": "send weekly capacity report", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 972 MMBtu/d (89%), with San Juan lateral throughput at 851 MMBtu/d.", "actors": ["Michelle Lokay"]}]},
+    {"id": "lokay-m/sent_items/98.", "business": false, "observations": []},
+    {"id": "lokay-m/sent_items/99.", "business": true, "observations": [
+      {"activity": "submit time report", "signal": "occurrence", "quote": "Michelle, you were here yesterday, okay....", "actors": ["Audrey Robertson", "Michelle Lokay"]}]},
+    {"id": "williams-w3/inbox/1.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/10.", "business": true, "observations": [
+      {"activity": "resend corrected specification documents", "signal": "rework", "quote": "There appears to be an issue with the pdf versions of the automation", "actors": ["Leslie Feusi"]}]},
+    {"id": "williams-w3/inbox/100.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/102.", "business": true, "observations": [
+      {"activity": "report data feed outage to supervisor", "signal": "stall", "quote": "The El Paso scrape was down from 5AM through the end of my night shift.", "actors": ["John Anderson", "Bill Williams"]}]},
+    {"id": "williams-w3/inbox/103.", "business": true, "observations": [
+      {"activity": "notify traders of schedule adjustment", "signal": "handoff", "quote": "Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE.", "actors": ["Lester Rawson"]}]},
+    {"id": "williams-w3/inbox/104.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/105.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/106.", "business": true, "observations": [
+      {"activity": "circulate market rule proposal summary", "signal": "handoff", "quote": "A more detailed version of CAISO's MD02 proposal was released on Wednesday.", "actors": ["Alan Comnes"]}]},
+    {"id": "williams-w3/inbox/107.", "business": true, "observations": [
+      {"activity": "send daily model file to counterparty", "signal": "occurrence", "quote": "Please find the enclosed attachment:", "actors": ["Bert Meyers"]}]},
+    {"id": "williams-w3/inbox/108.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/109.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/11.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/110.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/111.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/112.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/113.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/114.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/115.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/116.", "business": false, "observations": []},
+    {"id": "williams-w3/inbox/119.", "business": true, "observations": [
+      {"activity": "share reference documentation with team", "signal": "handoff", "quote": "I've put a copy of JP Morgan's RiskMetrics documentation on the P: drive", "actors": ["Tim Heizenrader"]}]},
+    {"id": "williams-w3/inbox/12.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/120.", "business": true, "observations": []},
+    {"id": "williams-w3/inbox/121.", "business": true, "observations": [
+      {"activity": "share agreement status file location", "signal": "handoff", "quote": "The master status file for NETCO transmission service agreements is located at", "actors": ["Steve Hall"]}]},
+    {"id": "williams-w3/inbox/122.", "business": true, "observations": [
+      {"activity": "reconstruct missing hourly deal sheet", "signal": "rework", "quote": "We are currently missing the deal sheet for 12/30/01 to 01/01/02.", "actors": ["Bill Williams", "Shift traders"]}]},
+    {"id": "williams-w3/inbox/123.", "business": true, "observations": [
+      {"activity": "reconcile counterparty schedule cuts", "signal": "manual_step", "quote": "please put all cuts and scheduling sheets in the accordion file on the RT overflow desk", "actors": ["Bill Williams", "Shift traders"]}]},
+    {"id": "williams-w3/inbox/124.", "business": true, "observations": [
+      {"activity": "coordinate shift swaps", "signal": "occurrence", "quote": "If you will be unable to work a shift it is your responsibility to find a replacement", "actors": ["Bill Williams", "Shift traders"]}]},
+    {"id": "williams-w3/inbox/125.", "business": true, "observations": [
+      {"activity": "correct import schedule in system", "signal": "rework", "quote": "ENRJ_CISO_8000 has been corrected for the whole day.", "actors": ["Craig Dean", "Bert Meyers"]}]},
+    {"id": "williams-w3/inbox/126.", "business": true, "observations": [
+      {"activity": "correct import schedule in system", "signal": "rework", "quote": "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.", "actors": ["Bert Meyers", "Craig Dean"]}]},
+    {"id": "williams-w3/inbox/127.", "business": true, "observations": [
+      {"activity": "restore original schedule after change", "signal": "rework", "quote": "Please be sure to reempliment the original schedule.", "actors": ["Bert Meyers", "Geir Solberg", "Bill Williams"]}]},
+    {"id": "williams-w3/inbox/128.", "business": false, "observations": []}
+  ]
 }

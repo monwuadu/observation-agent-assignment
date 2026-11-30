@@ -177,6 +177,19 @@ def test_artifact_citation_validation(mini):
     assert errs
 
 
+def test_artifact_citation_with_inner_quotes(tmp_path):
+    root = tmp_path / "corpus"
+    _write(root, "box/inbox/7.", msgid="7@x", date="Mon, 6 Mar 2000 04:35:00 -0800 (PST)",
+           subject="Q", body='Please mark the deal "evergreen" in Sitara today.')
+    ok = ('- [box/inbox/7.] "Please mark the deal "evergreen" in Sitara today."\n') * 3
+    cites, errs = validate_artifact_text(ok, root)
+    assert not errs and cites[0][1] == 'Please mark the deal "evergreen" in Sitara today.'
+    # The verbatim prefix must not carry an invented tail past validation.
+    bad = ('- [box/inbox/7.] "Please mark the deal "evergreen" and kill the old ticket."\n') * 3
+    _, errs = validate_artifact_text(bad, root)
+    assert errs
+
+
 # ---------------------------------------------------------------- arithmetic
 def test_span_floor_and_actual():
     assert span_months([]) == config.MIN_SPAN_MONTHS

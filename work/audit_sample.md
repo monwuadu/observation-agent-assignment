@@ -1,421 +1,421 @@
-# Semantic audit sample (seed 2026, 60 of 2426 shipped claims)
+# Semantic audit sample (seed 2026, 60 of 2069 shipped claims)
 
 ## C01
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: create or extend deal ticket | signal: stall
-message: corpus/farmer-d/logistics/1542.
-quote: "I have not been able to find this volume in Unify for either"
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: review swap profile with counterparty | signal: handoff
+message: corpus/farmer-d/logistics/197.
+quote: "Darren, Thanks for your patience. Call me when you have the time to go over this."
 
 ## C02
-process: P02 Trading book setup, flips and bankruptcy book moves
-process description: Book administrators set up and rename trading books, map traders and products to books, officialize books nightly, and move or flip deals between books, including moving terminated deals into the bankruptcy books. Requests arrive as lists of deals or books by email and repeat with every reorganization.
-activity: set up new counterparty and trading books | signal: occurrence
-message: corpus/giron-d/sent/653.
-quote: "I am going to set up a new counterparty in our system: Enovate LLC."
+process: P07 Daily P&L, position and credit reporting
+process description: Risk and desk staff produce and forward the daily credit report, daily position report, P&L, Schedule C and top-level adjustments, origination credits and month-end flash figures. It recurs every trading day and every close.
+activity: distribute daily credit report | signal: handoff
+message: corpus/giron-d/sent/264.
+quote: "Forwarded by Darron C Giron/HOU/ECT on"
 
 ## C03
-process: P11 HR, time, expense and survey administration
-process description: Employees and managers submit time reports, expense reports, monthly hours and activity driver surveys, time off requests, performance review inputs, staffing requests and interview arrangements. Each item recurs on a monthly or review cycle.
-activity: submit time report | signal: occurrence
-message: corpus/lokay-m/sent_items/92.
-quote: "I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15."
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: announce system maintenance outage | signal: occurrence
+message: corpus/williams-w3/sent_items/83.
+quote: "Please note Enpower will be shut down for maintenence during the coming Thanksgiving weekend."
 
 ## C04
-process: P09 Transport contract and capacity administration
-process description: Pipeline marketing and contract staff handle requests to raise or extend contract capacity, generate and execute amendments, change contract names and points, post capacity and rate matrices, and send the weekly capacity report for Transwestern. Requests come from shippers and the desk continuously.
-activity: assign transport contracts between entities | signal: handoff
-message: corpus/farmer-d/logistics/156.
-quote: "I would think that the first contract should go the AEP."
+process: P03 Meter volume reconciliation and allocation
+process description: Volume management and logistics reconcile meter volume variances, reallocate meter volumes to the correct contract or deal, chase flow with no deal or contract, fix bridgeback errors and approve volume write-offs. It recurs every production month at every meter that does not tie.
+activity: reconcile meter volume variance | signal: handoff
+message: corpus/farmer-d/logistics/1540.
+quote: "please check against your numbers ASAP"
 
 ## C05
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: request deal ticket correction | signal: rework
-message: corpus/giron-d/sent/680.
-quote: "Enron Canada purchase deal # 121397 Was 4.18427 should be 4.10185"
+process: P04 Gas nominations, pathing and transport contract changes
+process description: Schedulers receive daily and monthly nominations from customers and producers, change nominated volumes, path deals in Unify, and request contract capacity increases, amendments and terminations with pipelines. It recurs every gas day and every first-of-month.
+activity: send nomination changes spreadsheet | signal: occurrence
+message: corpus/farmer-d/logistics/816.
+quote: "(See attached file: HPL-Feb.xls)"
 
 ## C06
-process: P04 Meter volume allocation and imbalance reconciliation
-process description: Volume management and logistics reconcile meter volume variances, allocate production to deals and contracts, set up accounting arrangements, resolve pipeline imbalances and OBAs, and request approval to write off volumes to unaccounted for gas. It recurs every production month.
-activity: reconcile meter volume variance | signal: rework
-message: corpus/farmer-d/logistics/2035.
-quote: "In 05/00 the volumes were reversed from this deal."
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: request system access | signal: occurrence
+message: corpus/williams-w3/inbox/19.
+quote: "It is in the best interest of the Estate to keep these accounts active until the Estate has a solid alternative plan established!"
 
 ## C07
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: hand off on-call notes | signal: handoff
-message: corpus/farmer-d/logistics/210.
-quote: "Friday 3/23 - Received a page from Silver in Gas Control at 8:00 pm regarding the Gulf Plains Plant."
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: call in real-time schedule changes | signal: occurrence
+message: corpus/williams-w3/sent_items/487.
+quote: "These schedule changes must be called in. Just a reminder."
 
 ## C08
-process: P14 Curve, index and market information maintenance
-process description: Risk and market analysts set up and map price curves, explain curve validation changes, report index prices, and distribute daily market reports, regulatory updates and CAISO notices. It repeats daily and with each new location or rule change.
-activity: forward market redesign summary to team | signal: handoff
-message: corpus/williams-w3/sent_items/23.
-quote: "A more detailed version of CAISO's MD02 proposal was released on Wednesday."
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: announce system downtime | signal: occurrence
+message: corpus/williams-w3/sent_items/160.
+quote: "Enpower will be down from 5 AM to 7 AM."
 
 ## C09
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: coordinate meeting or schedule | signal: occurrence
-message: corpus/williams-w3/sent_items/74.
-quote: "Thanks for reserving the room."
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: handoff
+message: corpus/farmer-d/logistics/896.
+quote: "Can you please check into whether or not the below deals for the above meters"
 
 ## C10
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: coordinate meeting or schedule | signal: occurrence
-message: corpus/farmer-d/logistics/1463.
-quote: "I have an exit interview scheduled for 2pm on Fri."
+process: P04 Gas nominations, pathing and transport contract changes
+process description: Schedulers receive daily and monthly nominations from customers and producers, change nominated volumes, path deals in Unify, and request contract capacity increases, amendments and terminations with pipelines. It recurs every gas day and every first-of-month.
+activity: correct scheduling discrepancies in system | signal: rework
+message: corpus/farmer-d/logistics/1008.
+quote: "It is very important that King Ranch is accurately scheduled in the"
 
 ## C11
-process: P11 HR, time, expense and survey administration
-process description: Employees and managers submit time reports, expense reports, monthly hours and activity driver surveys, time off requests, performance review inputs, staffing requests and interview arrangements. Each item recurs on a monthly or review cycle.
-activity: route job opening to candidate | signal: handoff
-message: corpus/williams-w3/sent_items/204.
-quote: "Paul could likely do this, it does require a ton of hard work and is a difficult job."
+process: P03 Meter volume reconciliation and allocation
+process description: Volume management and logistics reconcile meter volume variances, reallocate meter volumes to the correct contract or deal, chase flow with no deal or contract, fix bridgeback errors and approve volume write-offs. It recurs every production month at every meter that does not tie.
+activity: send accumulated volume spreadsheet | signal: handoff
+message: corpus/farmer-d/logistics/1426.
+quote: "To: "'Silver Breaux HPL'" <SBreaux@enron.com>"
 
 ## C12
-process: P05 Pipeline outage and meter shut-in notices
-process description: Gas control, logistics and marketers notify producers, customers and the desk about pipeline maintenance outages, meter shut-ins, plant restarts and cuts, and work out which volumes are affected. Each outage repeats the same email notification round.
-activity: report meter shut-in and volume loss | signal: occurrence
-message: corpus/farmer-d/logistics/1209.
-quote: "The meter will remain shut-in until the dew point is within pipeline"
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket correction | signal: handoff
+message: corpus/farmer-d/logistics/173.
+quote: "this deal is in for 5322 and I confirmed 5323, do you mind if I up it one giant decatherm."
 
 ## C13
-process: P10 System access, outages and application support
-process description: Staff request and approve system access, password resets, trader ids, equipment and distribution list changes, and are notified of system outages, migrations and releases to test. These requests and notices repeat for every hire, move and release.
-activity: request system access | signal: handoff
-message: corpus/farmer-d/logistics/87.
-quote: "You have received this email because you are listed as a data approver."
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: update spreadsheet links after book change | signal: manual_step
+message: corpus/giron-d/inbox/50.
+quote: "you may need to edit your Copy Physical Macro in your P&L's"
 
 ## C14
-process: P04 Meter volume allocation and imbalance reconciliation
-process description: Volume management and logistics reconcile meter volume variances, allocate production to deals and contracts, set up accounting arrangements, resolve pipeline imbalances and OBAs, and request approval to write off volumes to unaccounted for gas. It recurs every production month.
-activity: reconcile meter volume variance | signal: occurrence
-message: corpus/lokay-m/sent_items/103.
-quote: "Can I have one for each of the following months for Mojave #56696 to confirm Scheduled volumes?"
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket price correction | signal: occurrence
+message: corpus/farmer-d/logistics/1519.
+quote: "Hesco is showing a price of $2.85 for tne 29 & 30"
 
 ## C15
-process: P06 Real-time power scheduling, checkout and congestion
-process description: The real-time and preschedule power desks report long and short positions, submit day-ahead and hour-ahead schedules to the CAISO, check out schedules with counterparties, buy transmission, record cuts, tags and congestion revenue on the inc and services sheets, and keep the EPE schedules and model correct. This happens every hour and every night.
-activity: notify group of position length or shortage | signal: handoff
-message: corpus/williams-w3/sent_items/496.
-quote: "We are long 25 mws 7-22 on Monday in SP-15 at $65."
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: reconcile dispatch quantity discrepancy with iso | signal: rework
+message: corpus/williams-w3/sent_items/234.
+quote: "It still is in the master file at 87.92."
 
 ## C16
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: create or extend deal ticket | signal: handoff
-message: corpus/farmer-d/logistics/1018.
-quote: "Can you see if it is o.k. to extend the deal for the rest of the month? It has flow every day after the 1st."
+process: P04 Gas nominations, pathing and transport contract changes
+process description: Schedulers receive daily and monthly nominations from customers and producers, change nominated volumes, path deals in Unify, and request contract capacity increases, amendments and terminations with pipelines. It recurs every gas day and every first-of-month.
+activity: estimate monthly nomination volumes | signal: occurrence
+message: corpus/farmer-d/logistics/1053.
+quote: "These are my estimates. The volumes for April at T-ville and Colorado RS are"
 
 ## C17
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: update deal ticket with system ids | signal: handoff
-message: corpus/giron-d/sent/549.
-quote: "Please update the deal with the EOL and Sitara number."
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: coordinate meeting or schedule | signal: occurrence
+message: corpus/williams-w3/sent_items/484.
+quote: "There will be a Real-Time Group Meeting on July 9th at 4:30."
 
 ## C18
-process: P03 Gas nominations and pathing
-process description: Schedulers submit daily and monthly gas nominations, change nominated volumes, estimate first-of-month volumes, and path unpathed deals in Unify, clearing bridge-back errors along the way. It recurs every gas day and every month.
-activity: change nomination volume | signal: handoff
-message: corpus/farmer-d/logistics/131.
-quote: "Could we please make the appropriate nomination change and also let me know how we plan to price the buyback."
-
-## C19
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: create or extend deal ticket | signal: occurrence
-message: corpus/farmer-d/logistics/1304.
-quote: "It's been created - sitara # 343421"
-
-## C20
-process: P10 System access, outages and application support
-process description: Staff request and approve system access, password resets, trader ids, equipment and distribution list changes, and are notified of system outages, migrations and releases to test. These requests and notices repeat for every hire, move and release.
-activity: request system application support | signal: handoff
-message: corpus/williams-w3/sent_items/64.
-quote: "I need your help with some Enpower applications."
-
-## C21
-process: P06 Real-time power scheduling, checkout and congestion
-process description: The real-time and preschedule power desks report long and short positions, submit day-ahead and hour-ahead schedules to the CAISO, check out schedules with counterparties, buy transmission, record cuts, tags and congestion revenue on the inc and services sheets, and keep the EPE schedules and model correct. This happens every hour and every night.
-activity: brief group on generator dispatch handover | signal: handoff
-message: corpus/williams-w3/sent_items/386.
-quote: "We will be taking over the dispatch of Enron Canada Corp.'s Sundance 3 and 4 units"
-
-## C22
-process: P11 HR, time, expense and survey administration
-process description: Employees and managers submit time reports, expense reports, monthly hours and activity driver surveys, time off requests, performance review inputs, staffing requests and interview arrangements. Each item recurs on a monthly or review cycle.
-activity: approve time off request | signal: occurrence
-message: corpus/williams-w3/sent_items/221.
-quote: "I'm going to leave today for about an hour and a half for a dentist's appointment."
-
-## C23
-process: P07 Daily P&L, position and credit reporting
-process description: Risk staff send and approve the daily P&L, daily position report and credit report, explain top-level adjustments and Schedule C moves, and answer exposure questions by counterparty. The cycle repeats every trading day.
-activity: report east desk pnl summary | signal: occurrence
-message: corpus/giron-d/inbox/36.
-quote: "There is a P&L Summary for east desk in the Netco directory"
-
-## C24
-process: P04 Meter volume allocation and imbalance reconciliation
-process description: Volume management and logistics reconcile meter volume variances, allocate production to deals and contracts, set up accounting arrangements, resolve pipeline imbalances and OBAs, and request approval to write off volumes to unaccounted for gas. It recurs every production month.
-activity: resolve pipeline imbalance | signal: rework
-message: corpus/farmer-d/logistics/1433.
-quote: "I thought the imbalance report I got this Wed was pretty sad. Some of the"
-
-## C25
-process: P08 Counterparty settlement and invoice disputes
-process description: Settlements and logistics resolve disputes over prior month adjustments, unbilled spot sales, unpaid or suspended payments, invoice price differences and pipeline charges, pulling deal records and sometimes trader tapes. Each dispute is worked case by case with the counterparty and the trader.
-activity: resolve prior month adjustment dispute | signal: rework
-message: corpus/williams-w3/sent_items/442.
-quote: "Why does a change in counterparty result in a loss of revenue?"
-
-## C26
-process: P03 Gas nominations and pathing
-process description: Schedulers submit daily and monthly gas nominations, change nominated volumes, estimate first-of-month volumes, and path unpathed deals in Unify, clearing bridge-back errors along the way. It recurs every gas day and every month.
-activity: path unpathed deals for monthly nomination | signal: rework
-message: corpus/farmer-d/logistics/733.
-quote: "I changed a path you created for meter #: 1040 for 90,000/d to an incorrect contract {k#: 218}."
-
-## C27
-process: P02 Trading book setup, flips and bankruptcy book moves
-process description: Book administrators set up and rename trading books, map traders and products to books, officialize books nightly, and move or flip deals between books, including moving terminated deals into the bankruptcy books. Requests arrive as lists of deals or books by email and repeat with every reorganization.
-activity: confirm trader list for desk | signal: occurrence
-message: corpus/giron-d/inbox/66.
-quote: "Send me a final list of who will be trading on your desk."
-
-## C28
-process: P13 Month-end close, origination and audit support
-process description: Accounting and risk staff close the month by reconciling the flash to actuals, origination credit, intercompany and ledger variances, cost allocations and budgets, and provide documentation and P&L top sheets to auditors. It recurs every month-end and audit cycle.
-activity: report top customers list | signal: rework
-message: corpus/farmer-d/logistics/844.
-quote: "I need the the twenty biggest customers on the purchase side."
-
-## C29
-process: P13 Month-end close, origination and audit support
-process description: Accounting and risk staff close the month by reconciling the flash to actuals, origination credit, intercompany and ledger variances, cost allocations and budgets, and provide documentation and P&L top sheets to auditors. It recurs every month-end and audit cycle.
-activity: report pipeline penalty charges by deal | signal: stall
-message: corpus/giron-d/sent/179.
-quote: "Here's what we have so far... I thought Lisa copied you also - sorry for the delay."
-
-## C30
-process: P09 Transport contract and capacity administration
-process description: Pipeline marketing and contract staff handle requests to raise or extend contract capacity, generate and execute amendments, change contract names and points, post capacity and rate matrices, and send the weekly capacity report for Transwestern. Requests come from shippers and the desk continuously.
-activity: assign marketing contact for new customer | signal: handoff
-message: corpus/lokay-m/inbox/15.
-quote: "Looking for a volunteer to market TW to this new power plant so that they will take the supplies off our pipe."
-
-## C31
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: override zero volumes feeding deal tickets | signal: handoff
-message: corpus/farmer-d/logistics/936.
-quote: "so systematically, no information equals zero."
-
-## C32
-process: P02 Trading book setup, flips and bankruptcy book moves
-process description: Book administrators set up and rename trading books, map traders and products to books, officialize books nightly, and move or flip deals between books, including moving terminated deals into the bankruptcy books. Requests arrive as lists of deals or books by email and repeat with every reorganization.
-activity: move deals into bankruptcy books | signal: handoff
-message: corpus/farmer-d/logistics/2.
-quote: "Here are some more deals to move into the bankruptcy books."
-
-## C33
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: request deal ticket correction | signal: rework
-message: corpus/farmer-d/logistics/1204.
-quote: "how do I correct this since the deal ticket is protected???"
-
-## C34
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: coordinate meeting or schedule | signal: occurrence
-message: corpus/farmer-d/logistics/186.
-quote: "Please plan to attend a meeting with Brian Redmond and Bob Hall on Thursday at 4:00 in conference room 3567."
-
-## C35
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: hand off on-call notes | signal: handoff
-message: corpus/farmer-d/logistics/940.
-quote: "In my absence please call Jackie Young @ 3-9497."
-
-## C36
-process: P07 Daily P&L, position and credit reporting
-process description: Risk staff send and approve the daily P&L, daily position report and credit report, explain top-level adjustments and Schedule C moves, and answer exposure questions by counterparty. The cycle repeats every trading day.
-activity: send daily p&l report | signal: occurrence
-message: corpus/giron-d/sent/703.
-quote: "I held back $1,087,409 from the MEH book."
-
-## C37
-process: P03 Gas nominations and pathing
-process description: Schedulers submit daily and monthly gas nominations, change nominated volumes, estimate first-of-month volumes, and path unpathed deals in Unify, clearing bridge-back errors along the way. It recurs every gas day and every month.
-activity: confirm monthly delivery volumes | signal: handoff
-message: corpus/farmer-d/logistics/120.
-quote: "I want to confirm the May MidCon volumes for Mobil"
-
-## C38
-process: P10 System access, outages and application support
-process description: Staff request and approve system access, password resets, trader ids, equipment and distribution list changes, and are notified of system outages, migrations and releases to test. These requests and notices repeat for every hire, move and release.
-activity: resolve user profile mapping error | signal: handoff
-message: corpus/williams-w3/inbox/60.
-quote: "This occurs when your H drive is not mapped."
-
-## C39
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: request deal rebook to correct counterparty | signal: handoff
-message: corpus/giron-d/sent/153.
-quote: "Coral Energy Resources, L.P. qW4526.1 Rebook to Coral Energy Holding, L.P."
-
-## C40
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: coordinate meeting or schedule | signal: occurrence
-message: corpus/williams-w3/inbox/47.
-quote: "Please reply to this e-mail if you will be attending."
-
-## C41
-process: P07 Daily P&L, position and credit reporting
-process description: Risk staff send and approve the daily P&L, daily position report and credit report, explain top-level adjustments and Schedule C moves, and answer exposure questions by counterparty. The cycle repeats every trading day.
-activity: forward daily credit report to team | signal: handoff
-message: corpus/giron-d/sent/14.
-quote: "Forwarded by Darron C Giron/HOU/ECT on 05/07/2001"
-
-## C42
-process: P06 Real-time power scheduling, checkout and congestion
-process description: The real-time and preschedule power desks report long and short positions, submit day-ahead and hour-ahead schedules to the CAISO, check out schedules with counterparties, buy transmission, record cuts, tags and congestion revenue on the inc and services sheets, and keep the EPE schedules and model correct. This happens every hour and every night.
-activity: submit hour-ahead schedule | signal: occurrence
-message: corpus/williams-w3/sent_items/296.
-quote: "Phil Platter will be scheduling the purchase from NCPA in CAPS and submitting an HA 24 schedule."
-
-## C43
-process: P13 Month-end close, origination and audit support
-process description: Accounting and risk staff close the month by reconciling the flash to actuals, origination credit, intercompany and ledger variances, cost allocations and budgets, and provide documentation and P&L top sheets to auditors. It recurs every month-end and audit cycle.
-activity: report monthly flash completion status | signal: stall
-message: corpus/giron-d/sent/430.
-quote: "Nagesh is waiting for me to give him the O.K."
-
-## C44
-process: P13 Month-end close, origination and audit support
-process description: Accounting and risk staff close the month by reconciling the flash to actuals, origination credit, intercompany and ledger variances, cost allocations and budgets, and provide documentation and P&L top sheets to auditors. It recurs every month-end and audit cycle.
-activity: reconcile flash estimate to actuals | signal: occurrence
-message: corpus/farmer-d/logistics/1340.
-quote: "but I don't see anything coming through in Unify"
-
-## C45
-process: P10 System access, outages and application support
-process description: Staff request and approve system access, password resets, trader ids, equipment and distribution list changes, and are notified of system outages, migrations and releases to test. These requests and notices repeat for every hire, move and release.
-activity: request system access extension | signal: occurrence
-message: corpus/williams-w3/inbox/20.
-quote: "I do not feel that the accounts for the resources should be disabled."
-
-## C46
-process: P14 Curve, index and market information maintenance
-process description: Risk and market analysts set up and map price curves, explain curve validation changes, report index prices, and distribute daily market reports, regulatory updates and CAISO notices. It repeats daily and with each new location or rule change.
-activity: distribute daily energy market report | signal: occurrence
-message: corpus/williams-w3/inbox/62.
-quote: "Western Pre-Scheduled Firm Electricity Prices($/MWh)"
-
-## C47
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: create or extend deal ticket | signal: handoff
-message: corpus/farmer-d/logistics/1221.
-quote: "Could you please create a deal for this?"
-
-## C48
-process: P08 Counterparty settlement and invoice disputes
-process description: Settlements and logistics resolve disputes over prior month adjustments, unbilled spot sales, unpaid or suspended payments, invoice price differences and pipeline charges, pulling deal records and sometimes trader tapes. Each dispute is worked case by case with the counterparty and the trader.
-activity: resolve prior month adjustment dispute | signal: stall
-message: corpus/williams-w3/sent_items/424.
-quote: "I am still having a problem with the WBOM $108,000 as you are aware."
-
-## C49
-process: P05 Pipeline outage and meter shut-in notices
-process description: Gas control, logistics and marketers notify producers, customers and the desk about pipeline maintenance outages, meter shut-ins, plant restarts and cuts, and work out which volumes are affected. Each outage repeats the same email notification round.
-activity: hand off customer pressure issue notes | signal: handoff
-message: corpus/farmer-d/logistics/890.
-quote: "This is message #2."
-
-## C50
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
 activity: coordinate meeting or schedule | signal: occurrence
 message: corpus/giron-d/sent/239.
 quote: "I will be able to interview at either time."
 
+## C19
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: handoff
+message: corpus/farmer-d/logistics/755.
+quote: "Can you please extend the deal thru 2-1-00 to cover this small volume?"
+
+## C20
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: coordinate meeting or schedule | signal: occurrence
+message: corpus/lokay-m/sent_items/136.
+quote: "Let's get together to discuss the above storage project, benefits, risks, and basic strategy for TW."
+
+## C21
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: stall
+message: corpus/farmer-d/logistics/95.
+quote: "I have not heard back from Mike Olsen on this. Can you extend this deal for me?"
+
+## C22
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket correction | signal: occurrence
+message: corpus/giron-d/sent/508.
+quote: "Could you please change its price to 4.417791 (S#27239)?"
+
+## C23
+process: P02 Trading book, curve and mapping administration
+process description: Book administrators set up new trading books, move or flip deals between books (including into the bankruptcy books), maintain curve and product mappings, and officialize books nightly. It recurs with every reorganization, new desk, new curve and terminated counterparty.
+activity: add new curves to system | signal: handoff
+message: corpus/giron-d/sent/573.
+quote: "I have added two curves in Publ Names: WY/WELLHEAD and WY/MKTZONE."
+
+## C24
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: update deal volumes or amounts in system | signal: handoff
+message: corpus/giron-d/sent/762.
+quote: "Can you update for transport? Sitara #131389 (North Shore) and #131405"
+
+## C25
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: handoff
+message: corpus/farmer-d/logistics/1404.
+quote: "Daren - can you get a deal set up for meter 6879 for Sept. 00? There is flow"
+
+## C26
+process: P13 Audit, liquidation and valuation support requests
+process description: Risk and accounting staff answer auditor and accounting requests for deal documentation, P&L top sheets, liquidation support and MTM valuations. It recurs at each audit, close and valuation request.
+activity: send deal valuation files to colleague | signal: stall
+message: corpus/giron-d/sent/423.
+quote: "The file is too large to email."
+
+## C27
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: handoff
+message: corpus/farmer-d/logistics/148.
+quote: "I need deal ticket 745546 extended on both ends."
+
+## C28
+process: P07 Daily P&L, position and credit reporting
+process description: Risk and desk staff produce and forward the daily credit report, daily position report, P&L, Schedule C and top-level adjustments, origination credits and month-end flash figures. It recurs every trading day and every close.
+activity: send financial deal position file | signal: stall
+message: corpus/giron-d/inbox/78.
+quote: "Here is the file. It contains only financial trades in the active NG-PRICE book."
+
+## C29
+process: P02 Trading book, curve and mapping administration
+process description: Book administrators set up new trading books, move or flip deals between books (including into the bankruptcy books), maintain curve and product mappings, and officialize books nightly. It recurs with every reorganization, new desk, new curve and terminated counterparty.
+activity: move deals between books | signal: handoff
+message: corpus/giron-d/inbox/55.
+quote: "Here are a few more stragglers to move into the bankruptcy books:"
+
+## C30
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: approve scheduled system outage | signal: handoff
+message: corpus/williams-w3/sent_items/29.
+quote: "Real-Time is on board and is comfortable with this...any questions from settlements?"
+
+## C31
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: enroll in training class | signal: occurrence
+message: corpus/farmer-d/logistics/2053.
+quote: "Stacey Neuweiler is enrolled in Communicating Effectively"
+
+## C32
+process: P07 Daily P&L, position and credit reporting
+process description: Risk and desk staff produce and forward the daily credit report, daily position report, P&L, Schedule C and top-level adjustments, origination credits and month-end flash figures. It recurs every trading day and every close.
+activity: adjust schedule c amount | signal: occurrence
+message: corpus/giron-d/sent/200.
+quote: "We are taking $100M to Schedule C tonight."
+
+## C33
+process: P05 Pipeline outage, meter shut-in and supply cut notices
+process description: Gas control, logistics and marketers relay planned maintenance outages, pigging, meter shut-ins, plant outages, new wells and supply cuts to schedulers, producers and traders, and work out which meters and nominations are affected. It recurs with every field and pipeline event.
+activity: report plant outage affecting flow | signal: occurrence
+message: corpus/farmer-d/logistics/1128.
+quote: "The MTBE plant went down about 1 a.m. on Saturday morning, May 20, as a"
+
+## C34
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: handoff
+message: corpus/giron-d/sent/676.
+quote: "Do you have a ticket for the above referenced deal? I am trying to find"
+
+## C35
+process: P06 Counterparty price, invoice and imbalance disputes
+process description: Logistics, settlements and traders resolve pipeline imbalances, counterparty price and invoice disputes, unbilled or unpaid sales and prior month adjustments by comparing deal tickets against counterparty statements. It recurs every settlement cycle for every deal that does not tie to the invoice.
+activity: locate deal for counterparty invoice | signal: stall
+message: corpus/giron-d/sent/630.
+quote: "Trying to wrap up as much as I can before my last day on Friday. Have you"
+
+## C36
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: report short position to desk | signal: handoff
+message: corpus/williams-w3/sent_items/310.
+quote: "We are short 25 mws in SP15 at $43 for Tuesday."
+
+## C37
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: coordinate meeting or schedule | signal: occurrence
+message: corpus/williams-w3/inbox/27.
+quote: "Please let me know if you will not be able to attend this session."
+
+## C38
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: stall
+message: corpus/farmer-d/logistics/1485.
+quote: "Daren - What is the status of meter 6387?"
+
+## C39
+process: P04 Gas nominations, pathing and transport contract changes
+process description: Schedulers receive daily and monthly nominations from customers and producers, change nominated volumes, path deals in Unify, and request contract capacity increases, amendments and terminations with pipelines. It recurs every gas day and every first-of-month.
+activity: request contract name change | signal: handoff
+message: corpus/lokay-m/sent_items/149.
+quote: "Can we update the name from BURLINGTON RESOURCES TRADING, INC. to BURLINGTON RESOURCES Gathering, INC."
+
+## C40
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: announce trading procedure changes to group | signal: occurrence
+message: corpus/williams-w3/sent_items/65.
+quote: "we can only purchase up to 100 mws from APS transmission."
+
+## C41
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: create or extend deal ticket | signal: occurrence
+message: corpus/farmer-d/logistics/191.
+quote: "We unpathed the gathering agreement and brokered the HPL purchase to the TU tickets"
+
+## C42
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: confirm trader system setup | signal: stall
+message: corpus/williams-w3/inbox/56.
+quote: "If you're receiving this email its because we're still waiting on a response from you."
+
+## C43
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: communicate trading procedure with affiliate | signal: handoff
+message: corpus/williams-w3/sent_items/488.
+quote: "Going forward we will be transacting with Enron Canada Corp on an over-the-counter basis."
+
+## C44
+process: P08 Pipeline capacity, flow and volume reports
+process description: Transwestern and HPL staff compile and send the weekly capacity report, daily and month-to-date flow numbers, capacity postings, contract status and expiration reports, and monthly volume and storage spreadsheets. It recurs on a fixed daily, weekly or monthly calendar.
+activity: send weekly capacity report | signal: occurrence
+message: corpus/lokay-m/sent_items/146.
+quote: "Transwestern's average deliveries to California were 989 MMBtu/d (91%), with San Juan lateral throughput at 877 MMBtu/d."
+
+## C45
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket correction | signal: rework
+message: corpus/farmer-d/logistics/985.
+quote: "separating the Carthage meter to a new ticket."
+
+## C46
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: request system access | signal: handoff
+message: corpus/williams-w3/inbox/17.
+quote: "What do we need to do to make sure these accounts stay active past Sunday?"
+
+## C47
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: notify iso of generator outage | signal: occurrence
+message: corpus/williams-w3/sent_items/409.
+quote: "We will continue our practice of notifying the CAISO as soon as possible regarding outages."
+
+## C48
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket correction | signal: handoff
+message: corpus/farmer-d/logistics/113.
+quote: "I needed the demand charge for April entered on supply deal 229758."
+
+## C49
+process: P08 Pipeline capacity, flow and volume reports
+process description: Transwestern and HPL staff compile and send the weekly capacity report, daily and month-to-date flow numbers, capacity postings, contract status and expiration reports, and monthly volume and storage spreadsheets. It recurs on a fixed daily, weekly or monthly calendar.
+activity: report daily actual flow volumes | signal: occurrence
+message: corpus/farmer-d/logistics/821.
+quote: "I have updated the flow volumes for HL&P"
+
+## C50
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: hand off on-call notes | signal: handoff
+message: corpus/farmer-d/logistics/2007.
+quote: "Here is the weekend calls"
+
 ## C51
-process: P11 HR, time, expense and survey administration
-process description: Employees and managers submit time reports, expense reports, monthly hours and activity driver surveys, time off requests, performance review inputs, staffing requests and interview arrangements. Each item recurs on a monthly or review cycle.
-activity: collect staff contact information | signal: stall
-message: corpus/williams-w3/sent_items/15.
-quote: "Your cell phone is not working or has been disconnected and I have no way to reach you."
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: add comments to flexible product tickets | signal: handoff
+message: corpus/farmer-d/logistics/1248.
+quote: "I stressed to the Sitara/EOL folks the importance of adding comments"
 
 ## C52
-process: P01 Deal ticket entry and correction
-process description: Logistics, risk and settlements staff ask for deal tickets to be created, extended, rebooked to the right counterparty, killed or corrected for price, delivery point, volume or demand charge, mostly in Sitara and Enpower. It recurs because tickets entered at trade time are incomplete or wrong and downstream scheduling and settlement depend on them.
-activity: create or extend deal ticket | signal: handoff
-message: corpus/farmer-d/logistics/1514.
-quote: "I need HPL Sales and Purchases, back dated to 8/99 between HPL and TECO to"
+process: P10 System access, outage and migration support
+process description: Staff request system access and password changes, announce system downtime, test new releases, and handle migration of users, files and spreadsheets to new environments (Netco, UBS). It recurs with every new hire, release and system change.
+activity: communicate data scrape url change | signal: handoff
+message: corpus/williams-w3/inbox/80.
+quote: "Click on current.asp to have the page automatically refresh."
 
 ## C53
-process: P10 System access, outages and application support
-process description: Staff request and approve system access, password resets, trader ids, equipment and distribution list changes, and are notified of system outages, migrations and releases to test. These requests and notices repeat for every hire, move and release.
-activity: review system change proposal | signal: handoff
-message: corpus/farmer-d/logistics/672.
-quote: "Would you please forward comments to your manager."
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: verify counterparty schedules in real time | signal: manual_step
+message: corpus/williams-w3/sent_items/36.
+quote: "Lets keep checking TNP schedules real-time to minimize inadverdant on this sale."
 
 ## C54
-process: P09 Transport contract and capacity administration
-process description: Pipeline marketing and contract staff handle requests to raise or extend contract capacity, generate and execute amendments, change contract names and points, post capacity and rate matrices, and send the weekly capacity report for Transwestern. Requests come from shippers and the desk continuously.
-activity: resolve fuel allocation on transport contract | signal: stall
-message: corpus/farmer-d/logistics/1146.
-quote: "Can you let me know if we need to book fuel on this contract and what needs"
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: coordinate meeting or schedule | signal: handoff
+message: corpus/farmer-d/logistics/2059.
+quote: "Heather will be calling each of up to set up a time to discuss your review"
 
 ## C55
-process: P11 HR, time, expense and survey administration
-process description: Employees and managers submit time reports, expense reports, monthly hours and activity driver surveys, time off requests, performance review inputs, staffing requests and interview arrangements. Each item recurs on a monthly or review cycle.
-activity: respond to job candidate inquiry | signal: handoff
-message: corpus/williams-w3/sent_items/190.
-quote: "I will be putting them in front of Julie Kearney in our HR department and will be getting the process started."
+process: P06 Counterparty price, invoice and imbalance disputes
+process description: Logistics, settlements and traders resolve pipeline imbalances, counterparty price and invoice disputes, unbilled or unpaid sales and prior month adjustments by comparing deal tickets against counterparty statements. It recurs every settlement cycle for every deal that does not tie to the invoice.
+activity: resolve prior month adjustment dispute | signal: stall
+message: corpus/williams-w3/sent_items/424.
+quote: "I am still having a problem with the WBOM $108,000 as you are aware."
 
 ## C56
-process: P08 Counterparty settlement and invoice disputes
-process description: Settlements and logistics resolve disputes over prior month adjustments, unbilled spot sales, unpaid or suspended payments, invoice price differences and pipeline charges, pulling deal records and sometimes trader tapes. Each dispute is worked case by case with the counterparty and the trader.
-activity: resolve prior month adjustment dispute | signal: rework
-message: corpus/williams-w3/sent_items/435.
-quote: "If this deal was zeroed out (and it has been after the fact), then we should also have received a credit"
+process: P11 Meetings, training, staffing and desk coverage
+process description: Managers and staff schedule meetings and training sessions, hand off on-call notes and desk coverage during absences, swap shifts, and coordinate hiring and analyst staffing. It recurs every week and every absence.
+activity: coordinate meeting or schedule | signal: occurrence
+message: corpus/farmer-d/logistics/842.
+quote: "Please hold Thursday, March 9th 11:30 - 5:00 pm as Tentative for the Follow"
 
 ## C57
-process: P09 Transport contract and capacity administration
-process description: Pipeline marketing and contract staff handle requests to raise or extend contract capacity, generate and execute amendments, change contract names and points, post capacity and rate matrices, and send the weekly capacity report for Transwestern. Requests come from shippers and the desk continuously.
-activity: notify customers of available capacity posting | signal: occurrence
-message: corpus/lokay-m/sent_items/37.
-quote: "Due today at 5:00...hope you guys bid!"
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: request deal ticket correction | signal: occurrence
+message: corpus/farmer-d/logistics/1980.
+quote: "I am updating deal ticket 503046, the HPL sale to El Paso Merchant to move all 10M of the sale to Meter 3500 effective today's gas day."
 
 ## C58
-process: P03 Gas nominations and pathing
-process description: Schedulers submit daily and monthly gas nominations, change nominated volumes, estimate first-of-month volumes, and path unpathed deals in Unify, clearing bridge-back errors along the way. It recurs every gas day and every month.
-activity: change nomination volume | signal: handoff
-message: corpus/farmer-d/logistics/866.
-quote: "They would like to drop the volume again to 4400."
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: coordinate weekend scheduling coverage | signal: handoff
+message: corpus/williams-w3/sent_items/288.
+quote: "Beginning tomorrow, August 25th, we will be scheduling for California on Saturday and Sunday."
 
 ## C59
-process: P14 Curve, index and market information maintenance
-process description: Risk and market analysts set up and map price curves, explain curve validation changes, report index prices, and distribute daily market reports, regulatory updates and CAISO notices. It repeats daily and with each new location or rule change.
-activity: send curve files status | signal: handoff
-message: corpus/giron-d/inbox/140.
-quote: "Attached are the Central Curve files and their status (old/new)."
+process: P09 West real-time power scheduling and CAISO settlement
+process description: The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.
+activity: report actual generator output to bpa | signal: rework
+message: corpus/williams-w3/sent_items/356.
+quote: "We must call Grays Harbor and Frontier at the top of EVERY hour."
 
 ## C60
-process: P12 Desk coverage, on-call handoffs and meetings
-process description: Desk staff set up meetings and training, hand off on-call notes and desk coverage during absences, publish shift schedules and contact lists, and reassign duties when people move. This coordination recurs every week and every absence.
-activity: coordinate meeting or schedule | signal: occurrence
-message: corpus/williams-w3/sent_items/260.
-quote: "Do they HAVE to come on the morning of the 20th or 21st? Could they come the morning of the 19th?"
+process: P01 Deal ticket entry, extension and correction in Sitara
+process description: Logistics and risk staff ask each other to create, extend, reprice, rebook, kill or zero out deal tickets in Sitara so that volumes, prices and counterparties match what actually flowed or was agreed. It recurs daily because tickets set up wrong or expiring keep volumes from pulling through.
+activity: consolidate deal tickets to match contract | signal: rework
+message: corpus/farmer-d/logistics/948.
+quote: "I combined the tickets for the Southern Union plants at Port Arthur and"

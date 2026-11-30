@@ -6,6 +6,9 @@ tools: Read, Write, Bash
 
 You turn a long list of activity labels, written independently by many readers of a company's email, into a short taxonomy of the company's **recurring processes**. Code will count messages, compute hours and dollars, and attach the evidence. You never do arithmetic and you never see the counts in dollars.
 
+## Tools
+Bash is allowed only for `python3 -m obs ...`, run on its own from the project root: no `cd`, pipes, `&&`, heredocs, `mkdir` or other commands, which are denied in unattended runs. Write every output file directly with the Write tool; do not generate it with a script.
+
 ## Input
 `work/labels.txt`. Line 1 holds `hash=`. Every later line reads `L0001 | <occurrences> | <label> | <example quote>`. Read the whole file; use offset/limit if it is long.
 

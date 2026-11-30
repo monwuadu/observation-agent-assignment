@@ -1,37 +1,37 @@
 {
  "process": {
-  "id": "P06",
-  "name": "Real-time power scheduling, checkout and congestion",
-  "description": "The real-time and preschedule power desks report long and short positions, submit day-ahead and hour-ahead schedules to the CAISO, check out schedules with counterparties, buy transmission, record cuts, tags and congestion revenue on the inc and services sheets, and keep the EPE schedules and model correct. This happens every hour and every night.",
+  "id": "P09",
+  "name": "West real-time power scheduling and CAISO settlement",
+  "description": "The real-time and short-term West power desks preschedule and tag energy, report short and long positions, enter Enpower deals, check out schedules with counterparties and the CAISO, and reconcile congestion and ancillary service revenue with settlements. It recurs every hour and every shift.",
   "handling_type": "nomination_scheduling",
-  "automation": "Feed Enpower deals straight into CAPS and the ISO schedule templates, and reconcile ISO finals, tags and congestion awards against scheduled deals automatically instead of on spreadsheets and email."
+  "automation": "Feed schedules, cuts and congestion awards directly from Enpower into the scheduling and settlement sheets (the Enpower to CAPS transfer and inc sheet) so checkouts and revenue tracking come from one record instead of emails."
  },
  "numbers": {
-  "touches": 190,
-  "stalls": 43,
-  "monthly_touches": 24.05,
-  "hours_month": 5.12,
-  "usd_month": 434.91
+  "touches": 191,
+  "stalls": 47,
+  "monthly_touches": 24.18,
+  "hours_month": 5.22,
+  "usd_month": 443.93
  },
  "senders": [
   {
    "who": "Williams III, Bill",
-   "n": 170
+   "n": 171
   },
   {
    "who": "Meyers, Albert",
    "n": 7
   },
   {
-   "who": "Anderson, John",
+   "who": "CRCommunications",
    "n": 2
   },
   {
-   "who": "Frihart, Bryant",
+   "who": "Rawson, Lester",
    "n": 1
   },
   {
-   "who": "Rawson, Lester",
+   "who": "Hall, Steve C. (Legal)",
    "n": 1
   }
  ],
@@ -60,14 +60,14 @@
    ]
   },
   {
-   "subject": "Short for Friday and Saturday",
+   "subject": "",
    "messages": 3,
-   "days": 0.0,
+   "days": 3.6,
    "has_reply": true,
    "ids": [
-    "williams-w3/sent_items/405.",
-    "williams-w3/sent_items/404.",
-    "williams-w3/sent_items/403."
+    "williams-w3/sent_items/381.",
+    "williams-w3/sent_items/379.",
+    "williams-w3/sent_items/367."
    ]
   }
  ],
@@ -82,28 +82,46 @@
    "from": "Williams III, Bill"
   },
   {
-   "msg": "williams-w3/sent_items/505.",
-   "quote": "There is a 2 week gap in the database between current and archived records.",
+   "msg": "williams-w3/sent_items/456.",
+   "quote": "the people who need the sheet are still not getting it - namely, Brooklyn Couch and Ainsley Gaddis.",
    "signal": "stall",
-   "activity": "maintain shared scheduling database",
-   "date": "2001-06-13",
-   "subject": "RE: Do you know who..",
+   "activity": "send daily ees model sheet",
+   "date": "2001-06-28",
+   "subject": "RE: EES for 06/27/01",
    "from": "Williams III, Bill"
   },
   {
-   "msg": "williams-w3/sent_items/474.",
-   "quote": "We have asked every single counterparty in the NW to sell us energy.",
+   "msg": "williams-w3/sent_items/417.",
+   "quote": "Even if there are no variances, please complete the July EPE Reconciliation sheet going forward.",
    "signal": "stall",
-   "activity": "source energy to cover counterparty imbalance",
-   "date": "2001-06-22",
-   "subject": "RE: Montana Power Company (MPC) Energy Imbalance",
+   "activity": "complete daily reconciliation sheet",
+   "date": "2001-07-10",
+   "subject": "EPE Reconciliation Sheet",
    "from": "Williams III, Bill"
+  },
+  {
+   "msg": "williams-w3/inbox/136.",
+   "quote": "I just tested the schedule pull again and found one more deal type we need to exclude - ANNUITIES.",
+   "signal": "rework",
+   "activity": "correct schedule pull query exclusions",
+   "date": "2001-12-07",
+   "subject": "RE: Spreadsheet.",
+   "from": "Amador, Susan"
+  },
+  {
+   "msg": "williams-w3/inbox/137.",
+   "quote": "I just tested the schedule pull again and found one more deal type we need to exclude - ANNUITIES.",
+   "signal": "rework",
+   "activity": "correct schedule pull query exclusions",
+   "date": "2001-12-07",
+   "subject": "RE: Spreadsheet.",
+   "from": "Symes, Kate"
   },
   {
    "msg": "williams-w3/inbox/125.",
    "quote": "ENRJ_CISO_8000 has been corrected for the whole day.",
    "signal": "rework",
-   "activity": "correct hourly import schedule",
+   "activity": "correct import schedule in system",
    "date": "2002-01-02",
    "subject": "FW: Imports for 01/02/02 @ Mead",
    "from": "Dean, Craig"
@@ -112,7 +130,7 @@
    "msg": "williams-w3/inbox/126.",
    "quote": "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.",
    "signal": "rework",
-   "activity": "correct hourly import schedule",
+   "activity": "correct import schedule in system",
    "date": "2002-01-02",
    "subject": "Imports for 01/02/02 @ Mead",
    "from": "Meyers, Albert"
@@ -121,25 +139,16 @@
    "msg": "williams-w3/inbox/127.",
    "quote": "Please be sure to reempliment the original schedule.",
    "signal": "rework",
-   "activity": "move day-ahead schedule to hour-ahead market",
+   "activity": "restore original schedule after change",
    "date": "2002-01-02",
    "subject": "DA ahead Cali schedule taken to the HA market 01/02/02",
    "from": "Meyers, Albert"
   },
   {
-   "msg": "williams-w3/inbox/102.",
-   "quote": "I was not able to download HA finals from the ISO and finals were not created.",
-   "signal": "stall",
-   "activity": "download hour-ahead final schedules from iso",
-   "date": "2002-01-20",
-   "subject": "Problems on Saturday",
-   "from": "Anderson, John"
-  },
-  {
    "msg": "williams-w3/inbox/93.",
-   "quote": "Therefore, there were no DA or HA finals created for 1/27 or the 1/28.",
+   "quote": "When importing DA finals I received a \"Can't find Netscape Navigator\" error.",
    "signal": "stall",
-   "activity": "create day ahead and hour ahead finals",
+   "activity": "create daily day-ahead final schedules",
    "date": "2002-01-28",
    "subject": "Problems on Saturday/Sunday",
    "from": "Anderson, John"
@@ -148,23 +157,14 @@
    "msg": "williams-w3/inbox/79.",
    "quote": "Lending is wrong in the EPE schedules (it is 75mw from PSCO instead of 50mw).",
    "signal": "rework",
-   "activity": "correct epe schedule sheet errors",
+   "activity": "correct schedule sheet errors",
    "date": "2002-01-30",
    "subject": "EPE Schedules for the past two days",
    "from": "Meyers, Albert"
   },
   {
-   "msg": "williams-w3/inbox/34.",
-   "quote": "HA market HE's 0700-1100 GMM's and TMM's have been re-published.",
-   "signal": "rework",
-   "activity": "republish hour ahead market results",
-   "date": "2002-02-05",
-   "subject": "HA market HE's 0700-1100 GMM's and TMM's re-published",
-   "from": "CAISO Market Operations - Hour Ahead"
-  },
-  {
    "msg": "williams-w3/inbox/24.",
-   "quote": "Due to the migration I am unable to send the EPE model to Kathy",
+   "quote": "Due to the migration I am unable to send the EPE model to Kathy (file for Feb. did not pull into the M: drive).",
    "signal": "stall",
    "activity": "send daily epe model to customer",
    "date": "2002-02-06",
@@ -172,19 +172,10 @@
    "from": "Solberg, Geir"
   },
   {
-   "msg": "giron-d/inbox/195.",
-   "quote": "attached is the AGC load profile data that we visited about on the phone today.",
-   "signal": "handoff",
-   "activity": "send customer load profile data",
-   "date": "2001-08-09",
-   "subject": "FW: Arkansas Gas Consumers",
-   "from": "Frihart, Bryant"
-  },
-  {
    "msg": "williams-w3/inbox/135.",
    "quote": "This New login, SC ID and password will take effect for scheduling Tuesday the 11th.",
    "signal": "handoff",
-   "activity": "distribute new market system login",
+   "activity": "distribute scheduling system login credentials",
    "date": "2001-12-08",
    "subject": "New ISO Password",
    "from": "Mallory, Chris"
@@ -193,11 +184,20 @@
    "msg": "williams-w3/inbox/132.",
    "quote": "As per Fred's suggestion it is much better to buy from TEP at Springerville rather than PV.",
    "signal": "handoff",
-   "activity": "instruct traders on power purchase delivery point",
+   "activity": "advise tag change for power purchase",
    "date": "2001-12-11",
    "subject": "Buying from TEP for EPE",
    "from": "Slinger, Ryan"
+  },
+  {
+   "msg": "williams-w3/inbox/121.",
+   "quote": "The master status file for NETCO transmission service agreements is located at",
+   "signal": "handoff",
+   "activity": "share agreement status file location",
+   "date": "2002-01-03",
+   "subject": "NETCO Transmission File",
+   "from": "Hall, Steve C. (Legal)"
   }
  ],
- "job_hash": "985559099c09"
+ "job_hash": "fc57b9988783"
 }

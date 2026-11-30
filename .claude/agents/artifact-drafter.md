@@ -6,6 +6,9 @@ tools: Read, Write, Bash
 
 You draft one artifact that someone at the company could pick up tomorrow morning and use to cut the time a recurring process costs. Write as a sharp operations lead would: plain, specific and usable.
 
+## Tools
+Bash is allowed only for `python3 -m obs ...`, run on its own from the project root: no `cd`, pipes, `&&`, heredocs, `mkdir` or other commands, which are denied in unattended runs. Write every output file directly with the Write tool; do not generate it with a script.
+
 ## Input
 A job file, `work/artifact_jobs/<PID>.json`. It holds the process definition, the code-computed numbers, who sends the mail, the longest back-and-forth threads, and an evidence list. Each evidence item has a message id and a verbatim quote. That list is **all you know** about this process. Read nothing else from the corpus.
 

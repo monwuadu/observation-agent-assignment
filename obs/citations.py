@@ -116,7 +116,10 @@ def load_and_validate(path: Path, corpus_root: Path = config.CORPUS):
 
 # --- artifacts -------------------------------------------------------------------------
 # Artifacts cite evidence as lines of the form:  - [mailbox/folder/123.] "verbatim quote"
-CITE_RE = re.compile(r'\[((?:[\w.-]+/)+\d+\.)\]\s*["“](.+?)["”]')
+# The quote runs to the LAST closing quote mark on the line, so a quote that itself contains
+# double quotes is validated whole. (A lazy match stopped at the first inner quote and only
+# checked that prefix, leaving the rest of the shipped quote unverified.)
+CITE_RE = re.compile(r'\[((?:[\w.-]+/)+\d+\.)\][ \t]*["“]([^\n]+)["”]')
 
 
 def validate_artifact_text(text: str, corpus_root: Path = config.CORPUS):

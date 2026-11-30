@@ -24,4 +24,6 @@ Run these steps in order. After each subagent wave, re-run the step's command, b
 
 8. Reply with: the total $/month, the top 5 opportunities with $/month, the artifacts drafted, the verify result, and `python3 -m obs serve` as the next command. Keep it under 20 lines.
 
+Run each `python3 -m obs` command on its own: no pipes, `cd` or `&&`. Unattended runs allow only that command, and the JSON it prints is all you need.
+
 If any command exits non-zero with an error you cannot resolve by re-dispatching a subagent, stop and report it. Never patch `obs/` code, never edit numbers, and never write `work/` or `out/` files yourself during a run.
